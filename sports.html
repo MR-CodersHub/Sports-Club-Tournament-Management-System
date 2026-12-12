@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPORTIVO Sports — 12 Olympic &amp; Pro Arenas | Every Sport. Every Passion.</title>
+  <link rel="icon" type="image/svg+xml" href="assets/sportivo-favicon.svg" />
+  <meta name="description" content="Explore all 12 SPORTIVO sports disciplines, training tiers, age-group pathways, coaching systems, facilities, and tournaments." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand-logo" aria-label="SPORTIVO Home">
+        <span class="brand-logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="38" height="38" fill="none">
+            <path d="M8 5H34L27 17H16L22 21L13 35H4L15 19H8L14 9H6L8 5Z" fill="#B8F51B"/>
+            <path d="M29 19L36 5H32L25 19H29Z" fill="#00C9E8"/>
+          </svg>
+        </span>
+        <span class="brand-logo__text-wrap">
+          <span class="brand-logo__wordmark"><span class="brand-logo__sport">SPORT</span><span class="brand-logo__ivo">IVO</span></span>
+          <span class="brand-logo__tagline">PLAY • COMPETE • BELONG</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="sports.html" class="nav-link is-active">Sports</a>
+        <a href="teams.html" class="nav-link">Team</a>
+        <a href="tournaments.html" class="nav-link">Tournaments</a>
+        <a href="rankings.html" class="nav-link">Rankings</a>
+        <a href="membership.html" class="nav-link">Membership</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark or light theme">
+          <svg id="themeIconSun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+          <svg id="themeIconMoon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <div class="profile-menu-wrap" id="profileMenuWrap">
+          <button class="profile-menu-btn" id="profileMenuBtn" type="button" aria-label="Open profile menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </button>
+          <div class="profile-dropdown" id="profileDropdown" role="menu">
+            <div class="profile-dropdown__head">Athlete &amp; Admin Portal</div>
+            <a href="login.html" class="profile-dropdown__link" role="menuitem">Login <span>→</span></a>
+            <a href="register.html" class="profile-dropdown__link" role="menuitem">Register <span>→</span></a>
+            <a href="admin-dashboard.html" class="profile-dropdown__link" role="menuitem">Admin Dashboard <span>→</span></a>
+            <a href="user-dashboard.html" class="profile-dropdown__link" role="menuitem">User Dashboard <span>→</span></a>
+          </div>
+        </div>
+        <button class="btn btn--lime btn--sm" type="button" data-open-booking>Book Trial</button>
+        <button class="nav-hamburger" id="navHamburger" type="button" aria-label="Open mobile menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <a href="index.html" class="mobile-nav__link">Home <span>→</span></a>
+    <a href="about.html" class="mobile-nav__link">About <span>→</span></a>
+    <a href="sports.html" class="mobile-nav__link is-active">Sports <span>→</span></a>
+    <a href="teams.html" class="mobile-nav__link">Team <span>→</span></a>
+    <a href="tournaments.html" class="mobile-nav__link">Tournaments <span>→</span></a>
+    <a href="rankings.html" class="mobile-nav__link">Rankings <span>→</span></a>
+    <a href="membership.html" class="mobile-nav__link">Membership <span>→</span></a>
+    <a href="contact.html" class="mobile-nav__link">Contact <span>→</span></a>
+    <button class="btn btn--lime" style="margin-top: 16px;" type="button" data-open-booking>Book Free Assessment</button>
+  </div>
+
+  <main>
+    <!-- =====================================================================
+         SECTION 01 — SPORTS HERO (Vibrant Asymmetric 4-Tile Action Showcase)
+         ===================================================================== -->
+    <section class="sports-hero" id="sports-hero">
+      <div class="sports-hero__bg" aria-hidden="true"></div>
+      <div class="container sports-hero__grid">
+        <div>
+          <span class="eyebrow">SPORTIVO ARENAS • 12 DISCIPLINES</span>
+          <h1 class="sports-hero__title">
+            EVERY SPORT.<br />EVERY PASSION.<br /><span>EVERY POSSIBILITY.</span>
+          </h1>
+          <p class="sports-hero__desc">
+            Explore a world of sporting opportunities. Discover your favourite game, develop new skills, and find the perfect sport to challenge your potential.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:14px;margin-bottom:26px;">
+            <a href="#explore-sports" class="btn btn--lime">Explore All Sports ↓</a>
+            <button type="button" class="btn btn--cyan-outline" data-open-booking>Join Sportivo</button>
+          </div>
+          <div class="about-hero__ribbon">
+            <div class="about-ribbon-stat"><strong>12</strong><span>Olympic &amp; Pro Sports</span></div>
+            <div class="about-ribbon-stat"><strong>Indoor + Outdoor</strong><span>Floodlit Until 23:00</span></div>
+            <div class="about-ribbon-stat"><strong>All Ages</strong><span>6–10 to Pro Combine</span></div>
+          </div>
+        </div>
+
+        <div class="sports-hero__cutaway-stage" aria-label="Animated 3D Sportivo Cutaway Stadium Sphere">
+          <div class="cutaway-aura" aria-hidden="true"></div>
+          <div class="cutaway-orbit-ring" aria-hidden="true"></div>
+          <div class="cutaway-orbit-ring cutaway-orbit-ring--inner" aria-hidden="true"></div>
+
+          <div class="cutaway-pill cutaway-pill--top">
+            <span class="cutaway-pill__dot" aria-hidden="true"></span>
+            <span><strong>12</strong> PRO ARENAS</span>
+          </div>
+          <div class="cutaway-pill cutaway-pill--right">
+            <span>STADIUM IN A SPHERE • <strong>LIVE</strong></span>
+          </div>
+          <div class="cutaway-pill cutaway-pill--bottom">
+            <span>FLOODLIT <strong>05:30 – 23:00</strong></span>
+          </div>
+
+          <div class="cutaway-scene-wrap">
+            <svg class="cutaway-svg" viewBox="0 0 540 580" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Electric lime tennis sphere split open revealing a floodlit blue championship stadium inside">
+              <defs>
+                <radialGradient id="ballTopGrad" cx="38%" cy="28%" r="72%">
+                  <stop offset="0%" stop-color="#EEFF85" />
+                  <stop offset="32%" stop-color="#B8F51B" />
+                  <stop offset="76%" stop-color="#87BA0B" />
+                  <stop offset="100%" stop-color="#3C5903" />
+                </radialGradient>
+                <radialGradient id="ballBottomGrad" cx="34%" cy="48%" r="70%">
+                  <stop offset="0%" stop-color="#E5FF6A" />
+                  <stop offset="34%" stop-color="#B8F51B" />
+                  <stop offset="76%" stop-color="#7FAF09" />
+                  <stop offset="100%" stop-color="#273D01" />
+                </radialGradient>
+                <radialGradient id="capInnerCavity" cx="50%" cy="30%" r="65%">
+                  <stop offset="0%" stop-color="#02101B" />
+                  <stop offset="68%" stop-color="#0C2636" />
+                  <stop offset="100%" stop-color="#253F35" />
+                </radialGradient>
+                <linearGradient id="stadiumWallGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#041A2B" />
+                  <stop offset="60%" stop-color="#073A54" />
+                  <stop offset="100%" stop-color="#0B5F7A" />
+                </linearGradient>
+                <linearGradient id="turfApronGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#0D6E6B" />
+                  <stop offset="100%" stop-color="#074B56" />
+                </linearGradient>
+                <linearGradient id="blueCourtGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#075B82" />
+                  <stop offset="100%" stop-color="#0884AB" />
+                </linearGradient>
+                <linearGradient id="beamLightGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="rgba(220, 255, 255, 0.55)" />
+                  <stop offset="45%" stop-color="rgba(0, 201, 232, 0.2)" />
+                  <stop offset="100%" stop-color="rgba(0, 201, 232, 0)" />
+                </linearGradient>
+                <clipPath id="topDomeClip">
+                  <path d="M 74 196 A 196 184 0 0 1 466 196 A 196 42 0 0 1 74 196 Z" />
+                </clipPath>
+                <clipPath id="bottomBowlClip">
+                  <path d="M 70 308 A 200 202 0 0 0 470 308 A 200 66 0 0 1 70 308 Z" />
+                </clipPath>
+                <clipPath id="stadiumArenaInterior">
+                  <ellipse cx="270" cy="308" rx="188" ry="60" />
+                </clipPath>
+              </defs>
+
+              <!-- Ground Shadow -->
+              <ellipse cx="270" cy="548" rx="154" ry="18" fill="rgba(2, 8, 16, 0.72)" />
+
+              <!-- LOWER SPHERE + OPEN STADIUM BOWL -->
+              <g id="cutawayBowlGroup">
+                <!-- Exterior Lower Hemisphere -->
+                <path d="M 70 308 A 200 202 0 0 0 470 308 A 200 66 0 0 0 70 308 Z" fill="url(#ballBottomGrad)" />
+
+                <!-- Lower Tennis Ball Felt Seam -->
+                <g clip-path="url(#bottomBowlClip)">
+                  <path d="M 55 370 C 120 438, 175 495, 226 520" stroke="#F0FCE4" stroke-width="10" stroke-linecap="round" opacity="0.88" fill="none" />
+                  <path d="M 304 516 C 360 475, 428 430, 482 365" stroke="#F0FCE4" stroke-width="10" stroke-linecap="round" opacity="0.88" fill="none" />
+                  <!-- Cyan stadium reflection arc along lower rim -->
+                  <path d="M 105 426 A 190 190 0 0 0 435 426" stroke="#00C9E8" stroke-width="4" stroke-linecap="round" opacity="0.32" fill="none" />
+                </g>
+
+                <!-- Cutaway Lime Rim Ring -->
+                <ellipse cx="270" cy="308" rx="200" ry="66" fill="#041A2B" stroke="#C8FF3A" stroke-width="6.5" />
+
+                <!-- Stadium Interior Bowl (Tiered Stands + Court) -->
+                <g clip-path="url(#stadiumArenaInterior)">
+                  <ellipse cx="270" cy="308" rx="188" ry="60" fill="url(#stadiumWallGrad)" />
+
+                  <!-- Tiered Seating Ring (Outer Crowd Deck) -->
+                  <ellipse cx="270" cy="307" rx="176" ry="52" fill="#06334A" stroke="#00C9E8" stroke-width="1.2" stroke-opacity="0.5" />
+                  <ellipse cx="270" cy="312" rx="156" ry="44" fill="#041A2B" stroke="rgba(184,245,27,0.45)" stroke-width="1.4" />
+
+                  <!-- Spectator Micro-Crowd Lights -->
+                  <g fill="#E6FF96" opacity="0.72">
+                    <circle cx="115" cy="296" r="1.8" /><circle cx="132" cy="285" r="1.5" /><circle cx="152" cy="276" r="1.8" />
+                    <circle cx="176" cy="270" r="1.4" /><circle cx="204" cy="264" r="1.8" /><circle cx="236" cy="260" r="1.5" />
+                    <circle cx="268" cy="259" r="1.9" /><circle cx="302" cy="260" r="1.5" /><circle cx="334" cy="264" r="1.8" />
+                    <circle cx="364" cy="270" r="1.5" /><circle cx="390" cy="278" r="1.8" /><circle cx="416" cy="288" r="1.6" />
+                    <circle cx="430" cy="302" r="1.8" /><circle cx="122" cy="314" r="1.5" /><circle cx="422" cy="318" r="1.6" />
+                  </g>
+                  <g fill="#00C9E8" opacity="0.82">
+                    <circle cx="124" cy="290" r="1.6" /><circle cx="144" cy="281" r="1.8" /><circle cx="166" cy="272" r="1.5" />
+                    <circle cx="192" cy="266" r="1.7" /><circle cx="222" cy="262" r="1.4" /><circle cx="252" cy="260" r="1.8" />
+                    <circle cx="286" cy="260" r="1.6" /><circle cx="318" cy="263" r="1.8" /><circle cx="348" cy="268" r="1.5" />
+                    <circle cx="378" cy="274" r="1.8" /><circle cx="404" cy="283" r="1.5" /><circle cx="426" cy="296" r="1.7" />
+                  </g>
+
+                  <!-- Inner Green-Teal Apron & Stadium Blue Perspective Court -->
+                  <ellipse cx="270" cy="318" rx="146" ry="39" fill="url(#turfApronGrad)" />
+
+                  <!-- Perimeter LED Ribbon Label -->
+                  <text x="270" y="289" text-anchor="middle" fill="#B8F51B" font-family="Barlow Condensed, sans-serif" font-weight="800" font-size="9.5" letter-spacing="2.2">SPORTIVO ARENA</text>
+
+                  <!-- Perspective Hardcourt Polygon -->
+                  <polygon points="186,294 354,294 388,348 152,348" fill="url(#blueCourtGrad)" stroke="#FFFFFF" stroke-width="2" class="cutaway-court-glow" />
+                  <!-- Doubles Sidelines & Service Boxes -->
+                  <line x1="201" y1="294" x2="173" y2="348" stroke="#FFFFFF" stroke-width="1.3" opacity="0.9" />
+                  <line x1="339" y1="294" x2="367" y2="348" stroke="#FFFFFF" stroke-width="1.3" opacity="0.9" />
+                  <line x1="176" y1="306" x2="364" y2="306" stroke="#FFFFFF" stroke-width="1.2" opacity="0.88" />
+                  <line x1="164" y1="331" x2="376" y2="331" stroke="#FFFFFF" stroke-width="1.2" opacity="0.88" />
+                  <line x1="270" y1="306" x2="270" y2="331" stroke="#FFFFFF" stroke-width="1.3" opacity="0.92" />
+
+                  <!-- 3D Court Net -->
+                  <line x1="158" y1="318" x2="382" y2="318" stroke="#041A2B" stroke-width="4" opacity="0.7" />
+                  <line x1="156" y1="315" x2="384" y2="315" stroke="#B8F51B" stroke-width="2" />
+
+                  <text x="270" y="344" text-anchor="middle" fill="#FFFFFF" font-family="Barlow Condensed, sans-serif" font-weight="800" font-size="8.5" letter-spacing="2">PLAY • COMPETE</text>
+                </g>
+
+                <!-- Front Lip Overlay Rim Highlight for 3D Depth -->
+                <path d="M 72 310 A 198 64 0 0 0 468 310" stroke="#B8F51B" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.85" />
+              </g>
+
+              <!-- STADIUM FLOODLIGHT MASTS + VOLUMETRIC BEAMS + FLOATING JUMBOTRON -->
+              <g id="cutawayFloodlights">
+                <!-- Left Mast -->
+                <line x1="112" y1="275" x2="104" y2="210" stroke="#85B8CF" stroke-width="3" stroke-linecap="round" />
+                <rect x="92" y="198" width="24" height="12" rx="3" fill="#06334A" stroke="#00C9E8" stroke-width="1.5" />
+                <circle cx="98" cy="204" r="2" fill="#FFFFFF" /><circle cx="104" cy="204" r="2" fill="#B8F51B" /><circle cx="110" cy="204" r="2" fill="#FFFFFF" />
+                <polygon points="96,210 116,210 250,332 160,332" fill="url(#beamLightGrad)" class="cutaway-beam" />
+
+                <!-- Back Left Inner Mast -->
+                <line x1="168" y1="256" x2="165" y2="214" stroke="#5A8EA8" stroke-width="2.2" />
+                <rect x="157" y="206" width="16" height="8" rx="2" fill="#06334A" stroke="#00C9E8" stroke-width="1.2" />
+
+                <!-- Right Mast -->
+                <line x1="428" y1="275" x2="436" y2="210" stroke="#85B8CF" stroke-width="3" stroke-linecap="round" />
+                <rect x="424" y="198" width="24" height="12" rx="3" fill="#06334A" stroke="#00C9E8" stroke-width="1.5" />
+                <circle cx="430" cy="204" r="2" fill="#FFFFFF" /><circle cx="436" cy="204" r="2" fill="#B8F51B" /><circle cx="442" cy="204" r="2" fill="#FFFFFF" />
+                <polygon points="424,210 444,210 380,332 290,332" fill="url(#beamLightGrad)" class="cutaway-beam cutaway-beam--alt" />
+
+                <!-- Back Right Inner Mast -->
+                <line x1="372" y1="256" x2="375" y2="214" stroke="#5A8EA8" stroke-width="2.2" />
+                <rect x="367" y="206" width="16" height="8" rx="2" fill="#06334A" stroke="#00C9E8" stroke-width="1.2" />
+
+                <!-- Suspended Center Arena Crest Jumbotron -->
+                <g class="cutaway-jumbotron">
+                  <path d="M 244 205 H 296 V 235 L 270 248 L 244 235 Z" fill="#041A2B" stroke="#00C9E8" stroke-width="2" />
+                  <path d="M 262 212 H 279 L 273 221 H 266 L 271 224 L 264 235 H 257 L 265 223 H 259 L 262 212 Z" fill="#B8F51B" />
+                  <circle cx="270" cy="224" r="14" stroke="#B8F51B" stroke-opacity="0.28" stroke-width="1.2" />
+                </g>
+              </g>
+
+              <!-- UPPER FLOATING HEMISPHERE CAP (ANIMATED LEVITATION) -->
+              <g class="cutaway-cap-group">
+                <!-- Outer Top Lime Dome -->
+                <path d="M 74 196 A 196 184 0 0 1 466 196 Z" fill="url(#ballTopGrad)" />
+
+                <!-- White Curved Felt Seams Clipped to Top Dome -->
+                <g clip-path="url(#topDomeClip)">
+                  <path d="M 96 150 C 175 72, 365 72, 444 150" stroke="#F0FCE4" stroke-width="10" stroke-linecap="round" opacity="0.88" fill="none" />
+                </g>
+
+                <!-- Hollow Concave Underside Cutaway Ellipse -->
+                <ellipse cx="270" cy="196" rx="196" ry="42" fill="url(#capInnerCavity)" stroke="#B8F51B" stroke-width="6.5" />
+                <ellipse cx="270" cy="195" rx="174" ry="30" stroke="#00C9E8" stroke-opacity="0.3" stroke-width="1.5" fill="none" />
+
+                <!-- Curved Brand Crest Branding on Cap -->
+                <text x="270" y="74" text-anchor="middle" fill="#041A2B" font-family="Barlow Condensed, sans-serif" font-weight="800" font-size="17" letter-spacing="3">12 ARENAS</text>
+                <g transform="translate(154, 88)">
+                  <path d="M8 2H30L24 13H14L19 17L11 29H4L13 15H7L12 7H6L8 2Z" fill="#041A2B" />
+                </g>
+                <text x="284" y="116" text-anchor="middle" fill="#041A2B" font-family="Barlow Condensed, sans-serif" font-style="italic" font-weight="800" font-size="40" letter-spacing="1.5">SPORTIVO</text>
+                <text x="270" y="142" text-anchor="middle" fill="#06334A" font-family="Barlow Condensed, sans-serif" font-weight="800" font-size="16" letter-spacing="3.5">STADIUM UNIVERSE</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 02 — EXPLORE ALL 12 SPORTS (Direct URL -> sport-detail.html?sport=...)
+         ===================================================================== -->
+    <section class="section section--midnight" id="explore-sports">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Section 02 • Explore All Sports</span>
+            <h2 class="section-title">FIND YOUR <span class="lime-word">GAME.</span></h2>
+          </div>
+          <p class="section-subtitle">
+            Click any of our 12 sports to open its dedicated 8-section arena URL with full curriculum, facilities, coach profile, and timetable.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter sports by category">
+          <button class="filter-pill is-active" type="button" data-sport-filter="all">All 12 Sports</button>
+          <button class="filter-pill" type="button" data-sport-filter="team">Team &amp; Field</button>
+          <button class="filter-pill" type="button" data-sport-filter="racket">Racket &amp; Net</button>
+          <button class="filter-pill" type="button" data-sport-filter="speed">Speed &amp; Aquatics</button>
+          <button class="filter-pill" type="button" data-sport-filter="fitness">Fitness &amp; Gymnastics</button>
+        </div>
+
+        <div class="sports-grid reveal" id="sportsGrid">
+          <a class="sport-card" data-category="team" href="sport-detail.html?sport=football"><div class="sport-card__media"><img src="assets/sport-football.jpg" alt="01. Football" loading="lazy" /><span class="sport-card__tag">Team Field</span><span class="sport-card__num">01</span></div><div class="sport-card__body"><div><h3 class="sport-card__title">01. Football</h3><p class="sport-card__desc">Speed, teamwork and tactical intelligence.</p></div><div class="sport-card__footer"><span>Hybrid Turf • Ages 6–21</span><span class="sport-card__cta">Open Arena →</span></div></div></a>
+          <a class="sport-card" data-category="team" href="sport-detail.html?sport=cricket"><div class="sport-card__media"><img src="assets/sport-cricket.jpg" alt="02. Cricket" loading="lazy" /><span class="sport-card__tag">Team Field</span><span class="sport-card__num">02</span></div><div class="sport-card__body"><div><h3 class="sport-card__title">02. Cricket</h3><p class="sport-card__desc">Precision, strategy and match-winning skills.</p></div><div class="sport-card__footer"><span>Turf &amp; Nets • Ages 7–22</span><span class="sport-card__cta">Open Arena →</span></div></div></a>
+          <a class="sport-card" data-category="racket" href="sport-detail.html?sport=tennis"><div class="sport-card__media"><img src="assets/sport-tennis.jpg" alt="03. Tennis" loading="lazy" /><span class="sport-card__tag">Racket &amp; Net</span><span class="sport-card__num">03</span></div><div class="sport-card__body"><div><h3 class="sport-card__title">03. Tennis</h3><p class="sport-card__desc">Agility, focus and powerful performance.</p></div><div class="sport-card__footer"><span>8 ITF Courts • Ages 6–Adult</span><span class="sport-card__cta">Open Arena →</span></div></div></a>
+          <a class="sport-card" data-category="team" href="sport-detail.html?sport=basketball"><div class="sport-card__media"><img src="assets/sport-basketball.jpg" alt="04. Basketball" loading="lazy" /><span class="sport-card__tag">Indoor Court</span><span class="sport-card__num">04</span></div><div class="sport-card__body"><div><h3 class="sport-card__title">04. Basketball</h3><p class="sport-card__desc">Coordination, speed and team spirit.</p></div><div class="sport-card__footer"><span>FIBA Hardwood • Ages 8–21</span><span class="sport-card__cta">Open Arena →</span></div></div></a>
+          <a class="sport-card" data-category="racket" href="sport-detail.html?sport=badminton"><div class="sport-card__media"><img src="assets/sport-badminton.jpg" alt="05. Badminton" loading="lazy" /><span class="sport-card__tag">Racket &amp; Net</span><span class="sport-card__num">05</span></div><div class="sport-card__body"><div><h3 class="sport-card__title">05. Badminton</h3><p class="sport-card__desc">Quick reflexes and competitive energy.</p></div><div class="sport-card__footer"><span>10 BWF Courts • Ages 6–Adult</span><span class="sport-card__cta">Open Arena →</span></div></div></a>
+          <a class="sport-card" data-category="racket" href="sport-detail.html?sport=pickleball"><div class="sport-card__media"><img src="assets/sport-pickleball.jpg" alt="06. Pickleball" loading="lazy" /><span class="sport-card__tag">Racket &amp; Net</span><span class="sport-card__num">06</span></div><div class="sport-card__body"><div><h3 class="sport-card__title">06. Pickleball</h3><p class="sport-card__desc">Fast rallies and exciting gameplay.</p></div><div class="sport-card__footer"><span>6 Pro Courts • All Ages</span><span class="sport-card__cta">Open Arena →</span></div></div></a>
+          <a class="sport-card" data-category="speed" href="sport-detail.html?sport=skating"><div class="sport-card__media"><img src="assets/sport-skating.jpg" alt="07. Skating" loading="lazy" /><span class="sport-card__tag">Speed &amp; Control</span><span class="sport-card__num">07</span></div><div class="sport-card__body"><div><h3 class="sport-card__title">07. Skating</h3><p class="sport-card__desc">Balance, movement and control.</p></div><div class="sport-card__footer"><span>Banked Rink • Ages 5–18</span><span class="sport-card__cta">Open Arena →</span></div></div></a>
+          <a class="sport-card" data-category="speed" href="sport-detail.html?sport=swimming"><div class="sport-card__media"><img src="assets/sport-swimming.jpg" alt="08. Swimming" loading="lazy" /><span class="sport-card__tag">Aquatics</span><span class="sport-card__num">08</span></div><div class="sport-card__body"><div><h3 class="sport-card__title">08. Swimming</h3><p class="sport-card__desc">Endurance, technique and confidence.</p></div><div class="sport-card__footer"><span>50m Olympic Pool • Ages 5+</span><span class="sport-card__cta">Open Arena →</span></div></div></a>
+          <a class="sport-card" data-category="speed" href="sport-detail.html?sport=athletics"><div class="sport-card__media"><img src="assets/sport-athletics.jpg" alt="09. Athletics" loading="lazy" /><span class="sport-card__tag">Track &amp; Field</span><span class="sport-card__num">09</span></div><div class="sport-card__body"><div><h3 class="sport-card__title">09. Athletics</h3><p class="sport-card__desc">Speed, strength and personal records.</p></div><div class="sport-card__footer"><span>400m Mondo Track • Ages 7+</span><span class="sport-card__cta">Open Arena →</span></div></div></a>
+          <a class="sport-card" data-category="racket" href="sport-detail.html?sport=volleyball"><div class="sport-card__media"><img src="assets/sport-volleyball.jpg" alt="10. Volleyball" loading="lazy" /><span class="sport-card__tag">Net Sport</span><span class="sport-card__num">10</span></div><div class="sport-card__body"><div><h3 class="sport-card__title">10. Volleyball</h3><p class="sport-card__desc">Team coordination and powerful play.</p></div><div class="sport-card__footer"><span>Indoor &amp; Sand • Ages 9+</span><span class="sport-card__cta">Open Arena →</span></div></div></a>
+          <a class="sport-card" data-category="team" href="sport-detail.html?sport=hockey"><div class="sport-card__media"><img src="assets/sport-hockey.jpg" alt="11. Hockey" loading="lazy" /><span class="sport-card__tag">Team Field</span><span class="sport-card__num">11</span></div><div class="sport-card__body"><div><h3 class="sport-card__title">11. Hockey</h3><p class="sport-card__desc">Precision, teamwork and fast movement.</p></div><div class="sport-card__footer"><span>FIH Astroturf • Ages 8–21</span><span class="sport-card__cta">Open Arena →</span></div></div></a>
+          <a class="sport-card" data-category="fitness" href="sport-detail.html?sport=fitness"><div class="sport-card__media"><img src="assets/sport-strength.jpg" alt="12. Fitness and Gymnastics" loading="lazy" /><span class="sport-card__tag">Strength &amp; Gym</span><span class="sport-card__num">12</span></div><div class="sport-card__body"><div><h3 class="sport-card__title">12. Fitness &amp; Gymnastics</h3><p class="sport-card__desc">Strength, flexibility and conditioning.</p></div><div class="sport-card__footer"><span>Performance Lab • Ages 10+</span><span class="sport-card__cta">Open Arena →</span></div></div></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 03 — SPORTS THAT INSPIRE ("ATHLETE READY" Chamfered Spotlight)
+         ===================================================================== -->
+    <section class="section section--ocean" id="featured-sports">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Section 03 • Featured Arenas</span>
+            <h2 class="section-title">SPORTS THAT <span class="lime-word">INSPIRE.</span></h2>
+          </div>
+          <p class="section-subtitle">Select any featured sport below to preview its arena spotlight and open its full detail URL.</p>
+        </div>
+
+        <div class="inspire-stage reveal">
+          <div class="inspire-media">
+            <div class="inspire-thumbs">
+              <div class="inspire-thumb"><img id="inspireThumb1" src="assets/prog-elite.jpg" alt="" /></div>
+              <div class="inspire-thumb"><img id="inspireThumb2" src="assets/sport-hockey.jpg" alt="" /></div>
+            </div>
+            <div class="chamfer-photo">
+              <img id="inspirePhoto" src="assets/sport-football.jpg" alt="Football – The Spirit of Teamwork" />
+            </div>
+          </div>
+
+          <div>
+            <span class="program-panel__tag" id="inspireTag">01 // FLAGSHIP PITCH</span>
+            <h3 class="section-title" style="font-size:clamp(2rem,3.6vw,2.9rem);margin-bottom:10px;color:#FFFFFF;" id="inspireTitle">
+              FOOTBALL — THE SPIRIT OF TEAMWORK
+            </h3>
+            <p style="color:#CFE6F2;font-size:0.98rem;" id="inspireDesc">
+              UEFA-curriculum positional play, floodlit 11v11 turf battles, and GPS sprint telemetry built for every age bracket.
+            </p>
+            <ul class="inspire-bullets" id="inspireBullets">
+              <li>FIFA Quality Pro hybrid turf floodlit until 23:00</li>
+              <li>UEFA Pro licensed tactical &amp; ball-mastery coaches</li>
+              <li>GPS sprint-load tracking &amp; biomechanical video notes</li>
+              <li>Direct pathway to U18 Premier &amp; regional showcase cups</li>
+            </ul>
+            <a href="sport-detail.html?sport=football" id="inspireLink" class="pill-arrow-link">
+              Learn More About Football <span class="pill-arrow-link__circle">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="inspire-tabs reveal" id="inspireTabs">
+          <button class="inspire-tab is-active" type="button" data-inspire="football">
+            <img src="assets/sport-football.jpg" alt="" />
+            <div><div style="font-size:0.75rem;color:var(--cyan);">01</div><div class="inspire-tab__name">Football</div></div>
+          </button>
+          <button class="inspire-tab" type="button" data-inspire="cricket">
+            <img src="assets/sport-cricket.jpg" alt="" />
+            <div><div style="font-size:0.75rem;color:var(--cyan);">02</div><div class="inspire-tab__name">Cricket</div></div>
+          </button>
+          <button class="inspire-tab" type="button" data-inspire="basketball">
+            <img src="assets/sport-basketball.jpg" alt="" />
+            <div><div style="font-size:0.75rem;color:var(--cyan);">03</div><div class="inspire-tab__name">Basketball</div></div>
+          </button>
+          <button class="inspire-tab" type="button" data-inspire="tennis">
+            <img src="assets/sport-tennis.jpg" alt="" />
+            <div><div style="font-size:0.75rem;color:var(--cyan);">04</div><div class="inspire-tab__name">Tennis</div></div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 04 — INDOOR & OUTDOOR SPORTS (Multi-Photo 3-Tile Mosaics)
+         ===================================================================== -->
+    <section class="section section--midnight" id="indoor-outdoor">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Section 04 • Arena Environments</span>
+            <h2 class="section-title">PLAY BEYOND <span class="lime-word">LIMITS.</span></h2>
+          </div>
+          <p class="section-subtitle">Dedicated multi-sport indoor domes paired with 1,500-lux floodlit outdoor turfs and tracks.</p>
+        </div>
+
+        <div class="io-split reveal">
+          <div class="io-panel">
+            <div class="io-mosaic">
+              <div class="io-mosaic__main"><img src="assets/sport-badminton.jpg" alt="Indoor Badminton Dome" loading="lazy" /><span class="io-mosaic__cap">10 BWF COURTS</span></div>
+              <div class="io-mosaic__sub"><img src="assets/sport-boxing.jpg" alt="Indoor Boxing Ring" loading="lazy" /><span class="io-mosaic__cap">COMBAT RING</span></div>
+              <div class="io-mosaic__sub"><img src="assets/sport-strength.jpg" alt="Indoor Gymnastics and Strength Hall" loading="lazy" /><span class="io-mosaic__cap">GYM &amp; MIND HALL</span></div>
+            </div>
+            <div class="io-panel__body">
+              <h3 class="io-panel__title">Indoor Sports</h3>
+              <p style="color:#CFE6F2;">Climate-controlled indoor arenas featuring Badminton, Basketball, Boxing, Gymnastics &amp; Fitness, Volleyball, plus quiet strategy zones for Chess &amp; Table Sports.</p>
+              <div class="io-sport-links">
+                <a href="sport-detail.html?sport=basketball" class="io-sport-chip">Basketball →</a>
+                <a href="sport-detail.html?sport=badminton" class="io-sport-chip">Badminton →</a>
+                <a href="sport-detail.html?sport=pickleball" class="io-sport-chip">Pickleball →</a>
+                <a href="sport-detail.html?sport=fitness" class="io-sport-chip">Gymnastics &amp; Fitness →</a>
+                <a href="sport-detail.html?sport=volleyball" class="io-sport-chip">Volleyball →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="io-panel">
+            <div class="io-mosaic">
+              <div class="io-mosaic__main"><img src="assets/sport-hockey.jpg" alt="Outdoor FIH Field Hockey Pitch" loading="lazy" /><span class="io-mosaic__cap">FIH WATER TURF</span></div>
+              <div class="io-mosaic__sub"><img src="assets/sport-tennis.jpg" alt="Outdoor Floodlit Tennis" loading="lazy" /><span class="io-mosaic__cap">8 ITF COURTS</span></div>
+              <div class="io-mosaic__sub"><img src="assets/sport-athletics.jpg" alt="400m Mondo Track" loading="lazy" /><span class="io-mosaic__cap">400M TRACK</span></div>
+            </div>
+            <div class="io-panel__body">
+              <h3 class="io-panel__title">Outdoor Sports</h3>
+              <p style="color:#CFE6F2;">Floodlit outdoor stadium grounds hosting Football, Cricket turf ovals, Tennis hardcourts, 400m Mondo Athletics tracks, and FIH water-based Field Hockey pitches.</p>
+              <div class="io-sport-links">
+                <a href="sport-detail.html?sport=football" class="io-sport-chip">Football →</a>
+                <a href="sport-detail.html?sport=cricket" class="io-sport-chip">Cricket →</a>
+                <a href="sport-detail.html?sport=tennis" class="io-sport-chip">Tennis →</a>
+                <a href="sport-detail.html?sport=athletics" class="io-sport-chip">Athletics →</a>
+                <a href="sport-detail.html?sport=hockey" class="io-sport-chip">Hockey →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 05 — TRAIN YOUR WAY (Photo-Capped Progression Tiers)
+         ===================================================================== -->
+    <section class="section section--ocean" id="training-programs">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Section 05 • Training Programs</span>
+            <h2 class="section-title">TRAIN YOUR <span class="lime-word">WAY.</span></h2>
+          </div>
+          <p class="section-subtitle">Visual progression from first-touch fundamentals to pro combine preparation across all 12 sports.</p>
+        </div>
+
+        <div class="tier-progress-bar reveal" aria-hidden="true"></div>
+
+        <div class="tiers-grid reveal">
+          <article class="tier-card">
+            <div class="tier-card__photo"><img src="assets/prog-foundation.jpg" alt="Beginner Training" loading="lazy" /><div class="tier-card__num">01</div></div>
+            <div class="tier-card__body">
+              <div><h3 class="tier-card__title">Beginner Training</h3><p class="tier-card__desc">Learn the fundamentals in a supportive, high-energy squad.</p></div>
+              <ul class="tier-card__list"><li>Core movement &amp; balance</li><li>Rules &amp; game awareness</li><li>Small-sided fun games</li></ul>
+              <a href="programs.html" class="btn btn--cyan-outline btn--sm">Start Beginner →</a>
+            </div>
+          </article>
+
+          <article class="tier-card">
+            <div class="tier-card__photo"><img src="assets/sport-football.jpg" alt="Intermediate Training" loading="lazy" /><div class="tier-card__num">02</div></div>
+            <div class="tier-card__body">
+              <div><h3 class="tier-card__title">Intermediate Training</h3><p class="tier-card__desc">Improve technique, tactical decision speed, and match consistency.</p></div>
+              <ul class="tier-card__list"><li>Shot, stroke &amp; pass refinement</li><li>Bi-weekly league fixtures</li><li>Sprint &amp; agility benchmarks</li></ul>
+              <a href="programs.html" class="btn btn--cyan-outline btn--sm">View Intermediate →</a>
+            </div>
+          </article>
+
+          <article class="tier-card tier-card--lime">
+            <div class="tier-card__photo"><img src="assets/prog-elite.jpg" alt="Advanced Training" loading="lazy" /><div class="tier-card__num">03</div></div>
+            <div class="tier-card__body">
+              <div><h3 class="tier-card__title">Advanced Training</h3><p class="tier-card__desc">Develop competitive performance with sports science &amp; telemetry.</p></div>
+              <ul class="tier-card__list"><li>240fps biomechanical analysis</li><li>Force-plate power conditioning</li><li>Regional &amp; national cup play</li></ul>
+              <button type="button" class="btn btn--cyan-outline btn--sm" style="background:#041A2B;color:#B8F51B;border-color:#041A2B;" data-open-booking>Apply Advanced →</button>
+            </div>
+          </article>
+
+          <article class="tier-card">
+            <div class="tier-card__photo"><img src="assets/sport-strength.jpg" alt="Professional Preparation" loading="lazy" /><div class="tier-card__num">04</div></div>
+            <div class="tier-card__body">
+              <div><h3 class="tier-card__title">Professional Preparation</h3><p class="tier-card__desc">Prepare for university scholarships, national trials, and combines.</p></div>
+              <ul class="tier-card__list"><li>1-on-1 specialist coaching</li><li>Hydrotherapy &amp; nutrition plans</li><li>Scout showcase broadcasts</li></ul>
+              <button type="button" class="btn btn--lime btn--sm" data-open-booking>Book Combine →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 06 — SPORTS FOR EVERY AGE
+         ===================================================================== -->
+    <section class="section section--midnight" id="age-groups">
+      <div class="container">
+        <div class="section-header reveal">
+          <div><span class="eyebrow">Section 06 • Age Pathways</span><h2 class="section-title">EVERY AGE. <span class="lime-word">EVERY AMBITION.</span></h2></div>
+          <p class="section-subtitle">Age-tailored curricula that protect growing bodies while igniting lifelong passion.</p>
+        </div>
+        <div class="age-grid reveal">
+          <article class="age-card"><div class="age-card__media"><img src="assets/prog-foundation.jpg" alt="Kids Academy Ages 6-10" loading="lazy" /><span class="age-card__pill">AGES 6–10</span></div><div class="age-card__body"><h3 class="age-card__title">Kids Academy</h3><p class="age-card__desc">Discover the joy of sports through multi-sport agility, swimming, skating, and fun team games.</p></div></article>
+          <article class="age-card"><div class="age-card__media"><img src="assets/sport-football.jpg" alt="Junior Athletes Ages 11-14" loading="lazy" /><span class="age-card__pill">AGES 11–14</span></div><div class="age-card__body"><h3 class="age-card__title">Junior Athletes</h3><p class="age-card__desc">Develop technical skills, tactical discipline, and poise across primary + secondary sports.</p></div></article>
+          <article class="age-card"><div class="age-card__media"><img src="assets/prog-elite.jpg" alt="Youth Training Ages 15-18" loading="lazy" /><span class="age-card__pill">AGES 15–18</span></div><div class="age-card__body"><h3 class="age-card__title">Youth Training</h3><p class="age-card__desc">Build competitive confidence with tournament play, S&amp;C labs, and scholarship showcase events.</p></div></article>
+          <article class="age-card"><div class="age-card__media"><img src="assets/sport-strength.jpg" alt="Adult Fitness 18+" loading="lazy" /><span class="age-card__pill">18+ ADULTS</span></div><div class="age-card__body"><h3 class="age-card__title">Adult Fitness</h3><p class="age-card__desc">Stay active and strong with floodlit evening leagues, pickleball, swimming, and strength coaching.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 07 — GUIDED BY EXPERIENCE (Reference-3 Two-Tone Mentoring Showcase)
+         ===================================================================== -->
+    <section class="section section--ocean" id="coaching">
+      <div class="container">
+        <div class="coach-split reveal">
+          <div class="coach-showcase-card">
+            <div class="coach-showcase-card__media">
+              <img src="assets/prog-foundation.jpg" alt="Sportivo coach encouraging young athletes on stadium turf" loading="lazy" />
+            </div>
+            <div class="coach-showcase-card__quote">
+              <p>“PRECISION COACHING MEETS POSITIVE MENTORSHIP ON EVERY ARENA.”</p>
+              <span>CLAIRE BENNETT &amp; DANIEL VANCE • SPORTIVO FACULTY</span>
+            </div>
+          </div>
+
+          <div>
+            <span class="eyebrow">Section 07 • Coaching &amp; Development</span>
+            <h2 class="section-title" style="margin-bottom:14px;">GUIDED BY EXPERIENCE.<br /><span class="lime-word">DRIVEN BY PASSION.</span></h2>
+            <p class="about-manifesto" style="margin-bottom:10px;">Every discipline at Sportivo is led by federation-certified coaches who pair technical mastery with positive, athlete-first mentorship.</p>
+            <div class="coach-pillars">
+              <div class="coach-pillar"><span class="coach-pillar__num">01</span><span><strong>Skill-Based Coaching:</strong> Progressive drills tailored to every position and grip.</span></div>
+              <div class="coach-pillar"><span class="coach-pillar__num">02</span><span><strong>Individual Development:</strong> Quarterly personal growth scorecards &amp; video notes.</span></div>
+              <div class="coach-pillar"><span class="coach-pillar__num">03</span><span><strong>Performance Improvement:</strong> Measurable gains in reaction, power, and accuracy.</span></div>
+              <div class="coach-pillar"><span class="coach-pillar__num">04</span><span><strong>Fitness &amp; Conditioning:</strong> Age-safe speed, mobility, and injury prehab.</span></div>
+              <div class="coach-pillar"><span class="coach-pillar__num">05</span><span><strong>Teamwork &amp; Discipline:</strong> Respect, resilience, and leadership on every arena.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 08 — BUILT FOR BETTER PERFORMANCE
+         ===================================================================== -->
+    <section class="section section--midnight" id="sports-facilities">
+      <div class="container">
+        <div class="section-header reveal">
+          <div><span class="eyebrow">Section 08 • Dedicated Spaces</span><h2 class="section-title">BUILT FOR BETTER <span class="lime-word">PERFORMANCE.</span></h2></div>
+          <a href="facilities.html" class="btn btn--cyan-outline btn--sm">Full Facilities Tour →</a>
+        </div>
+        <div class="asym-gallery reveal">
+          <div class="asym-tile asym-tile--wide"><img src="assets/sport-hockey.jpg" alt="Outdoor Training Grounds" loading="lazy" /><div class="asym-tile__content"><span class="facility-pill" style="align-self:flex-start;margin-bottom:10px;">OUTDOOR GROUNDS</span><h3 class="facility-card__title">Outdoor Training Grounds &amp; Turf Arenas</h3><p style="color:#D2E8F4;font-size:0.9rem;">FIFA-standard football pitches, FIH water-based hockey turf, cricket oval, and 400m Mondo track.</p></div></div>
+          <div class="asym-tile asym-tile--med"><img src="assets/sport-swimming.jpg" alt="Swimming Facilities" loading="lazy" /><div class="asym-tile__content"><span class="facility-pill" style="align-self:flex-start;margin-bottom:10px;">AQUATICS CENTER</span><h3 class="facility-card__title">Swimming Facilities</h3><p style="color:#D2E8F4;font-size:0.9rem;">10-lane temperature-controlled 50m pool with underwater stroke cameras.</p></div></div>
+          <div class="asym-tile asym-tile--third"><img src="assets/sport-badminton.jpg" alt="Professional Sports Courts" loading="lazy" /><div class="asym-tile__content"><span class="facility-pill" style="align-self:flex-start;margin-bottom:8px;">COURTS</span><h3 class="facility-card__title" style="font-size:1.45rem;">Professional Sports Courts</h3></div></div>
+          <div class="asym-tile asym-tile--third"><img src="assets/sport-strength.jpg" alt="Fitness and Gym Zones" loading="lazy" /><div class="asym-tile__content"><span class="facility-pill" style="align-self:flex-start;margin-bottom:8px;">S&amp;C LAB</span><h3 class="facility-card__title" style="font-size:1.45rem;">Fitness &amp; Gym Zones</h3></div></div>
+          <div class="asym-tile asym-tile--third"><img src="assets/prog-elite.jpg" alt="Dedicated Practice Spaces" loading="lazy" /><div class="asym-tile__content"><span class="facility-pill" style="align-self:flex-start;margin-bottom:8px;">PRACTICE PODS</span><h3 class="facility-card__title" style="font-size:1.45rem;">Dedicated Practice Spaces</h3></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 09 — MORE THAN JUST PLAYING (Chamfered Vibrant Lime Benefit Tiles)
+         ===================================================================== -->
+    <section class="section section--ocean" id="benefits">
+      <div class="container">
+        <div class="section-header reveal">
+          <div><span class="eyebrow">Section 09 • Skills &amp; Benefits</span><h2 class="section-title">MORE THAN JUST <span class="lime-word">PLAYING.</span></h2></div>
+          <p class="section-subtitle">Six lifelong athletic and character outcomes forged inside every Sportivo arena.</p>
+        </div>
+
+        <div class="benefits-grid reveal">
+          <div class="benefit-card"><div class="benefit-card__top"><div class="benefit-card__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 7v10M18 7v10M3 9v6M21 9v6M6 12h12"/></svg></div><span class="benefit-card__num">01</span></div><h3 class="benefit-card__title">Physical Fitness</h3><p class="benefit-card__desc">Explosive agility, cardiovascular endurance, coordination, and joint durability.</p><span class="benefit-card__stat">+38% AGILITY INDEX</span></div>
+          <div class="benefit-card"><div class="benefit-card__top"><div class="benefit-card__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><span class="benefit-card__num">02</span></div><h3 class="benefit-card__title">Mental Strength</h3><p class="benefit-card__desc">Composure under match pressure, sharp focus, and resilience after setbacks.</p><span class="benefit-card__stat">PRESSURE POISE</span></div>
+          <div class="benefit-card"><div class="benefit-card__top"><div class="benefit-card__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg></div><span class="benefit-card__num">03</span></div><h3 class="benefit-card__title">Teamwork</h3><p class="benefit-card__desc">Communication, shared trust, and selfless execution across every squad.</p><span class="benefit-card__stat">SQUAD CHEMISTRY</span></div>
+          <div class="benefit-card"><div class="benefit-card__top"><div class="benefit-card__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg></div><span class="benefit-card__num">04</span></div><h3 class="benefit-card__title">Discipline</h3><p class="benefit-card__desc">Consistent preparation habits, punctuality, and respect for coaches and opponents.</p><span class="benefit-card__stat">DAILY HABITS</span></div>
+          <div class="benefit-card"><div class="benefit-card__top"><div class="benefit-card__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="12 2 15 9 22 9 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9 9 9 12 2"/></svg></div><span class="benefit-card__num">05</span></div><h3 class="benefit-card__title">Confidence</h3><p class="benefit-card__desc">Visible progress from beginner drills to standing tall on championship day.</p><span class="benefit-card__stat">94% RETENTION</span></div>
+          <div class="benefit-card"><div class="benefit-card__top"><div class="benefit-card__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg></div><span class="benefit-card__num">06</span></div><h3 class="benefit-card__title">Leadership</h3><p class="benefit-card__desc">Empowering captains and role models who elevate everyone around them.</p><span class="benefit-card__stat">CAPTAIN PATHWAY</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 10 — TAKE YOUR GAME TO THE NEXT LEVEL (Photo-Backed Brackets)
+         ===================================================================== -->
+    <section class="section section--midnight" id="tournaments">
+      <div class="container">
+        <div class="section-header reveal">
+          <div><span class="eyebrow">Section 10 • Tournaments &amp; Challenges</span><h2 class="section-title">TAKE YOUR GAME TO THE <span class="lime-word">NEXT LEVEL.</span></h2></div>
+          <p class="section-subtitle">32 annual events connecting academy squads, regional clubs, and individual time-trial champions.</p>
+        </div>
+
+        <div class="challenge-grid reveal">
+          <div class="challenge-card">
+            <div class="challenge-card__banner"><img src="assets/sport-football.jpg" alt="Academy Tournaments" loading="lazy" /><span class="challenge-card__tag">INTERNAL SERIES</span></div>
+            <div class="challenge-card__body"><div><h3 class="challenge-card__title">Academy Tournaments</h3><p style="font-size:0.9rem;color:#CFE6F2;">Monthly multi-sport festivals and graded knockouts across all 12 disciplines.</p></div><a href="events.html" class="pill-arrow-link">View Events <span class="pill-arrow-link__circle">→</span></a></div>
+          </div>
+
+          <div class="challenge-card">
+            <div class="challenge-card__banner"><img src="assets/sport-basketball.jpg" alt="Inter-Team Competitions" loading="lazy" /><span class="challenge-card__tag">REGIONAL LEAGUES</span></div>
+            <div class="challenge-card__body"><div><h3 class="challenge-card__title">Inter-Team Competitions</h3><p style="font-size:0.9rem;color:#CFE6F2;">Home-and-away fixtures against top city clubs and school athletic squads.</p></div><a href="events.html" class="pill-arrow-link">View Events <span class="pill-arrow-link__circle">→</span></a></div>
+          </div>
+
+          <div class="challenge-card">
+            <div class="challenge-card__banner"><img src="assets/sport-swimming.jpg" alt="Seasonal Sporting Events" loading="lazy" /><span class="challenge-card__tag">ANNUAL CUPS</span></div>
+            <div class="challenge-card__body"><div><h3 class="challenge-card__title">Seasonal Sporting Events</h3><p style="font-size:0.9rem;color:#CFE6F2;">Winter Floodlight Cup, Ocean Blue Swim Invitational, and Baseline Smash Open.</p></div><a href="events.html" class="pill-arrow-link">View Events <span class="pill-arrow-link__circle">→</span></a></div>
+          </div>
+
+          <div class="challenge-card">
+            <div class="challenge-card__banner"><img src="assets/prog-elite.jpg" alt="Individual Challenges" loading="lazy" /><span class="challenge-card__tag">PERSONAL BESTS</span></div>
+            <div class="challenge-card__body"><div><h3 class="challenge-card__title">Individual Challenges</h3><p style="font-size:0.9rem;color:#CFE6F2;">Quarterly sprint combine leaderboards, serve radar records, and 50m time trials.</p></div><a href="events.html" class="pill-arrow-link">View Events <span class="pill-arrow-link__circle">→</span></a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 11 — EVERY ATHLETE HAS A STORY
+         ===================================================================== -->
+    <section class="section section--ocean" id="athlete-stories">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Section 11 • Athlete Spotlights</span>
+            <h2 class="section-title">EVERY ATHLETE HAS A <span class="lime-word">STORY.</span></h2>
+            <p style="font-size:0.84rem;color:var(--text-muted);margin-top:6px;">Sample academy athlete profiles illustrating our multi-sport pathways.</p>
+          </div>
+          <div class="stories-header-controls">
+            <button class="circle-btn" id="prevStoryBtn" type="button" aria-label="Previous athlete story">←</button>
+            <button class="circle-btn" id="nextStoryBtn" type="button" aria-label="Next athlete story">→</button>
+          </div>
+        </div>
+        <div class="stories-slider reveal" id="storiesSlider">
+          <article class="story-card" data-story-idx="0"><div><div class="story-card__head"><img src="assets/sport-football.jpg" alt="Sample athlete Aarav Nair" class="story-card__avatar" /><div><h3 class="story-card__name">Aarav Nair</h3><div class="story-card__sport">Football • U18 Captain (Sample)</div></div></div><p class="story-card__quote" style="margin-top:14px;">“Combining track sprint blocks with 11v11 possession drills pushed my top speed to 34.2 km/h and earned a national camp call-up.”</p></div><span class="story-card__badge"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" style="vertical-align:-2px;margin-right:5px;" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>22 GOALS • REGIONAL CHAMPIONS</span></article>
+          <article class="story-card" data-story-idx="1"><div><div class="story-card__head"><img src="assets/sport-basketball.jpg" alt="Sample athlete Marcus Chen" class="story-card__avatar" /><div><h3 class="story-card__name">Marcus Chen</h3><div class="story-card__sport">Basketball • Guard (Sample)</div></div></div><p class="story-card__quote" style="margin-top:14px;">“Force-plate jump profiling and shot-arc telemetry helped me add 5 inches to my vertical leap and shoot 41% from deep.”</p></div><span class="story-card__badge"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" style="vertical-align:-2px;margin-right:5px;" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg>38-IN VERTICAL • DIV 1 MVP</span></article>
+          <article class="story-card" data-story-idx="2"><div><div class="story-card__head"><img src="assets/sport-swimming.jpg" alt="Sample athlete Ananya Rao" class="story-card__avatar" /><div><h3 class="story-card__name">Ananya Rao</h3><div class="story-card__sport">Swimming • 100m Free (Sample)</div></div></div><p class="story-card__quote" style="margin-top:14px;">“Underwater stroke camera sessions shaved 1.8 seconds off my 100m freestyle personal best inside a single season.”</p></div><span class="story-card__badge"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" style="vertical-align:-2px;margin-right:5px;" aria-hidden="true"><path d="M2 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M2 17c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg>3 AGE-GROUP RECORDS</span></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- OVERHEAD COURT REACH SHOWCASE ("STEP INTO THE COURT") -->
+    <section class="court-reach-banner" id="sports-court-reach">
+      <img class="court-reach-banner__img" src="assets/court-overhead-athlete.jpg" alt="Athlete leaping on Stadium Blue court reaching toward oversized electric lime ball" loading="lazy" />
+      <div class="court-reach-banner__scrim"></div>
+      <div class="container">
+        <div class="court-reach-banner__inner reveal">
+          <span class="eyebrow">Multi-Sport Pathways</span>
+          <h2 class="court-reach-banner__title">STEP INTO <span>THE COURT.</span></h2>
+          <p class="court-reach-banner__desc">
+            Whether mastering your first rally or chasing podium finishes, combine structured drills across all 12 Olympic &amp; field arenas with international coaching feedback.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:14px;">
+            <a href="programs.html" class="btn btn--lime">Explore Programs →</a>
+            <button type="button" class="btn btn--cyan-outline" data-open-booking>Book Free Trial</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 12 — VICTORY CUP STADIUM CTA (Inspired by Cup Reference)
+         ===================================================================== -->
+    <section class="cups-cta" id="sports-cta">
+      <div class="cups-cta__bg" aria-hidden="true"></div>
+      <div class="cups-cta__scrim" aria-hidden="true"></div>
+      <div class="container cups-cta__inner">
+        <div class="reveal" style="max-width:780px;margin:0 auto;">
+          <span class="cups-cta__pill">ACHIEVEMENTS • VICTORY IS IN THE DNA</span>
+          <h2 class="cta-title" style="margin-bottom:14px;">
+            FIND YOUR SPORT.<br /><span>OWN YOUR JOURNEY.</span>
+          </h2>
+          <p class="cta-desc" style="margin:0 auto 26px;">
+            Your passion deserves a place to grow. Explore the opportunities waiting for you at Sportivo.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:14px;">
+            <button type="button" class="btn btn--lime" data-open-booking>Join Sportivo →</button>
+            <a href="about.html#faq" class="btn btn--cyan-outline">Contact Us</a>
+          </div>
+        </div>
+
+        <!-- 4 Championship Trophies on Glowing Stadium Pedestals (Cup Reference) -->
+        <div class="cups-row reveal">
+          <div class="cup-pedestal">
+            <svg class="cup-svg" viewBox="0 0 100 120" fill="none">
+              <defs><linearGradient id="g1" x1="0" y1="0" x2="100" y2="120" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE680"/><stop offset="0.5" stop-color="#D4AF37"/><stop offset="1" stop-color="#7A5A00"/></linearGradient></defs>
+              <circle cx="50" cy="30" r="22" fill="url(#g1)"/>
+              <path d="M36 48C38 66 42 78 38 92H62C58 78 62 66 64 48H36Z" fill="url(#g1)"/>
+              <rect x="30" y="92" width="40" height="10" rx="3" fill="#087D9B" stroke="#00C9E8" stroke-width="1.5"/>
+              <rect x="22" y="102" width="56" height="10" rx="3" fill="#041A2B" stroke="#B8F51B" stroke-width="1.5"/>
+            </svg>
+            <span class="cup-label">Football Cup</span>
+          </div>
+
+          <div class="cup-pedestal">
+            <svg class="cup-svg" viewBox="0 0 100 120" fill="none">
+              <defs><linearGradient id="g2" x1="0" y1="0" x2="100" y2="120" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF0A8"/><stop offset="0.5" stop-color="#E0B434"/><stop offset="1" stop-color="#8A6400"/></linearGradient></defs>
+              <path d="M26 22H74L68 62C66 74 58 80 50 80C42 80 34 74 32 62L26 22Z" fill="url(#g2)"/>
+              <path d="M26 28H14C14 48 22 56 31 56" stroke="url(#g2)" stroke-width="5" stroke-linecap="round"/>
+              <path d="M74 28H86C86 48 78 56 69 56" stroke="url(#g2)" stroke-width="5" stroke-linecap="round"/>
+              <rect x="44" y="80" width="12" height="14" fill="url(#g2)"/>
+              <rect x="26" y="94" width="48" height="16" rx="4" fill="#041A2B" stroke="#B8F51B" stroke-width="1.5"/>
+            </svg>
+            <span class="cup-label">Academy Shield</span>
+          </div>
+
+          <div class="cup-pedestal">
+            <svg class="cup-svg" viewBox="0 0 100 120" fill="none">
+              <defs><linearGradient id="g3" x1="0" y1="0" x2="100" y2="120" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE680"/><stop offset="0.5" stop-color="#C89B22"/><stop offset="1" stop-color="#6E4E00"/></linearGradient></defs>
+              <path d="M24 18H76C74 48 64 72 50 76C36 72 26 48 24 18Z" fill="url(#g3)"/>
+              <path d="M24 24C12 24 10 46 26 52" stroke="url(#g3)" stroke-width="4.5" stroke-linecap="round"/>
+              <path d="M76 24C88 24 90 46 74 52" stroke="url(#g3)" stroke-width="4.5" stroke-linecap="round"/>
+              <rect x="45" y="76" width="10" height="18" fill="url(#g3)"/>
+              <rect x="28" y="94" width="44" height="16" rx="4" fill="#041A2B" stroke="#00C9E8" stroke-width="1.5"/>
+            </svg>
+            <span class="cup-label">Grand Slam Cup</span>
+          </div>
+
+          <div class="cup-pedestal">
+            <svg class="cup-svg" viewBox="0 0 100 120" fill="none">
+              <defs><linearGradient id="g4" x1="0" y1="0" x2="100" y2="120" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF2B2"/><stop offset="0.5" stop-color="#D4A429"/><stop offset="1" stop-color="#705100"/></linearGradient></defs>
+              <circle cx="50" cy="26" r="16" fill="url(#g4)"/>
+              <path d="M38 40L32 92H68L62 40H38Z" fill="url(#g4)"/>
+              <path d="M36 22C24 28 24 44 37 46" stroke="#00C9E8" stroke-width="3" stroke-linecap="round"/>
+              <path d="M64 22C76 28 76 44 63 46" stroke="#00C9E8" stroke-width="3" stroke-linecap="round"/>
+              <rect x="24" y="92" width="52" height="18" rx="4" fill="#041A2B" stroke="#B8F51B" stroke-width="1.5"/>
+            </svg>
+            <span class="cup-label">Champions Bowl</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 4-COLUMN PREMIUM FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" aria-label="SPORTIVO Footer Logo">
+            <span class="brand-logo__mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="34" height="34" fill="none">
+                <path d="M8 5H34L27 17H16L22 21L13 35H4L15 19H8L14 9H6L8 5Z" fill="#B8F51B"/>
+                <path d="M29 19L36 5H32L25 19H29Z" fill="#00C9E8"/>
+              </svg>
+            </span>
+            <span class="brand-logo__text-wrap">
+              <span class="brand-logo__wordmark">
+                <span class="brand-logo__sport">SPORT</span><span class="brand-logo__ivo">IVO</span>
+              </span>
+              <span class="brand-logo__tagline">PLAY • COMPETE • BELONG</span>
+            </span>
+          </a>
+          <p class="footer__about">
+            International multi-sport academy uniting 12 competitive disciplines, Olympic-standard arenas, and sports science under Midnight Blue and Electric Lime.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Explore Pages</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="teams.html">Team</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="facilities.html">Facilities</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Competitions</h4>
+          <ul class="footer__links">
+            <li><a href="tournaments.html">Tournaments</a></li>
+            <li><a href="rankings.html">Rankings</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="events.html">Events &amp; Matchday</a></li>
+            <li><a href="index.html#sport-challenge">Arena Challenge</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Support</h4>
+          <ul class="footer__links">
+            <li><a href="support.html">Support Desk</a></li>
+            <li><a href="faqs.html">FAQs</a></li>
+            <li><a href="academy-faqs.html">Academy FAQs</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Campus Hours &amp; Dispatch</h4>
+          <p style="font-size:0.9rem;color:#96BACD;margin-bottom:8px;">Mon – Sun: 05:30 – 23:00 (Floodlit Arenas)</p>
+          <p style="font-size:0.86rem;color:#88B0C5;">Get trial dates, tournament draws &amp; combine invites:</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="athlete@email.com" required aria-label="Email for newsletter" />
+            <button type="submit" class="btn btn--lime btn--sm">Join</button>
+          </form>
+          <div class="form-toast" id="newsletterToast" style="margin-top:10px;">Subscribed to Sportivo Matchday Dispatch!</div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 SPORTIVO International Multi-Sport Academy. All rights reserved.</span>
+        <span>Midnight Blue • Ocean Blue • Stadium Blue • Electric Lime • Electric Cyan</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="bookingModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="modal">
+      <button class="modal__close" id="closeBookingModal" type="button" aria-label="Close booking form">✕</button>
+      <span class="program-panel__tag">COMPLIMENTARY 60-MIN EVALUATION</span>
+      <h3 class="program-panel__title" id="bookingModalTitle" style="font-size:2rem;">JOIN SPORTIVO TRIAL</h3>
+      <form class="modal__form" id="bookingForm">
+        <div class="form-field"><label for="athleteName">Athlete Full Name</label><input type="text" id="athleteName" required /></div>
+        <div class="form-field"><label for="athleteEmail">Parent / Athlete Email</label><input type="email" id="athleteEmail" required /></div>
+        <div class="form-field"><label for="athleteSport">Primary Sport Interest</label><select id="athleteSport"><option>Football</option><option>Cricket</option><option>Tennis</option><option>Basketball</option><option>Badminton</option><option>Pickleball</option><option>Skating</option><option>Swimming</option><option>Athletics</option><option>Volleyball</option><option>Hockey</option><option>Fitness &amp; Gymnastics</option></select></div>
+        <button class="btn btn--lime" type="submit">Confirm Trial Request</button>
+        <div class="form-toast" id="bookingToast">Trial slot requested! Our Admissions Desk will send your stadium pass shortly.</div>
+      </form>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

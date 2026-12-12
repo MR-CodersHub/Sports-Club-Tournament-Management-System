@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Control Center — SPORTIVO | Club &amp; Tournament Management</title>
+  <link rel="icon" type="image/svg+xml" href="assets/sportivo-favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="admin-shell" id="adminApp">
+    <div class="admin-sidebar-backdrop" id="adminSidebarBackdrop" aria-hidden="true"></div>
+    <!-- SIDEBAR NAVIGATION -->
+    <aside class="admin-sidebar" id="adminSidebar" aria-label="Admin Control Menu">
+      <div class="admin-sidebar__head">
+        <a href="index.html" class="brand-logo" aria-label="SPORTIVO Back to Website">
+          <span class="brand-logo__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="36" height="36" fill="none">
+              <path d="M8 5H34L27 17H16L22 21L13 35H4L15 19H8L14 9H6L8 5Z" fill="#B8F51B"/>
+              <path d="M29 19L36 5H32L25 19H29Z" fill="#00C9E8"/>
+            </svg>
+          </span>
+          <span class="brand-logo__text-wrap">
+            <span class="brand-logo__wordmark"><span class="brand-logo__sport">SPORT</span><span class="brand-logo__ivo">IVO</span></span>
+            <span class="brand-logo__tagline">CONTROL CENTER</span>
+          </span>
+        </a>
+        <button type="button" class="admin-sidebar-close" id="adminSidebarClose" aria-label="Close navigation menu">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <div>
+        <div class="admin-nav-label">MAIN MENU</div>
+        <nav class="admin-nav-list" id="adminSidebarNav">
+          <button type="button" class="admin-nav-btn is-active" data-admin-view="overview"><svg class="admin-nav-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg><span>Dashboard</span></button>
+          <button type="button" class="admin-nav-btn" data-admin-view="athletes"><svg class="admin-nav-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Athletes Management</span></button>
+          <button type="button" class="admin-nav-btn" data-admin-view="teams"><svg class="admin-nav-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>Teams Management</span></button>
+          <button type="button" class="admin-nav-btn" data-admin-view="programs"><svg class="admin-nav-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><line x1="12" y1="3" x2="12" y2="6"/></svg><span>Sports Programs</span></button>
+          <button type="button" class="admin-nav-btn" data-admin-view="tournaments"><svg class="admin-nav-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg><span>Tournament Management</span></button>
+          <button type="button" class="admin-nav-btn" data-admin-view="fixtures"><svg class="admin-nav-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>Match Fixtures</span></button>
+          <button type="button" class="admin-nav-btn" data-admin-view="rankings"><svg class="admin-nav-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg><span>Results &amp; Rankings</span></button>
+          <button type="button" class="admin-nav-btn" data-admin-view="analytics"><svg class="admin-nav-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg><span>Performance Analytics</span></button>
+          <button type="button" class="admin-nav-btn" data-admin-view="membership"><svg class="admin-nav-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg><span>Membership Management</span></button>
+        </nav>
+      </div>
+
+      <div>
+        <div class="admin-nav-label">SYSTEM</div>
+        <nav class="admin-nav-list">
+          <button type="button" class="admin-nav-btn" data-admin-view="notifications"><svg class="admin-nav-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span>Notifications</span></button>
+          <button type="button" class="admin-nav-btn" data-admin-view="settings"><svg class="admin-nav-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span>Settings</span></button>
+          <a href="login.html" class="admin-nav-btn"><svg class="admin-nav-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg><span>Logout</span></a>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- MAIN WORKSPACE -->
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <div class="admin-topbar__left">
+          <button type="button" class="admin-mobile-toggle" id="adminSidebarToggle" aria-label="Toggle admin sidebar">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <a href="index.html" class="brand-logo admin-topbar-logo" aria-label="SPORTIVO Main Homepage">
+            <span class="brand-logo__mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="28" height="28" fill="none">
+                <path d="M8 5H34L27 17H16L22 21L13 35H4L15 19H8L14 9H6L8 5Z" fill="#B8F51B"/>
+                <path d="M29 19L36 5H32L25 19H29Z" fill="#00C9E8"/>
+              </svg>
+            </span>
+            <span class="brand-logo__text-wrap">
+              <span class="brand-logo__wordmark"><span class="brand-logo__sport">SPORT</span><span class="brand-logo__ivo">IVO</span></span>
+            </span>
+          </a>
+          <div class="admin-topbar__titles">
+            <span class="admin-topbar__sub">SPORTIVO OPS PORTAL</span>
+            <h2 id="adminViewTitle" class="admin-topbar__title">DASHBOARD OVERVIEW</h2>
+          </div>
+        </div>
+
+        <div class="admin-topbar__actions">
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark or light theme">
+            <svg id="themeIconSun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+            <svg id="themeIconMoon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          </button>
+          <div class="profile-menu-wrap" id="profileMenuWrap">
+            <button class="profile-menu-btn" id="profileMenuBtn" type="button" aria-label="Open profile menu" aria-expanded="false">
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </button>
+            <div class="profile-dropdown" id="profileDropdown" role="menu">
+              <div class="profile-dropdown__head">Switch Account View</div>
+              <a href="login.html" class="profile-dropdown__link" role="menuitem">Login <span>→</span></a>
+              <a href="register.html" class="profile-dropdown__link" role="menuitem">Register <span>→</span></a>
+              <a href="admin-dashboard.html" class="profile-dropdown__link" role="menuitem">Admin Dashboard <span>→</span></a>
+              <a href="user-dashboard.html" class="profile-dropdown__link" role="menuitem">User Dashboard <span>→</span></a>
+            </div>
+          </div>
+          <a href="user-dashboard.html" class="btn btn--cyan-outline btn--sm admin-user-view-btn">User View</a>
+          <a href="index.html" class="btn btn--lime btn--sm admin-main-site-btn">Main Website →</a>
+        </div>
+      </header>
+
+      <div class="admin-content">
+        <!-- ===============================================================
+             VIEW 01: MAIN OVERVIEW
+             =============================================================== -->
+        <section class="admin-view is-active" id="view-overview">
+          <div class="admin-welcome">
+            <div>
+              <span class="eyebrow" style="margin-bottom:4px;">Club Operations Command • Sample Telemetry</span>
+              <h1 class="section-title" style="font-size:clamp(1.85rem,3vw,2.5rem);">WELCOME BACK, <span class="lime-word">ADMIN DIRECTOR</span></h1>
+              <p style="font-size:0.9rem;color:var(--text-secondary);">Saturday Matchday Cycle • 12 Floodlit Arenas Active • Illustrative demonstration dashboard figures.</p>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <button type="button" class="btn btn--lime btn--sm" data-admin-jump="athletes">Approve Athletes</button>
+              <button type="button" class="btn btn--cyan-outline btn--sm" data-admin-jump="tournaments">+ Create Tournament</button>
+            </div>
+          </div>
+
+          <div class="dash-kpis">
+            <div class="dash-kpi-card"><span class="eyebrow" style="margin-bottom:0;">Total Athletes</span><strong>1,248</strong><span style="font-size:0.84rem;color:var(--lime);">↑ 12% this month (Sample)</span></div>
+            <div class="dash-kpi-card"><span class="eyebrow" style="margin-bottom:0;">Active Tournaments</span><strong>18</strong><span style="font-size:0.84rem;color:var(--text-secondary);">5 upcoming cups (Sample)</span></div>
+            <div class="dash-kpi-card"><span class="eyebrow" style="margin-bottom:0;">Registered Teams</span><strong>64</strong><span style="font-size:0.84rem;color:var(--text-secondary);">Across 8 sports (Sample)</span></div>
+            <div class="dash-kpi-card"><span class="eyebrow" style="margin-bottom:0;">Matches Played</span><strong>326</strong><span style="font-size:0.84rem;color:var(--text-secondary);">This season (Sample)</span></div>
+          </div>
+
+          <!-- Performance Overview Chart + Sports Distribution -->
+          <div class="admin-charts-row">
+            <div class="admin-panel">
+              <div class="admin-panel__head">
+                <h3>Performance &amp; Participation Overview</h3>
+                <span class="fixture-pill-status">Sample Curve</span>
+              </div>
+              <svg viewBox="0 0 600 190" style="width:100%;height:auto;" aria-label="Club wins and progression curve">
+                <line x1="30" y1="155" x2="575" y2="155" stroke="rgba(0,201,232,0.22)" stroke-width="1"/>
+                <line x1="30" y1="100" x2="575" y2="100" stroke="rgba(0,201,232,0.14)" stroke-dasharray="4 4"/>
+                <line x1="30" y1="45" x2="575" y2="45" stroke="rgba(0,201,232,0.14)" stroke-dasharray="4 4"/>
+                <polyline points="40,142 145,118 250,126 355,82 460,58 560,34" fill="none" stroke="#B8F51B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                <polyline points="40,150 145,134 250,114 355,102 460,86 560,64" fill="none" stroke="#00C9E8" stroke-width="2.5" stroke-dasharray="6 4"/>
+                <circle cx="355" cy="82" r="6" fill="#B8F51B"/><circle cx="460" cy="58" r="6" fill="#B8F51B"/><circle cx="560" cy="34" r="7" fill="#FFFFFF" stroke="#B8F51B" stroke-width="3"/>
+                <text x="40" y="176" fill="#8FB5CA" font-size="11">JUL</text><text x="145" y="176" fill="#8FB5CA" font-size="11">AUG</text><text x="250" y="176" fill="#8FB5CA" font-size="11">SEP</text><text x="355" y="176" fill="#8FB5CA" font-size="11">OCT</text><text x="460" y="176" fill="#8FB5CA" font-size="11">NOV</text><text x="550" y="176" fill="#B8F51B" font-size="11" font-weight="700">DEC</text>
+              </svg>
+            </div>
+
+            <div class="admin-panel">
+              <div class="admin-panel__head">
+                <h3>Sports Distribution</h3>
+                <span style="font-size:0.82rem;color:var(--text-muted);">1,248 Athletes (Sample)</span>
+              </div>
+              <div class="dist-bar-list">
+                <div class="dist-bar-row"><div class="dist-bar-row__meta"><span>Football</span><span>340 Athletes (27%)</span></div><div class="dist-bar-row__track"><div class="dist-bar-row__fill" style="width:86%;"></div></div></div>
+                <div class="dist-bar-row"><div class="dist-bar-row__meta"><span>Cricket</span><span>265 Athletes (21%)</span></div><div class="dist-bar-row__track"><div class="dist-bar-row__fill" style="width:68%;"></div></div></div>
+                <div class="dist-bar-row"><div class="dist-bar-row__meta"><span>Basketball</span><span>215 Athletes (17%)</span></div><div class="dist-bar-row__track"><div class="dist-bar-row__fill" style="width:55%;"></div></div></div>
+                <div class="dist-bar-row"><div class="dist-bar-row__meta"><span>Tennis &amp; Badminton</span><span>238 Athletes (19%)</span></div><div class="dist-bar-row__track"><div class="dist-bar-row__fill" style="width:62%;"></div></div></div>
+                <div class="dist-bar-row"><div class="dist-bar-row__meta"><span>Swimming &amp; Track</span><span>190 Athletes (16%)</span></div><div class="dist-bar-row__track"><div class="dist-bar-row__fill" style="width:48%;"></div></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Upcoming Matches + Athlete Registrations Table -->
+          <div class="admin-charts-row">
+            <div class="admin-panel">
+              <div class="admin-panel__head">
+                <h3>Athlete Registrations Queue</h3>
+                <div style="display:flex;align-items:center;gap:8px;">
+                  <span class="table-scroll-hint">Swipe →</span>
+                  <span class="fixture-pill-status"><span id="adminPendingCount">03</span> Pending</span>
+                </div>
+              </div>
+              <div class="ranking-table-wrap admin-scroll-table">
+                <table class="ranking-table">
+                  <thead><tr><th>Athlete</th><th>Sport</th><th>Plan</th><th>Action</th></tr></thead>
+                  <tbody id="adminQueueBody">
+                    <tr><td><strong>Riya Kapoor</strong></td><td>Tennis Singles</td><td>Pro Tier</td><td><button type="button" class="btn btn--lime btn--sm" data-admin-approve>Approve</button></td></tr>
+                    <tr><td><strong>Karthik Rao</strong></td><td>Football U19</td><td>Squad Tryout</td><td><button type="button" class="btn btn--lime btn--sm" data-admin-approve>Approve</button></td></tr>
+                    <tr><td><strong>Meera Nair</strong></td><td>Swimming 50m</td><td>Elite Combine</td><td><button type="button" class="btn btn--lime btn--sm" data-admin-approve>Approve</button></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="admin-panel">
+              <div class="admin-panel__head">
+                <h3>Upcoming Matches &amp; Recent Activity</h3>
+              </div>
+              <div class="activity-timeline">
+                <div class="activity-item"><div><strong>Sportivo XI vs Apex United</strong><div style="font-size:0.82rem;color:var(--text-secondary);">Football Championship • Arena A Turf • Dec 19 (Sample)</div></div></div>
+                <div class="activity-item"><div><strong>Eagles XI vs Strikers XI</strong><div style="font-size:0.82rem;color:var(--text-secondary);">Cricket Premier Cup • Main Oval • Toss Pending</div></div></div>
+                <div class="activity-item"><div><strong>New Coach Onboarding Approved</strong><div style="font-size:0.82rem;color:var(--text-secondary);">UEFA Tactical Analytics Module synced to Hub</div></div></div>
+                <div class="activity-item"><div><strong>Top Athlete Alert: Aarav Nair (#1)</strong><div style="font-size:0.82rem;color:var(--text-secondary);">980 Power Index PTS • 18-Match Home Streak</div></div></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 02: ATHLETES MANAGEMENT -->
+        <section class="admin-view" id="view-athletes">
+          <div class="admin-panel">
+            <div class="admin-panel__head">
+              <h3>Athletes Directory &amp; Approvals</h3>
+              <div style="display:flex;align-items:center;gap:8px;">
+                <span class="table-scroll-hint">Swipe →</span>
+                <span class="fixture-pill-status">Sample Roster Data</span>
+              </div>
+            </div>
+            <div class="ranking-table-wrap admin-scroll-table">
+              <table class="ranking-table">
+                <thead><tr><th>Athlete Name</th><th>Sport Category</th><th>Squad</th><th>Membership</th><th>Status</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Aarav Nair</strong></td><td>Football</td><td>Midnight XI U18</td><td>Elite Pass</td><td><span class="fixture-pill-status">Active</span></td></tr>
+                  <tr><td><strong>Maya Thompson</strong></td><td>Basketball</td><td>Varsity Five</td><td>Pro Pass</td><td><span class="fixture-pill-status">Active</span></td></tr>
+                  <tr><td><strong>Elena Rostova</strong></td><td>Tennis</td><td>Baseline Squad</td><td>Elite Pass</td><td><span class="fixture-pill-status">Active</span></td></tr>
+                  <tr><td><strong>Devansh Patel</strong></td><td>Cricket</td><td>Senior Cricket XI</td><td>Pro Pass</td><td><span class="fixture-pill-status">Active</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 03: TEAMS MANAGEMENT -->
+        <section class="admin-view" id="view-teams">
+          <div class="admin-panel">
+            <div class="admin-panel__head">
+              <h3>Create or Edit Representative Team</h3>
+              <span class="table-scroll-hint">Swipe →</span>
+            </div>
+            <form class="admin-form-inline" id="adminCreateTeamForm">
+              <div class="form-field"><label for="newTeamName">Team Name</label><input type="text" id="newTeamName" placeholder="e.g., Harbor Blazers" required /></div>
+              <div class="form-field"><label for="newTeamSport">Sport</label><select id="newTeamSport"><option>Football</option><option>Cricket</option><option>Basketball</option><option>Tennis</option><option>Badminton</option><option>Athletics</option></select></div>
+              <div class="form-field"><label for="newTeamCoach">Head Coach</label><input type="text" id="newTeamCoach" placeholder="e.g., Coach Julian Vance" required /></div>
+              <button type="submit" class="btn btn--lime">+ Create Team</button>
+            </form>
+            <div class="ranking-table-wrap admin-scroll-table">
+              <table class="ranking-table">
+                <thead><tr><th>Team Name</th><th>Sport</th><th>Head Coach</th><th>Win Rate (Sample)</th></tr></thead>
+                <tbody id="adminTeamsTable">
+                  <tr><td><strong>Midnight XI</strong></td><td>Football</td><td>Julian Vance</td><td>84%</td></tr>
+                  <tr><td><strong>Varsity Five</strong></td><td>Basketball</td><td>Marcus Brooks</td><td>81%</td></tr>
+                  <tr><td><strong>Eagles Cricket XI</strong></td><td>Cricket</td><td>Rohan Kapoor</td><td>76%</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 04: SPORTS PROGRAMS -->
+        <section class="admin-view" id="view-programs">
+          <div class="admin-panel">
+            <div class="admin-panel__head">
+              <h3>Academy Pathways &amp; Add Sports Program</h3>
+              <span class="table-scroll-hint">Swipe →</span>
+            </div>
+            <form class="admin-form-inline" id="adminCreateProgramForm">
+              <div class="form-field"><label for="newProgName">Program Title</label><input type="text" id="newProgName" placeholder="e.g., Speed &amp; Agility Track Clinic" required /></div>
+              <div class="form-field"><label for="newProgAge">Age Bracket</label><select id="newProgAge"><option>Ages 6–10</option><option>Ages 11–14</option><option>Ages 15–18</option><option>All Ages / 18+</option></select></div>
+              <div class="form-field"><label for="newProgArena">Primary Arena</label><select id="newProgArena"><option>Zone A Hybrid Turf</option><option>Olympic Aquatics 50m</option><option>Show Court &amp; Hardwood</option><option>Athletics Sprint Track</option></select></div>
+              <button type="submit" class="btn btn--lime">+ Add Program</button>
+            </form>
+            <div class="dist-bar-list" id="adminProgramsList" style="margin-bottom:22px;">
+              <div class="dist-bar-row"><div class="dist-bar-row__meta"><span>Foundation Movement (Ages 6–10)</span><span>92% Enrolled</span></div><div class="dist-bar-row__track"><div class="dist-bar-row__fill" style="width:92%;"></div></div></div>
+              <div class="dist-bar-row"><div class="dist-bar-row__meta"><span>Development Squads (Ages 11–14)</span><span>84% Enrolled</span></div><div class="dist-bar-row__track"><div class="dist-bar-row__fill" style="width:84%;"></div></div></div>
+              <div class="dist-bar-row"><div class="dist-bar-row__meta"><span>Elite Academy Residency (Ages 15–18)</span><span>78% Enrolled</span></div><div class="dist-bar-row__track"><div class="dist-bar-row__fill" style="width:78%;"></div></div></div>
+              <div class="dist-bar-row"><div class="dist-bar-row__meta"><span>Pro Combine &amp; Adult Fitness (18+)</span><span>69% Enrolled</span></div><div class="dist-bar-row__track"><div class="dist-bar-row__fill" style="width:69%;"></div></div></div>
+              <div class="dist-bar-row"><div class="dist-bar-row__meta"><span>Championship Holiday &amp; Matchplay Camp (Multi-Sport)</span><span>81% Enrolled</span></div><div class="dist-bar-row__track"><div class="dist-bar-row__fill" style="width:81%;"></div></div></div>
+            </div>
+            <div class="ranking-table-wrap admin-scroll-table">
+              <table class="ranking-table">
+                <thead><tr><th>Program Name (Sample)</th><th>Bracket</th><th>Arena Location</th><th>Status</th></tr></thead>
+                <tbody id="adminProgramsTable">
+                  <tr><td><strong>Foundation Movement</strong></td><td>Ages 6–10</td><td>Zone A Hybrid Turf</td><td><span class="fixture-pill-status">Open</span></td></tr>
+                  <tr><td><strong>Development Squads</strong></td><td>Ages 11–14</td><td>Show Court &amp; Hardwood</td><td><span class="fixture-pill-status">Open</span></td></tr>
+                  <tr><td><strong>Elite Academy Residency</strong></td><td>Ages 15–18</td><td>240fps Motion Lab</td><td><span class="fixture-pill-status">Limited</span></td></tr>
+                  <tr><td><strong>Pro Combine &amp; Adults</strong></td><td>All Ages / 18+</td><td>Olympic Aquatics 50m</td><td><span class="fixture-pill-status">Open</span></td></tr>
+                  <tr><td><strong>Championship Holiday &amp; Matchplay Camp</strong></td><td>Multi-Sport</td><td>Zone A &amp; Main Oval</td><td><span class="fixture-pill-status">Enrolling</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 05: TOURNAMENT MANAGEMENT -->
+        <section class="admin-view" id="view-tournaments">
+          <div class="admin-panel">
+            <div class="admin-panel__head">
+              <h3>Tournament Creation &amp; Registration</h3>
+              <span class="table-scroll-hint">Swipe →</span>
+            </div>
+            <form class="admin-form-inline" id="adminCreateTourForm">
+              <div class="form-field"><label for="newTourName">Tournament Name</label><input type="text" id="newTourName" placeholder="e.g., Spring Stadium Open" required /></div>
+              <div class="form-field"><label for="newTourCat">Sport Category</label><select id="newTourCat"><option>Multi-Sport</option><option>Football</option><option>Cricket</option><option>Tennis</option></select></div>
+              <div class="form-field"><label for="newTourStatus">Status</label><select id="newTourStatus"><option>Registration Open</option><option>Upcoming</option></select></div>
+              <button type="submit" class="btn btn--lime">+ Launch Cup</button>
+            </form>
+            <div class="ranking-table-wrap admin-scroll-table">
+              <table class="ranking-table">
+                <thead><tr><th>Tournament</th><th>Category</th><th>Status</th><th>Inspect</th></tr></thead>
+                <tbody id="adminToursTable">
+                  <tr><td><strong>Sportivo Inter-Academy Cup</strong></td><td>Multi-Sport</td><td><span class="fixture-pill-status">Registration Open</span></td><td><a href="tournament-detail.html?event=flagship" class="team-showcase-card__btn">Open Page →</a></td></tr>
+                  <tr><td><strong>Football Championship</strong></td><td>Football</td><td><span class="fixture-pill-status">Registration Open</span></td><td><a href="tournament-detail.html?event=football" class="team-showcase-card__btn">Open Page →</a></td></tr>
+                  <tr><td><strong>Cricket Premier Cup</strong></td><td>Cricket</td><td><span class="fixture-pill-status">Upcoming</span></td><td><a href="tournament-detail.html?event=cricket" class="team-showcase-card__btn">Open Page →</a></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 06: MATCH FIXTURES -->
+        <section class="admin-view" id="view-fixtures">
+          <div class="admin-panel">
+            <div class="admin-panel__head">
+              <h3>Match Fixtures Operations Schedule</h3>
+              <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                <span class="table-scroll-hint">Swipe →</span>
+                <a href="tournaments.html#match-fixtures" class="btn btn--cyan-outline btn--sm">Public Fixtures →</a>
+              </div>
+            </div>
+            <div class="ranking-table-wrap admin-scroll-table">
+              <table class="ranking-table">
+                <thead><tr><th>Match Pairing (Sample)</th><th>Sport</th><th>Venue</th><th>Window</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Team Alpha vs Team Beta</strong></td><td>Football</td><td>Arena A Hybrid Turf</td><td>19:00 Floodlit</td></tr>
+                  <tr><td><strong>Team Eagles vs Team Strikers</strong></td><td>Cricket</td><td>Main Turf Oval</td><td>17:30 Twilight</td></tr>
+                  <tr><td><strong>Team Blue vs Team White</strong></td><td>Basketball</td><td>Arena C Hardwood</td><td>19:00 Tip-Off</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 07: RESULTS & RANKINGS -->
+        <section class="admin-view" id="view-rankings">
+          <div class="admin-panel">
+            <div class="admin-panel__head">
+              <h3>Club Points Table Ledger</h3>
+              <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                <span class="table-scroll-hint">Swipe →</span>
+                <a href="rankings.html" class="btn btn--lime btn--sm">Public Leaderboard →</a>
+              </div>
+            </div>
+            <div class="ranking-table-wrap admin-scroll-table">
+              <table class="ranking-table">
+                <thead><tr><th>Rank</th><th>Club (Sample)</th><th>Played</th><th>Points</th></tr></thead>
+                <tbody>
+                  <tr class="ranking-row--first"><td><strong>01</strong></td><td>Team Alpha</td><td>12</td><td><strong class="rank-pts-cell">32</strong></td></tr>
+                  <tr><td><strong>02</strong></td><td>Team Titans</td><td>12</td><td><strong class="rank-pts-cell">28</strong></td></tr>
+                  <tr><td><strong>03</strong></td><td>Team Strikers</td><td>11</td><td><strong class="rank-pts-cell">25</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 08: PERFORMANCE ANALYTICS -->
+        <section class="admin-view" id="view-analytics">
+          <div class="admin-panel">
+            <div class="admin-panel__head"><h3>Division Win Rates &amp; Telemetry</h3></div>
+            <div class="dist-bar-list">
+              <div class="dist-bar-row"><div class="dist-bar-row__meta"><span>Midnight XI Win Percentage</span><span>84%</span></div><div class="dist-bar-row__track"><div class="dist-bar-row__fill" style="width:84%;"></div></div></div>
+              <div class="dist-bar-row"><div class="dist-bar-row__meta"><span>Varsity Five Shot Efficiency</span><span>78%</span></div><div class="dist-bar-row__track"><div class="dist-bar-row__fill" style="width:78%;"></div></div></div>
+              <div class="dist-bar-row"><div class="dist-bar-row__meta"><span>Force-Plate Sprint Gains YoY</span><span>91%</span></div><div class="dist-bar-row__track"><div class="dist-bar-row__fill" style="width:91%;"></div></div></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 09: MEMBERSHIP MANAGEMENT -->
+        <section class="admin-view" id="view-membership">
+          <div class="admin-panel">
+            <div class="admin-panel__head">
+              <h3>Membership Plans Distribution (Sample)</h3>
+              <span class="table-scroll-hint">Swipe →</span>
+            </div>
+            <div class="dash-kpis" style="margin-bottom:20px;">
+              <div class="dash-kpi-card"><span class="eyebrow" style="margin-bottom:0;">Basic ($0)</span><strong>420</strong></div>
+              <div class="dash-kpi-card"><span class="eyebrow" style="margin-bottom:0;">Pro ($29)</span><strong>610</strong></div>
+              <div class="dash-kpi-card"><span class="eyebrow" style="margin-bottom:0;">Elite ($49)</span><strong>218</strong></div>
+              <div class="dash-kpi-card"><span class="eyebrow" style="margin-bottom:0;">Renewal Rate</span><strong>94%</strong></div>
+            </div>
+            <div class="ranking-table-wrap admin-scroll-table">
+              <table class="ranking-table">
+                <thead><tr><th>Tier Plan</th><th>Monthly Rate</th><th>Access Scope</th><th>Members (Sample)</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Starter / Basic</strong></td><td>$0 / mo</td><td>Open Trial &amp; Community Hub</td><td>420 Active</td></tr>
+                  <tr><td><strong>All-Arena Pro</strong></td><td>$29 / mo</td><td>12 Arenas + Telemetry Tracking</td><td>610 Active</td></tr>
+                  <tr><td><strong>Elite Performance</strong></td><td>$49 / mo</td><td>1-on-1 Coaching + Video Lab</td><td>218 Active</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 10: NOTIFICATIONS -->
+        <section class="admin-view" id="view-notifications">
+          <div class="admin-panel">
+            <div class="admin-panel__head"><h3>System Notifications</h3></div>
+            <div class="activity-timeline">
+              <div class="activity-item"><div><strong>3 New Trial Registrations Awaiting Review</strong><div style="font-size:0.82rem;color:var(--text-secondary);">Queued under Athletes Management.</div></div></div>
+              <div class="activity-item"><div><strong>Zone A Lighting Maintenance Passed</strong><div style="font-size:0.82rem;color:var(--text-secondary);">1,500 Lux calibrated until 23:00.</div></div></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 11: SETTINGS -->
+        <section class="admin-view" id="view-settings">
+          <div class="admin-panel">
+            <div class="admin-panel__head"><h3>Portal &amp; Campus Preferences</h3></div>
+            <p style="color:var(--text-secondary);margin-bottom:14px;">Use the top-right moon/sun switch to toggle Dark/Light presentation, or return to the public Sportivo website.</p>
+            <a href="index.html" class="btn btn--lime">Return to Sportivo Homepage →</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

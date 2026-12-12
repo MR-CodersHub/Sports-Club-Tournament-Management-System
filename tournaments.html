@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPORTIVO Tournaments — Live Competition Hub, Fixtures, Brackets &amp; Highlights</title>
+  <link rel="icon" type="image/svg+xml" href="assets/sportivo-favicon.svg" />
+  <meta name="description" content="Explore SPORTIVO upcoming tournaments, filterable match fixtures, demonstration scoreboards, interactive knockout brackets, past champions, and championship gallery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand-logo" aria-label="SPORTIVO Home">
+        <span class="brand-logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="38" height="38" fill="none">
+            <path d="M8 5H34L27 17H16L22 21L13 35H4L15 19H8L14 9H6L8 5Z" fill="#B8F51B"/>
+            <path d="M29 19L36 5H32L25 19H29Z" fill="#00C9E8"/>
+          </svg>
+        </span>
+        <span class="brand-logo__text-wrap">
+          <span class="brand-logo__wordmark"><span class="brand-logo__sport">SPORT</span><span class="brand-logo__ivo">IVO</span></span>
+          <span class="brand-logo__tagline">PLAY • COMPETE • BELONG</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="sports.html" class="nav-link">Sports</a>
+        <a href="teams.html" class="nav-link">Team</a>
+        <a href="tournaments.html" class="nav-link is-active">Tournaments</a>
+        <a href="rankings.html" class="nav-link">Rankings</a>
+        <a href="membership.html" class="nav-link">Membership</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark or light theme">
+          <svg id="themeIconSun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+          <svg id="themeIconMoon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <div class="profile-menu-wrap" id="profileMenuWrap">
+          <button class="profile-menu-btn" id="profileMenuBtn" type="button" aria-label="Open profile menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </button>
+          <div class="profile-dropdown" id="profileDropdown" role="menu">
+            <div class="profile-dropdown__head">Athlete &amp; Admin Portal</div>
+            <a href="login.html" class="profile-dropdown__link" role="menuitem">Login <span>→</span></a>
+            <a href="register.html" class="profile-dropdown__link" role="menuitem">Register <span>→</span></a>
+            <a href="admin-dashboard.html" class="profile-dropdown__link" role="menuitem">Admin Dashboard <span>→</span></a>
+            <a href="user-dashboard.html" class="profile-dropdown__link" role="menuitem">User Dashboard <span>→</span></a>
+          </div>
+        </div>
+        <a class="btn btn--lime btn--sm" href="membership.html">Register Squad</a>
+        <button class="nav-hamburger" id="navHamburger" type="button" aria-label="Open mobile menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <a href="index.html" class="mobile-nav__link">Home <span>→</span></a>
+    <a href="about.html" class="mobile-nav__link">About <span>→</span></a>
+    <a href="sports.html" class="mobile-nav__link">Sports <span>→</span></a>
+    <a href="teams.html" class="mobile-nav__link">Team <span>→</span></a>
+    <a href="tournaments.html" class="mobile-nav__link is-active">Tournaments <span>→</span></a>
+    <a href="rankings.html" class="mobile-nav__link">Rankings <span>→</span></a>
+    <a href="membership.html" class="mobile-nav__link">Membership <span>→</span></a>
+    <a href="contact.html" class="mobile-nav__link">Contact <span>→</span></a>
+    <a class="btn btn--lime" style="margin-top:16px;" href="membership.html">Register for a Tournament</a>
+  </div>
+
+  <main>
+    <!-- =====================================================================
+         SECTION 01 — TOURNAMENT HERO (2-Player Left & Right Centered Matchday)
+         ===================================================================== -->
+    <section class="tour-faceoff-hero" id="tour-hero">
+      <div class="tour-hero__bg" aria-hidden="true"></div>
+      <div class="tour-hero__vignette" aria-hidden="true"></div>
+      <div class="hero__lights" aria-hidden="true">
+        <div class="floodlight floodlight--left"></div>
+        <div class="floodlight floodlight--center"></div>
+        <div class="floodlight floodlight--right"></div>
+      </div>
+
+      <div class="container tour-faceoff-stage" id="tour-faceoff-stage">
+        <!-- Left Wing Player -->
+        <div class="tour-wing-player tour-wing-player--left reveal">
+          <div class="tour-wing-frame">
+            <img src="assets/sport-football.jpg" alt="Left contender representing Sportivo Midnight XI" />
+          </div>
+          <div class="tour-wing-crest">
+            <span class="tour-wing-crest__dot" aria-hidden="true"></span>
+            <span>SPORTIVO MIDNIGHT XI</span>
+          </div>
+        </div>
+
+        <!-- Centered Headline & Matchup Card ("THE PEOPLE BEHIND THE PASSION") -->
+        <div class="tour-faceoff-center reveal" data-delay="1">
+          <div class="about-hero__crumb" style="margin-bottom:8px;">
+            <a href="index.html">Home</a> <span>/</span> <span>Tournaments &amp; Cups</span>
+          </div>
+          <span class="tour-faceoff-kicker">TODAY IS MATCHDAY • 01</span>
+          <h1 class="tour-faceoff-title">
+            THE PEOPLE BEHIND<br /><span>THE PASSION.</span>
+          </h1>
+          <div class="tour-lime-banner">/// LET THE BATTLE BEGIN ///</div>
+          <p class="tour-faceoff-sub">
+            Two squads. One championship crown. Explore upcoming tournaments, follow live matchday schedules, and click any event to open its dedicated detail portal.
+          </p>
+
+          <div class="tour-vs-box" aria-label="Sample Matchday Preview">
+            <div class="tour-vs-box__row">
+              <div class="tour-vs-team">
+                <div class="tour-vs-badge">SPT</div>
+                <strong style="font-size:0.84rem;color:#FFFFFF;">SPORTIVO XI</strong>
+              </div>
+              <div class="tour-vs-circle">VS</div>
+              <div class="tour-vs-team">
+                <div class="tour-vs-badge">APX</div>
+                <strong style="font-size:0.84rem;color:#FFFFFF;">APEX UNITED</strong>
+              </div>
+            </div>
+            <div style="font-size:0.78rem;color:var(--cyan);font-weight:700;letter-spacing:0.06em;text-transform:uppercase;margin-bottom:14px;">
+              FLOODLIT OPEN • ARENA A TURF STADIUM (SAMPLE)
+            </div>
+            <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;">
+              <a href="tournament-detail.html?event=flagship" class="btn btn--lime btn--sm">View Flagship Tournament →</a>
+              <a href="#upcoming-tournaments" class="btn btn--cyan-outline btn--sm">Explore All Draws ↓</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Wing Player -->
+        <div class="tour-wing-player tour-wing-player--right reveal" data-delay="2">
+          <div class="tour-wing-frame">
+            <img src="assets/gear-athlete-portrait.jpg" alt="Right challenger representing Apex Contenders" />
+          </div>
+          <div class="tour-wing-crest" style="border-color:rgba(184,245,27,0.48);">
+            <span>APEX CONTENDERS</span>
+            <span class="tour-wing-crest__dot" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Bottom 4-Pillar Matchday Bar -->
+      <div class="tour-hero-features">
+        <div class="container">
+          <div class="tour-hero-features__grid">
+            <div class="tour-hero-feat">
+              <div class="tour-hero-feat__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+              <div><strong>Live Scores</strong><span>Demo Scoreboard Updates</span></div>
+            </div>
+            <div class="tour-hero-feat">
+              <div class="tour-hero-feat__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20V10M18 20V4M6 20v-4"/></svg></div>
+              <div><strong>Match Stats</strong><span>In-Depth Telemetry</span></div>
+            </div>
+            <div class="tour-hero-feat">
+              <div class="tour-hero-feat__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 4h12v5a6 6 0 0 1-12 0V4z"/><path d="M12 15v5M8 20h8"/></svg></div>
+              <div><strong>Bracket Trees</strong><span>Quarter-Finals To Final</span></div>
+            </div>
+            <div class="tour-hero-feat">
+              <div class="tour-hero-feat__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 3 19 12 5 21 5 3"/></svg></div>
+              <div><strong>Highlights</strong><span>Dedicated Event Pages</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 02 — FEATURED TOURNAMENT SPOTLIGHT
+         ===================================================================== -->
+    <section class="section section--ocean" id="featured-tournament">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">02 · Featured Event (Sample Demonstration Data)</span>
+            <h2 class="section-title">THE BIGGEST STAGE. <span class="lime-word">THE BIGGEST MOMENTS.</span></h2>
+          </div>
+          <p class="section-subtitle">Flagship multi-arena tournament spotlight showcasing schedule dates, stadium venue, and registration pathway.</p>
+        </div>
+
+        <div class="tour-featured-split reveal">
+          <div class="tour-featured-media">
+            <img src="assets/prog-elite.jpg" alt="Sportivo Stadium Series floodlit championship training and matchday atmosphere" />
+            <span class="tour-featured-badge">Sample Event • Registration Open</span>
+          </div>
+
+          <div>
+            <span class="eyebrow">Multi-Sport • Football, Hoops &amp; Rackets</span>
+            <h3 class="section-title" style="font-size:clamp(2rem,3.4vw,2.7rem);margin-bottom:10px;">
+              SPORTIVO INTER-ACADEMY <span class="lime-word">CHAMPIONSHIP CUP</span>
+            </h3>
+            <p style="color:var(--text-secondary);">
+              A ten-day floodlit championship festival bringing academy squads, junior contenders, and visiting club teams onto FIFA turf pitches, FIBA hardwood courts, and Plexipave center courts.
+            </p>
+
+            <div class="tour-meta-grid">
+              <div class="tour-meta-box"><span>Sport Category</span><strong>Multi-Sport Flagship (6 Arenas)</strong></div>
+              <div class="tour-meta-box"><span>Dates (Sample)</span><strong>14 Nov – 24 Nov 2026 (TBA Exact)</strong></div>
+              <div class="tour-meta-box"><span>Venue</span><strong>Sportivo Main Stadium &amp; Indoor Hall</strong></div>
+              <div class="tour-meta-box"><span>Registration Status</span><strong>Open · Sample Preview</strong></div>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:12px;">
+              <a href="tournament-detail.html?event=flagship" class="btn btn--lime">View Tournament →</a>
+              <a href="membership.html" class="btn btn--cyan-outline">Register via Membership</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 03 — UPCOMING TOURNAMENTS (Filterable 6-Card Competition Grid)
+         ===================================================================== -->
+    <section class="section section--midnight" id="upcoming-tournaments">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">03 · Upcoming Calendar (Sample Competitions)</span>
+            <h2 class="section-title">WHAT'S COMING <span class="lime-word">NEXT?</span></h2>
+          </div>
+          <a href="#match-fixtures" class="pill-arrow-link">View All Tournaments &amp; Fixtures <span class="pill-arrow-link__circle">↓</span></a>
+        </div>
+
+        <div class="filter-bar reveal" id="upcomingFilters" role="tablist" aria-label="Filter upcoming tournaments by category">
+          <button type="button" class="filter-pill is-active" data-tour-filter="all">All Sports (06)</button>
+          <button type="button" class="filter-pill" data-tour-filter="team">Team Field</button>
+          <button type="button" class="filter-pill" data-tour-filter="court">Indoor Court</button>
+          <button type="button" class="filter-pill" data-tour-filter="racket">Racket Sports</button>
+          <button type="button" class="filter-pill" data-tour-filter="track">Track &amp; Meet</button>
+        </div>
+
+        <div class="tour-upcoming-grid" id="upcomingGrid">
+          <article class="tour-event-card reveal" data-tour-cat="team">
+            <div class="tour-event-card__media">
+              <img src="assets/sport-football.jpg" alt="Football Championship under stadium floodlights" loading="lazy" />
+              <span class="tour-event-card__status">Registration Open · Sample</span>
+              <span class="tour-event-card__sport">Football</span>
+            </div>
+            <div class="tour-event-card__body">
+              <h3>FOOTBALL CHAMPIONSHIP</h3>
+              <p class="tour-event-card__info">11v11 U16 &amp; U19 team knockout competition under 1,500-lux stadium turf floodlights.</p>
+              <div class="tour-event-card__foot">
+                <span>Date: TBA • Arena A Turf</span>
+                <a href="tournament-detail.html?event=football" class="team-showcase-card__btn">View Details →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-event-card reveal" data-delay="1" data-tour-cat="team">
+            <div class="tour-event-card__media">
+              <img src="assets/sport-cricket.jpg" alt="Cricket Premier Cup center turf wicket" loading="lazy" />
+              <span class="tour-event-card__status">Upcoming · Sample</span>
+              <span class="tour-event-card__sport">Cricket</span>
+            </div>
+            <div class="tour-event-card__body">
+              <h3>CRICKET PREMIER CUP</h3>
+              <p class="tour-event-card__info">T20 floodlit team competition uniting academy squads with automated speed-ball analysis.</p>
+              <div class="tour-event-card__foot">
+                <span>Date: TBA • Oval &amp; Turf Nets</span>
+                <a href="tournament-detail.html?event=cricket" class="team-showcase-card__btn">View Details →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-event-card reveal" data-delay="2" data-tour-cat="court">
+            <div class="tour-event-card__media">
+              <img src="assets/sport-basketball.jpg" alt="Basketball League on maple hardwood court" loading="lazy" />
+              <span class="tour-event-card__status">Upcoming · Sample</span>
+              <span class="tour-event-card__sport">Basketball</span>
+            </div>
+            <div class="tour-event-card__body">
+              <h3>BASKETBALL LEAGUE</h3>
+              <p class="tour-event-card__info">Full-court 5v5 league format with shot-clock game film and conference playoff finals.</p>
+              <div class="tour-event-card__foot">
+                <span>Date: TBA • FIBA Hardwood</span>
+                <a href="tournament-detail.html?event=basketball" class="team-showcase-card__btn">View Details →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-event-card reveal" data-tour-cat="team">
+            <div class="tour-event-card__media">
+              <img src="assets/sport-cricket.jpg" alt="Cricket Batting Champions floodlit crease action" loading="lazy" />
+              <span class="tour-event-card__status">Upcoming · Sample</span>
+              <span class="tour-event-card__sport">Cricket</span>
+            </div>
+            <div class="tour-event-card__body">
+              <h3>CRICKET BATTING CHAMPIONS</h3>
+              <p class="tour-event-card__info">Floodlit limited-overs knockout spotlighting powerplay stroke makers and turf bowling units.</p>
+              <div class="tour-event-card__foot">
+                <span>Date: TBA • Main Oval Pitch</span>
+                <a href="tournament-detail.html?event=cricket_masters" class="team-showcase-card__btn">View Details →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-event-card reveal" data-delay="1" data-tour-cat="racket">
+            <div class="tour-event-card__media">
+              <img src="assets/sport-tennis.jpg" alt="Tennis Championship Plexipave courts" loading="lazy" />
+              <span class="tour-event-card__status">Registration Open · Sample</span>
+              <span class="tour-event-card__sport">Tennis</span>
+            </div>
+            <div class="tour-event-card__body">
+              <h3>TENNIS CHAMPIONSHIP</h3>
+              <p class="tour-event-card__info">Best-of-three singles &amp; doubles knockout brackets on cushioned ITF Plexipave hardcourts.</p>
+              <div class="tour-event-card__foot">
+                <span>Date: TBA • Center Court</span>
+                <a href="tournament-detail.html?event=tennis" class="team-showcase-card__btn">View Details →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-event-card reveal" data-delay="2" data-tour-cat="track">
+            <div class="tour-event-card__media">
+              <img src="assets/sport-athletics.jpg" alt="Athletics Meet 400m Mondo sprint track" loading="lazy" />
+              <span class="tour-event-card__status">Upcoming · Sample</span>
+              <span class="tour-event-card__sport">Athletics</span>
+            </div>
+            <div class="tour-event-card__body">
+              <h3>ATHLETICS MEET</h3>
+              <p class="tour-event-card__info">Timed 100m, 200m, 400m, hurdles, and 4×100m relay heats with laser finish gates.</p>
+              <div class="tour-event-card__foot">
+                <span>Date: TBA • 400m Mondo Oval</span>
+                <a href="tournament-detail.html?event=athletics" class="team-showcase-card__btn">View Details →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="sample-disclaimer">All upcoming tournament listings, dates, and statuses above are illustrative sample entries until official seasonal schedules are released.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 03A — CLUB ECOSYSTEM & CREST ARCH (Reference 1 Top Band)
+         ===================================================================== -->
+    <section class="tour-ecosystem-section" id="tour-club-ecosystem">
+      <div class="container">
+        <p class="tour-eco-statement reveal">
+          WE ARE A COMMUNITY-DRIVEN <span>MULTI-SPORT TOURNAMENT ORGANIZATION</span> BUILT FOR PLAYERS, FANS, AND CLUBS. OUR MISSION IS TO CREATE A COMPETITIVE, FUN, AND <span>INCLUSIVE ENVIRONMENT.</span>
+        </p>
+
+        <div class="tour-crest-arch reveal" aria-label="Participating Academy Club Crests">
+          <div class="tour-crest-badge">FC</div>
+          <div class="tour-crest-badge">TIT</div>
+          <div class="tour-crest-badge">STR</div>
+          <div class="tour-crest-badge">EAG</div>
+          <div class="tour-eco-trophy-center" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="68" height="68" fill="none">
+              <defs><linearGradient id="ecoCup" x1="16" y1="10" x2="48" y2="54" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="52%" stop-color="#8DF4FF"/><stop offset="100%" stop-color="#087D9B"/></linearGradient></defs>
+              <path d="M18 12H46L42 32C40 40 36 44 32 44C28 44 24 40 22 32L18 12Z" fill="url(#ecoCup)" stroke="#B8F51B" stroke-width="2.2"/>
+              <path d="M18 16H10C10 26 14 31 21 31" stroke="#00C9E8" stroke-width="3" stroke-linecap="round"/>
+              <path d="M46 16H54C54 26 50 31 43 31" stroke="#00C9E8" stroke-width="3" stroke-linecap="round"/>
+              <rect x="28" y="44" width="8" height="8" fill="#FFFFFF"/>
+              <rect x="20" y="52" width="24" height="6" rx="2" fill="#B8F51B" stroke="#041A2B" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="tour-crest-badge">WAR</div>
+          <div class="tour-crest-badge">ALP</div>
+          <div class="tour-crest-badge">BLU</div>
+          <div class="tour-crest-badge">ATH</div>
+        </div>
+
+        <div class="tour-eco-stats reveal">
+          <div class="tour-eco-stat"><strong>150+</strong><span>Teams (Sample)</span></div>
+          <div class="tour-eco-stat"><strong>2,500+</strong><span>Players (Sample)</span></div>
+          <div class="tour-eco-stat"><strong>400+</strong><span>Tournaments (Sample)</span></div>
+          <div class="tour-eco-stat"><strong>25+</strong><span>Arenas &amp; Cups</span></div>
+          <div class="tour-eco-stat"><strong>150+</strong><span>Partner Clubs</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 03B — ALL MATCHES CONSTELLATION STAGE (Reference 1 Bottom Band)
+         ===================================================================== -->
+    <section class="tour-constellation-section" id="tour-all-matches">
+      <div class="container">
+        <div class="tour-const-stage">
+          <div class="tour-const-center reveal">
+            <span class="eyebrow" style="justify-content:center;">Live • Upcoming • Archive</span>
+            <h2 class="section-title" style="margin-bottom:10px;">ALL MATCHES &amp; <span class="lime-word">FIXTURES</span></h2>
+            <p style="font-size:0.94rem;color:#C5DFEC;margin-bottom:20px;">
+              Browse every competition clash — kick-off times, arenas, captain matchups, and completed tournament highlights in one scoreboard hub.
+            </p>
+            <a href="#match-fixtures" class="btn btn--lime">Explore Fixtures ↓</a>
+          </div>
+
+          <div class="tour-const-grid-wrap">
+            <article class="tour-const-card tour-const-card--tl reveal">
+              <img src="assets/sport-football.jpg" alt="Captain Ethan Cross" loading="lazy" />
+              <div class="tour-const-card__plate"><strong>Ethan Cross</strong><span>Captain • Northside XI (Sample)</span></div>
+            </article>
+            <article class="tour-const-card tour-const-card--tr reveal" data-delay="1">
+              <img src="assets/sport-hockey.jpg" alt="Captain Louis Mercier" loading="lazy" />
+              <div class="tour-const-card__plate"><strong>Louis Mercier</strong><span>Captain • Metro Lions (Sample)</span></div>
+            </article>
+            <article class="tour-const-card tour-const-card--bl reveal" data-delay="1">
+              <img src="assets/sport-basketball.jpg" alt="Captain Hiro Tanaka" loading="lazy" />
+              <div class="tour-const-card__plate"><strong>Hiro Tanaka</strong><span>Guard • Blasters V (Sample)</span></div>
+            </article>
+            <article class="tour-const-card tour-const-card--bm reveal" data-delay="2">
+              <img src="assets/prog-elite.jpg" alt="Captain Devon Reyes" loading="lazy" />
+              <div class="tour-const-card__plate"><strong>Devon Reyes</strong><span>Forward • Apex FC (Sample)</span></div>
+            </article>
+            <article class="tour-const-card tour-const-card--br reveal" data-delay="2">
+              <img src="assets/sport-tennis.jpg" alt="Captain Elena Silva" loading="lazy" />
+              <div class="tour-const-card__plate"><strong>Elena Silva</strong><span>Seed #1 • Center Court (Sample)</span></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 04 — MATCH FIXTURES & SCHEDULE DASHBOARD
+         ===================================================================== -->
+    <section class="section section--ocean" id="match-fixtures">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">04 · Competition Schedule Dashboard (Sample Data)</span>
+            <h2 class="section-title">EVERY MATCH. <span class="lime-word">EVERY MOMENT.</span></h2>
+          </div>
+          <p class="section-subtitle">Filter sample match fixtures by status, sport discipline, or schedule window and inspect full match previews.</p>
+        </div>
+
+        <div class="fixture-controls reveal">
+          <div class="spotlight-switcher" id="fixtureStatusTabs" style="margin-bottom:0;">
+            <button type="button" class="spotlight-tab is-active" data-fx-status="all">All Fixtures</button>
+            <button type="button" class="spotlight-tab" data-fx-status="upcoming">Upcoming</button>
+            <button type="button" class="spotlight-tab" data-fx-status="completed">Completed</button>
+          </div>
+          <div class="fixture-selects">
+            <select id="fixtureSportSelect" class="fixture-select" aria-label="Filter fixtures by sport">
+              <option value="all">All Sports</option>
+              <option value="football">Football</option>
+              <option value="cricket">Cricket</option>
+              <option value="basketball">Basketball</option>
+              <option value="tennis">Tennis</option>
+            </select>
+            <select id="fixtureDateSelect" class="fixture-select" aria-label="Filter fixtures by schedule date">
+              <option value="all">All Schedule Dates</option>
+              <option value="tba">To Be Announced (Sample)</option>
+              <option value="spring">Spring Demo Window</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="ranking-table-wrap reveal">
+          <table class="ranking-table" aria-label="Match Fixtures Dashboard">
+            <thead>
+              <tr>
+                <th>Match (Sample)</th>
+                <th>Competition / Sport</th>
+                <th>Schedule</th>
+                <th>Status</th>
+                <th>Details</th>
+              </tr>
+            </thead>
+            <tbody id="fixtureTableBody">
+              <tr data-sport="football" data-status="upcoming" data-date="tba">
+                <td><strong>Team Alpha vs Team Beta (Sample)</strong></td>
+                <td>Football Championship</td>
+                <td>To be announced</td>
+                <td><span class="fixture-pill-status">Upcoming · Sample</span></td>
+                <td><a href="tournament-detail.html?event=fx1" class="team-showcase-card__btn">Match Details →</a></td>
+              </tr>
+              <tr data-sport="cricket" data-status="upcoming" data-date="tba">
+                <td><strong>Team Eagles vs Team Strikers (Sample)</strong></td>
+                <td>Cricket Premier Cup</td>
+                <td>To be announced</td>
+                <td><span class="fixture-pill-status">Upcoming · Sample</span></td>
+                <td><a href="tournament-detail.html?event=fx2" class="team-showcase-card__btn">Match Details →</a></td>
+              </tr>
+              <tr data-sport="basketball" data-status="upcoming" data-date="spring">
+                <td><strong>Team Blue vs Team White (Sample)</strong></td>
+                <td>Basketball League</td>
+                <td>Spring Demo Window • 19:00</td>
+                <td><span class="fixture-pill-status">Upcoming · Sample</span></td>
+                <td><a href="tournament-detail.html?event=fx3" class="team-showcase-card__btn">Match Details →</a></td>
+              </tr>
+              <tr data-sport="tennis" data-status="upcoming" data-date="spring">
+                <td><strong>Player A vs Player B (Sample)</strong></td>
+                <td>Tennis Championship</td>
+                <td>Spring Demo Window • 17:30</td>
+                <td><span class="fixture-pill-status">Upcoming · Sample</span></td>
+                <td><a href="tournament-detail.html?event=fx4" class="team-showcase-card__btn">Match Details →</a></td>
+              </tr>
+              <tr data-sport="football" data-status="completed" data-date="spring">
+                <td><strong>Midnight XI 3–1 Harbor United (Sample)</strong></td>
+                <td>Football Cup Final</td>
+                <td>Completed • Demo Result</td>
+                <td><span class="fixture-pill-status fixture-pill-status--done">Completed · Sample</span></td>
+                <td><a href="tournament-detail.html?event=fx5" class="team-showcase-card__btn">Match Report →</a></td>
+              </tr>
+              <tr data-sport="basketball" data-status="completed" data-date="spring">
+                <td><strong>Varsity Five 78–74 Metro Hoops (Sample)</strong></td>
+                <td>Basketball Invitational</td>
+                <td>Completed • Demo Result</td>
+                <td><span class="fixture-pill-status fixture-pill-status--done">Completed · Sample</span></td>
+                <td><a href="tournament-detail.html?event=fx6" class="team-showcase-card__btn">Match Report →</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="sample-disclaimer">All fixtures, team pairings, and match schedules displayed above are sample demonstration entries until official competition dates are confirmed.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 05 — TOURNAMENT CATEGORIES (6 Visual Photo Tiles)
+         ===================================================================== -->
+    <section class="section section--midnight" id="tournament-categories">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">05 · Six Competitive Formats</span>
+            <h2 class="section-title">ONE COMMUNITY. <span class="lime-word">MANY COMPETITIONS.</span></h2>
+          </div>
+          <p class="section-subtitle">Tailored tournament tiers spanning junior grassroots discovery through open championships and seasonal academy shields.</p>
+        </div>
+
+        <div class="tour-categories-grid">
+          <article class="tour-cat-tile reveal">
+            <img src="assets/sport-football.jpg" alt="Team Championships" loading="lazy" />
+            <div class="tour-cat-tile__content">
+              <span class="tour-cat-tile__num">01 • Squad Formats</span>
+              <h3>TEAM CHAMPIONSHIPS</h3>
+              <p>11v11, T20, and 5v5 multi-round squad cups across turf pitches and hardwood courts.</p>
+            </div>
+          </article>
+
+          <article class="tour-cat-tile reveal" data-delay="1">
+            <img src="assets/sport-tennis.jpg" alt="Individual Championships" loading="lazy" />
+            <div class="tour-cat-tile__content">
+              <span class="tour-cat-tile__num">02 • Solo Brackets</span>
+              <h3>INDIVIDUAL CHAMPIONSHIPS</h3>
+              <p>Knockout singles draws in Tennis, Badminton, Pickleball, Swimming, and Track.</p>
+            </div>
+          </article>
+
+          <article class="tour-cat-tile reveal" data-delay="2">
+            <img src="assets/sport-cricket.jpg" alt="Inter-Academy Competitions" loading="lazy" />
+            <div class="tour-cat-tile__content">
+              <span class="tour-cat-tile__num">03 • Visiting Clubs</span>
+              <h3>INTER-ACADEMY COMPETITIONS</h3>
+              <p>Regional weekend invitationals hosting visiting clubs on floodlit stadium venues.</p>
+            </div>
+          </article>
+
+          <article class="tour-cat-tile reveal">
+            <img src="assets/prog-foundation.jpg" alt="Junior Tournaments" loading="lazy" />
+            <div class="tour-cat-tile__content">
+              <span class="tour-cat-tile__num">04 • Ages 6–14</span>
+              <h3>JUNIOR TOURNAMENTS</h3>
+              <p>Age-banded festival playdays building sportsmanship, confidence, and match experience.</p>
+            </div>
+          </article>
+
+          <article class="tour-cat-tile reveal" data-delay="1">
+            <img src="assets/sport-basketball.jpg" alt="Open Championships" loading="lazy" />
+            <div class="tour-cat-tile__content">
+              <span class="tour-cat-tile__num">05 • Varsity &amp; Adult</span>
+              <h3>OPEN CHAMPIONSHIPS</h3>
+              <p>Evening floodlit adult and U19 elite brackets tested against high-intensity squads.</p>
+            </div>
+          </article>
+
+          <article class="tour-cat-tile reveal" data-delay="2">
+            <img src="assets/sport-swimming.jpg" alt="Seasonal Sports Events" loading="lazy" />
+            <div class="tour-cat-tile__content">
+              <span class="tour-cat-tile__num">06 • Quarterly</span>
+              <h3>SEASONAL SPORTS EVENTS</h3>
+              <p>Aquatic sprint galas, winter athletic combines, and end-of-term awards nights.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 06 — LIVE MATCHES & MATCH UPDATES (Demonstration Scoreboard)
+         ===================================================================== -->
+    <section class="section section--ocean" id="live-matches">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">06 · Scoreboard Showcase (Demonstration Content)</span>
+            <h2 class="section-title">THE ACTION <span class="lime-word">NEVER STOPS.</span></h2>
+          </div>
+          <p class="section-subtitle">Interactive scoreboard preview showing match periods, statuses, and sample scorelines across Sportivo arenas.</p>
+        </div>
+
+        <div class="live-demo-banner reveal">
+          <span><strong>Demonstration Notice:</strong> Sample scoreboard layout below — placeholder demonstration figures shown unless a real competition feed is connected.</span>
+          <a href="rankings.html" style="color:var(--lime);font-family:var(--font-display);font-weight:800;text-transform:uppercase;">View Standings →</a>
+        </div>
+
+        <div class="live-board-grid">
+          <article class="live-score-card reveal">
+            <div class="live-score-card__top">
+              <span class="live-pill"><span class="live-dot" aria-hidden="true"></span> DEMO LIVE • FOOTBALL</span>
+              <span style="font-family:var(--font-display);font-weight:800;color:var(--cyan);">68' • 2ND HALF (SAMPLE)</span>
+            </div>
+            <div class="live-score-matchup">
+              <div class="live-team-name">SPORTIVO XI (SAMPLE)</div>
+              <div class="live-score-digits">2 – 1</div>
+              <div class="live-team-name" style="text-align:right;">APEX UNITED (SAMPLE)</div>
+            </div>
+            <div class="live-score-card__foot">
+              <span>Arena A — FIFA Turf Stadium</span>
+              <a href="tournament-detail.html?event=live1" class="team-showcase-card__btn">View Match Details →</a>
+            </div>
+          </article>
+
+          <article class="live-score-card reveal" data-delay="1">
+            <div class="live-score-card__top">
+              <span class="live-pill"><span class="live-dot" aria-hidden="true"></span> DEMO LIVE • BASKETBALL</span>
+              <span style="font-family:var(--font-display);font-weight:800;color:var(--cyan);">Q3 • 04:18 (SAMPLE)</span>
+            </div>
+            <div class="live-score-matchup">
+              <div class="live-team-name">TEAM BLUE (SAMPLE)</div>
+              <div class="live-score-digits">54 – 49</div>
+              <div class="live-team-name" style="text-align:right;">TEAM WHITE (SAMPLE)</div>
+            </div>
+            <div class="live-score-card__foot">
+              <span>Arena C — FIBA Maple Court</span>
+              <a href="tournament-detail.html?event=live2" class="team-showcase-card__btn">View Match Details →</a>
+            </div>
+          </article>
+
+          <article class="live-score-card reveal">
+            <div class="live-score-card__top">
+              <span class="live-pill live-pill--cyan">UPCOMING • CRICKET</span>
+              <span style="font-family:var(--font-display);font-weight:800;color:var(--lime);">TOSS PENDING (SAMPLE)</span>
+            </div>
+            <div class="live-score-matchup">
+              <div class="live-team-name">EAGLES XI (SAMPLE)</div>
+              <div class="live-score-digits" style="font-size:1.55rem;color:var(--cyan);">VS</div>
+              <div class="live-team-name" style="text-align:right;">STRIKERS XI (SAMPLE)</div>
+            </div>
+            <div class="live-score-card__foot">
+              <span>Arena B — Turf Match Oval</span>
+              <a href="tournament-detail.html?event=fx2" class="team-showcase-card__btn">View Match Details →</a>
+            </div>
+          </article>
+
+          <article class="live-score-card reveal" data-delay="1">
+            <div class="live-score-card__top">
+              <span class="live-pill live-pill--cyan">COMPLETED • TENNIS</span>
+              <span style="font-family:var(--font-display);font-weight:800;color:var(--cyan);">FINAL • STRAIGHT SETS</span>
+            </div>
+            <div class="live-score-matchup">
+              <div class="live-team-name">E. ROSTOVA (SAMPLE)</div>
+              <div class="live-score-digits" style="font-size:1.55rem;">6-3, 6-4</div>
+              <div class="live-team-name" style="text-align:right;">M. SILVA (SAMPLE)</div>
+            </div>
+            <div class="live-score-card__foot">
+              <span>Center Court — ITF Plexipave</span>
+              <a href="tournament-detail.html?event=live4" class="team-showcase-card__btn">View Match Details →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 07 — INTERACTIVE TOURNAMENT BRACKETS & STANDINGS
+         ===================================================================== -->
+    <section class="section section--midnight" id="tournament-brackets">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">07 · Knockout Progression &amp; Standings (Sample)</span>
+            <h2 class="section-title">THE ROAD TO THE <span class="lime-word">CHAMPIONSHIP.</span></h2>
+          </div>
+          <p class="section-subtitle">Switch between sample knockout brackets to track quarter-finals, semi-finals, finals, and advancing squad standings.</p>
+        </div>
+
+        <div class="spotlight-switcher reveal" id="bracketTabs">
+          <button type="button" class="spotlight-tab is-active" data-bracket="football">Football Cup Bracket (Sample)</button>
+          <button type="button" class="spotlight-tab" data-bracket="basketball">Basketball Classic Bracket (Sample)</button>
+        </div>
+
+        <div class="bracket-layout reveal">
+          <div class="bracket-board">
+            <div class="bracket-tree" id="bracketTree">
+              <!-- Populated dynamically by main.js -->
+            </div>
+          </div>
+
+          <div class="ranking-table-wrap">
+            <table class="ranking-table" style="min-width:100%;" aria-label="Group Qualification Standings">
+              <thead>
+                <tr>
+                  <th>Seed</th>
+                  <th>Club (Sample)</th>
+                  <th>W-L</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="bracketStandingsBody">
+                <!-- Populated dynamically by main.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p class="sample-disclaimer">Tournament bracket progression and seedings are illustrative demonstration data.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 08 — PAST TOURNAMENTS & HIGHLIGHTS (Editorial Split Gallery)
+         ===================================================================== -->
+    <section class="section section--ocean" id="past-tournaments">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">08 · Completed Competitions (Sample Archive)</span>
+            <h2 class="section-title">MOMENTS THAT MADE <span class="lime-word">HISTORY.</span></h2>
+          </div>
+          <p class="section-subtitle">Highlights and winning squads from Sportivo's previous seasonal championships and floodlit cup nights.</p>
+        </div>
+
+        <div class="past-editorial-grid">
+          <article class="past-hero-card reveal">
+            <img src="assets/sport-football.jpg" alt="2025 Metro Youth Football Cup Winners" loading="lazy" />
+            <div class="past-hero-card__body">
+              <span class="fixture-pill-status">2025 Sample Winner • Football</span>
+              <h3>METRO YOUTH FOOTBALL CUP</h3>
+              <p style="color:#D2E8F4;margin-bottom:16px;">Winner: Sportivo U19 Midnight XI (Sample) — Completed an unbeaten floodlit knockout campaign capped by a 3–1 stadium final win.</p>
+              <a href="tournament-detail.html?event=past1" class="btn btn--lime btn--sm">View Highlights →</a>
+            </div>
+          </article>
+
+          <div class="past-side-stack">
+            <article class="past-mini-card reveal" data-delay="1">
+              <div class="past-mini-card__img"><img src="assets/sport-cricket.jpg" alt="Cricket T20 Shield Winners" loading="lazy" /></div>
+              <div>
+                <span style="font-family:var(--font-display);font-weight:800;font-size:0.8rem;color:var(--accent-cyan-text);text-transform:uppercase;">2024 Sample • Cricket</span>
+                <h4>ACADEMY T20 SHIELD</h4>
+                <p style="font-size:0.86rem;color:var(--text-secondary);margin-bottom:8px;">Winner: Senior Cricket XI (Sample) — Last-over chase of 184 under stadium floodlights.</p>
+                <a href="tournament-detail.html?event=past2" class="team-showcase-card__btn">View Highlights →</a>
+              </div>
+            </article>
+
+            <article class="past-mini-card reveal" data-delay="1">
+              <div class="past-mini-card__img"><img src="assets/sport-basketball.jpg" alt="Hoops Invitational Champions" loading="lazy" /></div>
+              <div>
+                <span style="font-family:var(--font-display);font-weight:800;font-size:0.8rem;color:var(--accent-cyan-text);text-transform:uppercase;">2024 Sample • Basketball</span>
+                <h4>HARDWOOD CLASSIC CUP</h4>
+                <p style="font-size:0.86rem;color:var(--text-secondary);margin-bottom:8px;">Winner: Sportivo Varsity Five (Sample) — Overtime 78–74 thriller with clinic defense.</p>
+                <a href="tournament-detail.html?event=past3" class="team-showcase-card__btn">View Highlights →</a>
+              </div>
+            </article>
+
+            <article class="past-mini-card reveal" data-delay="2">
+              <div class="past-mini-card__img"><img src="assets/sport-swimming.jpg" alt="Aquatic Sprint Gala Champions" loading="lazy" /></div>
+              <div>
+                <span style="font-family:var(--font-display);font-weight:800;font-size:0.8rem;color:var(--accent-cyan-text);text-transform:uppercase;">2024 Sample • Aquatics</span>
+                <h4>AQUATIC SPRINT GALA</h4>
+                <p style="font-size:0.86rem;color:var(--text-secondary);margin-bottom:8px;">Winner: Liam Carter &amp; Swim Squad (Sample) — 3× individual relay podium finishes.</p>
+                <a href="tournament-detail.html?event=past4" class="team-showcase-card__btn">View Highlights →</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 09 — TOURNAMENT GALLERY (Masonry Grid + Lightbox Modal)
+         ===================================================================== -->
+    <section class="section section--midnight" id="tournament-gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">09 · Interactive Photo Gallery</span>
+            <h2 class="section-title">BEYOND THE <span class="lime-word">FINAL WHISTLE.</span></h2>
+          </div>
+          <p class="section-subtitle">Click any photograph across match action, team celebrations, and stadium finishes to inspect in full lightbox view.</p>
+        </div>
+
+        <div class="tour-masonry-grid" id="tourGallery">
+          <button type="button" class="masonry-item masonry-item--tall reveal" data-lb-idx="0">
+            <img src="assets/sport-football.jpg" alt="Stadium football goal celebration moment" loading="lazy" />
+            <div class="masonry-item__cap"><span>Match Action</span>Floodlit Turf Attack</div>
+          </button>
+
+          <button type="button" class="masonry-item masonry-item--wide reveal" data-delay="1" data-lb-idx="1">
+            <img src="assets/prog-elite.jpg" alt="Squad sprint test and team celebration" loading="lazy" />
+            <div class="masonry-item__cap"><span>Combine &amp; Team Huddle</span>Evening Stadium Combine</div>
+          </button>
+
+          <button type="button" class="masonry-item reveal" data-delay="2" data-lb-idx="2">
+            <img src="assets/sport-tennis.jpg" alt="Tournament singles serve action" loading="lazy" />
+            <div class="masonry-item__cap"><span>Center Court</span>Championship First Serve</div>
+          </button>
+
+          <button type="button" class="masonry-item reveal" data-lb-idx="3">
+            <img src="assets/sport-basketball.jpg" alt="Hardwood league fast break action" loading="lazy" />
+            <div class="masonry-item__cap"><span>Arena C Finals</span>Fourth Quarter Crunch</div>
+          </button>
+
+          <button type="button" class="masonry-item masonry-item--wide reveal" data-delay="1" data-lb-idx="4">
+            <img src="assets/sport-hockey.jpg" alt="AstroTurf penalty corner push" loading="lazy" />
+            <div class="masonry-item__cap"><span>Turf Shield</span>Zonal Circle Attack</div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAMPIONSHIP ARENA COMFORT & EQUIPMENT HUB -->
+    <section class="section section--midnight" id="tour-comfort-hub">
+      <div class="container">
+        <div class="section-header reveal" style="justify-content:center;text-align:center;">
+          <div>
+            <span class="eyebrow" style="justify-content:center;">09B · Matchday Arena Comfort</span>
+            <h2 class="section-title">CHAMPIONSHIP <span class="lime-word">STANDARDS.</span></h2>
+          </div>
+        </div>
+
+        <div class="comfort-hub">
+          <div class="comfort-col comfort-col--left">
+            <article class="comfort-perk reveal">
+              <div class="comfort-perk__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><line x1="12" y1="5" x2="12" y2="19"/></svg>
+              </div>
+              <div>
+                <h3 class="comfort-perk__title">Floodlit Show Courts</h3>
+                <p class="comfort-perk__desc">ITF and FIFA certified surfaces hosting evening quarter-finals and televised championship finals.</p>
+              </div>
+            </article>
+            <article class="comfort-perk reveal" data-delay="1">
+              <div class="comfort-perk__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>
+              </div>
+              <div>
+                <h3 class="comfort-perk__title">Warm-Up Turf Zones</h3>
+                <p class="comfort-perk__desc">Dedicated pre-match sprint corridors and agility bays open 60 minutes prior to whistle.</p>
+              </div>
+            </article>
+            <article class="comfort-perk reveal" data-delay="2">
+              <div class="comfort-perk__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4h12v5a6 6 0 0 1-12 0V4z"/><path d="M12 15v5M8 20h8"/></svg>
+              </div>
+              <div>
+                <h3 class="comfort-perk__title">Official Matchplay Seeding</h3>
+                <p class="comfort-perk__desc">Live electronic scoring, verified referee tables, and transparent knockout bracket tracking.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="comfort-center-stage reveal" data-delay="1">
+            <img src="assets/comfort-kit-showcase.jpg" alt="Sportivo tournament racket, electric lime balls and grip accessories" loading="lazy" />
+            <span class="comfort-center-stage__badge">OFFICIAL CUP EQUIPMENT</span>
+          </div>
+
+          <div class="comfort-col comfort-col--right">
+            <article class="comfort-perk reveal">
+              <div class="comfort-perk__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 10h6M9 14h4"/></svg>
+              </div>
+              <div>
+                <h3 class="comfort-perk__title">Visiting Team Lockers</h3>
+                <p class="comfort-perk__desc">Dedicated changing suites, ice baths, and tactical whiteboard briefing rooms for squads.</p>
+              </div>
+            </article>
+            <article class="comfort-perk reveal" data-delay="1">
+              <div class="comfort-perk__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg>
+              </div>
+              <div>
+                <h3 class="comfort-perk__title">Tournament Sports Physios</h3>
+                <p class="comfort-perk__desc">Courtside medical team, taping stations, and rapid recovery hydration on every round.</p>
+              </div>
+            </article>
+            <article class="comfort-perk reveal" data-delay="2">
+              <div class="comfort-perk__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/></svg>
+              </div>
+              <div>
+                <h3 class="comfort-perk__title">On-Site String &amp; Gear Lab</h3>
+                <p class="comfort-perk__desc">Express racket restringing, replacement grips, and official match balls between sets.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 10 — REGISTER FOR A TOURNAMENT (Final Stadium CTA)
+         ===================================================================== -->
+    <section class="tour-final-cta" id="tournament-cta">
+      <div class="container reveal">
+        <span class="eyebrow" style="justify-content:center;">10 · Enter The Arena</span>
+        <h2>YOUR NEXT CHAMPIONSHIP <span class="lime-word">STARTS HERE.</span></h2>
+        <p class="page-hero__lead" style="margin:0 auto 28px;text-align:center;">
+          Ready to compete? Join the action, represent your team, and become part of the Sportivo sporting community.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:14px;">
+          <a href="membership.html" class="btn btn--lime">Register for a Tournament →</a>
+          <a href="contact.html" class="btn btn--cyan-outline">Contact Our Team</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SHARED 4-COLUMN FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" aria-label="SPORTIVO Footer Logo">
+            <span class="brand-logo__mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="34" height="34" fill="none">
+                <path d="M8 5H34L27 17H16L22 21L13 35H4L15 19H8L14 9H6L8 5Z" fill="#B8F51B"/>
+                <path d="M29 19L36 5H32L25 19H29Z" fill="#00C9E8"/>
+              </svg>
+            </span>
+            <span class="brand-logo__text-wrap">
+              <span class="brand-logo__wordmark">
+                <span class="brand-logo__sport">SPORT</span><span class="brand-logo__ivo">IVO</span>
+              </span>
+              <span class="brand-logo__tagline">PLAY • COMPETE • BELONG</span>
+            </span>
+          </a>
+          <p class="footer__about">
+            International multi-sport academy uniting 12 competitive disciplines, Olympic-standard arenas, and sports science under Midnight Blue and Electric Lime.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Explore Pages</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="teams.html">Team</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="facilities.html">Facilities</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Competitions</h4>
+          <ul class="footer__links">
+            <li><a href="tournaments.html">Tournaments</a></li>
+            <li><a href="rankings.html">Rankings</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="events.html">Events &amp; Matchday</a></li>
+            <li><a href="index.html#sport-challenge">Arena Challenge</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Support</h4>
+          <ul class="footer__links">
+            <li><a href="support.html">Support Desk</a></li>
+            <li><a href="faqs.html">FAQs</a></li>
+            <li><a href="academy-faqs.html">Academy FAQs</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Campus Hours &amp; Dispatch</h4>
+          <p style="font-size:0.9rem;color:#96BACD;margin-bottom:8px;">Mon – Sun: 05:30 – 23:00 (Floodlit Arenas)</p>
+          <p style="font-size:0.86rem;color:#88B0C5;">Get trial dates, tournament draws &amp; combine invites:</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="athlete@email.com" required aria-label="Email for newsletter" />
+            <button type="submit" class="btn btn--lime btn--sm">Join</button>
+          </form>
+          <div class="form-toast" id="newsletterToast" style="margin-top:10px;">Subscribed to Sportivo Matchday Dispatch!</div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 SPORTIVO International Multi-Sport Academy. All rights reserved.</span>
+        <span>Midnight Blue • Ocean Blue • Stadium Blue • Electric Lime • Electric Cyan</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOURNAMENT / MATCH DETAIL MODAL -->
+  <div class="modal-backdrop" id="tourModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="tourModalTitle">
+    <div class="modal">
+      <button class="modal__close" id="closeTourModal" type="button" aria-label="Close tournament modal">✕</button>
+      <span class="program-panel__tag" id="tourModalTag">SAMPLE TOURNAMENT INFO</span>
+      <h3 class="program-panel__title" id="tourModalTitle" style="font-size:2rem;">TOURNAMENT DETAILS</h3>
+      <p id="tourModalMeta" style="color:var(--accent-cyan-text);font-weight:700;margin-bottom:10px;"></p>
+      <p id="tourModalDesc" style="margin-bottom:16px;"></p>
+      <ul class="spotlight-highlights" id="tourModalBullets" style="margin-bottom:20px;"></ul>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;">
+        <a class="btn btn--lime" href="membership.html">Register via Membership →</a>
+        <a class="btn btn--cyan-outline" href="contact.html">Ask Tournament Desk</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- GALLERY LIGHTBOX MODAL -->
+  <div class="modal-backdrop" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Tournament Photo Lightbox">
+    <div class="lightbox-stage">
+      <button class="modal__close" id="closeLightbox" type="button" aria-label="Close lightbox">✕</button>
+      <img id="lbImg" src="assets/sport-football.jpg" alt="Tournament moment" />
+      <div class="lightbox-bar">
+        <div>
+          <strong id="lbTitle" style="font-family:var(--font-display);font-size:1.35rem;text-transform:uppercase;">Match Action</strong>
+          <div id="lbSub" style="font-size:0.84rem;color:var(--lime);">Sportivo Championship Moment</div>
+        </div>
+        <div style="display:flex;gap:8px;">
+          <button type="button" class="btn btn--cyan-outline btn--sm" id="lbPrevBtn">← Prev</button>
+          <button type="button" class="btn btn--lime btn--sm" id="lbNextBtn">Next →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPORTIVO Squad Profile — Team Roster, Ratings &amp; Cups Won</title>
+  <link rel="icon" type="image/svg+xml" href="assets/sportivo-favicon.svg" />
+  <meta name="description" content="Explore complete SPORTIVO representative squad profiles: team story, sample squad members, performance ratings, and championship cups won." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand-logo" aria-label="SPORTIVO Home">
+        <span class="brand-logo__mark" aria-hidden="true"><svg viewBox="0 0 40 40" width="38" height="38" fill="none"><path d="M8 5H34L27 17H16L22 21L13 35H4L15 19H8L14 9H6L8 5Z" fill="#B8F51B"/><path d="M29 19L36 5H32L25 19H29Z" fill="#00C9E8"/></svg></span>
+        <span class="brand-logo__text-wrap"><span class="brand-logo__wordmark"><span class="brand-logo__sport">SPORT</span><span class="brand-logo__ivo">IVO</span></span><span class="brand-logo__tagline">PLAY • COMPETE • BELONG</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="sports.html" class="nav-link">Sports</a>
+        <a href="teams.html" class="nav-link is-active">Team</a>
+        <a href="tournaments.html" class="nav-link">Tournaments</a>
+        <a href="rankings.html" class="nav-link">Rankings</a>
+        <a href="membership.html" class="nav-link">Membership</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark or light theme"><svg id="themeIconSun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg><svg id="themeIconMoon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></button>
+        <div class="profile-menu-wrap" id="profileMenuWrap">
+          <button class="profile-menu-btn" id="profileMenuBtn" type="button" aria-label="Open profile menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </button>
+          <div class="profile-dropdown" id="profileDropdown" role="menu">
+            <div class="profile-dropdown__head">Athlete &amp; Admin Portal</div>
+            <a href="login.html" class="profile-dropdown__link" role="menuitem">Login <span>→</span></a>
+            <a href="register.html" class="profile-dropdown__link" role="menuitem">Register <span>→</span></a>
+            <a href="admin-dashboard.html" class="profile-dropdown__link" role="menuitem">Admin Dashboard <span>→</span></a>
+            <a href="user-dashboard.html" class="profile-dropdown__link" role="menuitem">User Dashboard <span>→</span></a>
+          </div>
+        </div>
+        <button class="btn btn--lime btn--sm" type="button" data-open-booking data-booking-mode="team">Join This Squad</button>
+        <button class="nav-hamburger" id="navHamburger" type="button" aria-label="Open mobile menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <a href="index.html" class="mobile-nav__link">Home <span>→</span></a>
+    <a href="about.html" class="mobile-nav__link">About <span>→</span></a>
+    <a href="sports.html" class="mobile-nav__link">Sports <span>→</span></a>
+    <a href="teams.html" class="mobile-nav__link is-active">Team <span>→</span></a>
+    <a href="tournaments.html" class="mobile-nav__link">Tournaments <span>→</span></a>
+    <a href="rankings.html" class="mobile-nav__link">Rankings <span>→</span></a>
+    <a href="membership.html" class="mobile-nav__link">Membership <span>→</span></a>
+    <a href="contact.html" class="mobile-nav__link">Contact <span>→</span></a>
+    <button class="btn btn--lime" style="margin-top:16px;" type="button" data-open-booking data-booking-mode="team">Apply for Squad Trial</button>
+  </div>
+
+  <main>
+    <!-- 01. TEAM DETAIL HERO -->
+    <section class="teams-hero" style="min-height:74vh;">
+      <div class="sports-hero__bg" id="tdHeroBg" aria-hidden="true"></div>
+      <div class="container teams-hero__grid">
+        <div class="reveal">
+          <div class="about-hero__crumb">
+            <a href="index.html">Home</a> <span>/</span> <a href="teams.html">Teams</a> <span>/</span> <span id="tdCrumb">Football Team</span>
+          </div>
+          <span class="eyebrow" id="tdCat">OUTDOOR • FIFA TURF STADIUM</span>
+          <h1 class="about-hero__title" id="tdTitle">FOOTBALL <span>TEAM.</span></h1>
+          <p class="about-hero__lead" id="tdTagline">
+            High-tempo tactical football uniting multi-age development squads, sports science telemetry, and weekend floodlit stadium competition.
+          </p>
+          <div class="about-hero__actions">
+            <button type="button" class="btn btn--lime" id="tdJoinBtn" data-open-booking data-booking-mode="team">Try Out For This Team →</button>
+            <a href="sport-detail.html?sport=football" id="tdArenaLink" class="btn btn--cyan-outline">Explore Sport Arena</a>
+          </div>
+          <div class="teams-hero__ribbon">
+            <div class="teams-hero__stat"><strong id="tdCount">24</strong><span>Squad Players (Sample)</span></div>
+            <div class="teams-hero__stat"><strong id="tdCaptain">Aarav Nair</strong><span>Team Captain (Sample)</span></div>
+            <div class="teams-hero__stat"><strong id="tdSchedule">Tue/Thu/Sat</strong><span>Training Days</span></div>
+          </div>
+        </div>
+
+        <div class="spotlight-photo reveal" data-delay="1" style="aspect-ratio:16/11;">
+          <img id="tdImg" src="assets/sport-football.jpg" alt="Sportivo Representative Team" />
+          <span class="spotlight-photo__badge" id="tdBadge">SAMPLE SQUAD PROFILE • ARENA A</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. ABOUT THE TEAM & HEAD COACH -->
+    <section class="section section--ocean" id="team-about">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">01 · About The Squad</span>
+            <h2 class="section-title">TEAM IDENTITY &amp; <span class="lime-word">STRATEGY.</span></h2>
+          </div>
+          <a href="teams.html#our-teams" class="btn btn--cyan-outline btn--sm">← Back To All 8 Teams</a>
+        </div>
+
+        <div class="spotlight-split reveal">
+          <div>
+            <span class="program-panel__tag" id="tdVenueTag">VENUE: ARENA A TURF STADIUM</span>
+            <h3 id="tdAboutHeading" style="font-family:var(--font-display);font-weight:800;font-size:2.2rem;text-transform:uppercase;color:var(--text-primary);margin:8px 0 12px;">SQUAD PHILOSOPHY</h3>
+            <p id="tdLongDesc" style="color:var(--text-secondary);margin-bottom:16px;">
+              Built on progressive possession and coordinated pressing traps, the Sportivo Football Squad transitions players cleanly from U15 academy foundations into U19 showcase matchdays.
+            </p>
+            <ul class="spotlight-highlights" id="tdBullets">
+              <li>Primary tactical identity &amp; positional rotations</li>
+              <li>Weekly sports-science load &amp; sprint telemetry reviews</li>
+              <li>Captain-led peer mentorship across junior academy tiers</li>
+            </ul>
+          </div>
+
+          <div class="faculty-card" style="max-width:420px;margin:0 auto;width:100%;">
+            <div class="faculty-photo">
+              <img id="tdCoachImg" src="assets/mentor-vance.jpg" alt="Squad Head Coach" />
+              <span class="faculty-photo__badge" id="tdCoachRoleTag">HEAD COACH</span>
+            </div>
+            <div class="faculty-card__body">
+              <div>
+                <div class="faculty-card__name" id="tdCoachName">JULIAN VANCE</div>
+                <div class="faculty-card__role" id="tdCoachCred">UEFA Pro License • 14 Years Experience</div>
+              </div>
+              <p id="tdCoachNote" style="font-size:0.88rem;color:var(--text-secondary);">Directs tactical match models, individual video clips, and tournament readiness for this squad.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. TEAM RATINGS & PERFORMANCE BREAKDOWN -->
+    <section class="section section--midnight" id="team-ratings">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">02 · Performance Ratings (Sample)</span>
+            <h2 class="section-title">SQUAD <span class="lime-word">RATINGS.</span></h2>
+          </div>
+          <p class="section-subtitle">Illustrative club performance benchmarks across tactical execution, speed conditioning, and competitive match results.</p>
+        </div>
+
+        <div class="team-ratings-grid reveal" id="tdRatingsGrid">
+          <!-- Populated dynamically by main.js -->
+        </div>
+        <p class="sample-disclaimer">Ratings and win rates above are illustrative squad evaluation figures until live seasonal match analytics are synced.</p>
+      </div>
+    </section>
+
+    <!-- 04. ALL TEAM MEMBERS / FULL ROSTER -->
+    <section class="section section--ocean" id="team-roster">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">03 · Full Squad Roster (Sample Players)</span>
+            <h2 class="section-title">ALL TEAM <span class="lime-word">MEMBERS.</span></h2>
+          </div>
+          <p class="section-subtitle">Representative squad roster showing jersey numbers, playing positions, and squad roles. Click highlighted players to open full athlete profiles.</p>
+        </div>
+
+        <div class="roster-members-grid reveal" id="tdRosterGrid">
+          <!-- Populated dynamically by main.js -->
+        </div>
+        <p class="sample-disclaimer">All player names, jersey numbers, and positions shown are representative sample roster entries.</p>
+      </div>
+    </section>
+
+    <!-- 05. CUPS WON BY THE TEAM -->
+    <section class="section section--midnight" id="team-cups">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">04 · Championship Honors (Sample)</span>
+            <h2 class="section-title">CUPS WON BY <span class="lime-word">THIS TEAM.</span></h2>
+          </div>
+          <p class="section-subtitle">Animated showcase of seasonal titles and cup victories claimed by this Sportivo representative squad.</p>
+        </div>
+
+        <div class="trophy-wall reveal" id="tdCupsGrid">
+          <!-- Populated dynamically by main.js -->
+        </div>
+
+        <div style="margin-top:34px;text-align:center;" class="reveal">
+          <div style="font-family:var(--font-display);font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent-cyan-text);margin-bottom:14px;">Explore Another Sportivo Squad</div>
+          <div id="tdSwitcherLinks" style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" aria-label="SPORTIVO Footer Logo">
+            <span class="brand-logo__mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="34" height="34" fill="none">
+                <path d="M8 5H34L27 17H16L22 21L13 35H4L15 19H8L14 9H6L8 5Z" fill="#B8F51B"/>
+                <path d="M29 19L36 5H32L25 19H29Z" fill="#00C9E8"/>
+              </svg>
+            </span>
+            <span class="brand-logo__text-wrap">
+              <span class="brand-logo__wordmark">
+                <span class="brand-logo__sport">SPORT</span><span class="brand-logo__ivo">IVO</span>
+              </span>
+              <span class="brand-logo__tagline">PLAY • COMPETE • BELONG</span>
+            </span>
+          </a>
+          <p class="footer__about">
+            International multi-sport academy uniting 12 competitive disciplines, Olympic-standard arenas, and sports science under Midnight Blue and Electric Lime.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Explore Pages</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="teams.html">Team</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="facilities.html">Facilities</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Competitions</h4>
+          <ul class="footer__links">
+            <li><a href="tournaments.html">Tournaments</a></li>
+            <li><a href="rankings.html">Rankings</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="events.html">Events &amp; Matchday</a></li>
+            <li><a href="index.html#sport-challenge">Arena Challenge</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Support</h4>
+          <ul class="footer__links">
+            <li><a href="support.html">Support Desk</a></li>
+            <li><a href="faqs.html">FAQs</a></li>
+            <li><a href="academy-faqs.html">Academy FAQs</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Campus Hours &amp; Dispatch</h4>
+          <p style="font-size:0.9rem;color:#96BACD;margin-bottom:8px;">Mon – Sun: 05:30 – 23:00 (Floodlit Arenas)</p>
+          <p style="font-size:0.86rem;color:#88B0C5;">Get trial dates, tournament draws &amp; combine invites:</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="athlete@email.com" required aria-label="Email for newsletter" />
+            <button type="submit" class="btn btn--lime btn--sm">Join</button>
+          </form>
+          <div class="form-toast" id="newsletterToast" style="margin-top:10px;">Subscribed to Sportivo Matchday Dispatch!</div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 SPORTIVO International Multi-Sport Academy. All rights reserved.</span>
+        <span>Midnight Blue • Ocean Blue • Stadium Blue • Electric Lime • Electric Cyan</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="bookingModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="modal">
+      <button class="modal__close" id="closeBookingModal" type="button" aria-label="Close booking form">✕</button>
+      <span class="program-panel__tag" id="bookingModalTag">REPRESENTATIVE SQUAD TRIALS</span>
+      <h3 class="program-panel__title" id="bookingModalTitle" style="font-size:2rem;">JOIN A SPORTIVO TEAM</h3>
+      <form class="modal__form" id="bookingForm">
+        <div class="form-field"><label for="athleteName">Athlete Full Name</label><input type="text" id="athleteName" required /></div>
+        <div class="form-field"><label for="athleteEmail">Parent / Athlete Email</label><input type="email" id="athleteEmail" required /></div>
+        <div class="form-field"><label for="athleteSport">Team Selection</label><select id="athleteSport"><option>Football</option><option>Cricket</option><option>Basketball</option><option>Tennis</option><option>Badminton</option><option>Volleyball</option><option>Hockey</option><option>Athletics</option></select></div>
+        <button class="btn btn--lime" type="submit">Confirm Trial Request</button>
+        <div class="form-toast" id="bookingToast">Squad trial requested! Team Operations will email your session slot shortly.</div>
+      </form>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

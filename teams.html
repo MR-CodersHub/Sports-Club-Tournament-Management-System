@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPORTIVO Teams &amp; Athletes — The People Behind The Passion</title>
+  <link rel="icon" type="image/svg+xml" href="assets/sportivo-favicon.svg" />
+  <meta name="description" content="Explore SPORTIVO's 8 representative squads, athlete profiles, team majors, coaching mentors, thrilling cup victories, and interactive team matchmaker." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand-logo" aria-label="SPORTIVO Home">
+        <span class="brand-logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="38" height="38" fill="none">
+            <path d="M8 5H34L27 17H16L22 21L13 35H4L15 19H8L14 9H6L8 5Z" fill="#B8F51B"/>
+            <path d="M29 19L36 5H32L25 19H29Z" fill="#00C9E8"/>
+          </svg>
+        </span>
+        <span class="brand-logo__text-wrap">
+          <span class="brand-logo__wordmark"><span class="brand-logo__sport">SPORT</span><span class="brand-logo__ivo">IVO</span></span>
+          <span class="brand-logo__tagline">PLAY • COMPETE • BELONG</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="sports.html" class="nav-link">Sports</a>
+        <a href="teams.html" class="nav-link is-active">Team</a>
+        <a href="tournaments.html" class="nav-link">Tournaments</a>
+        <a href="rankings.html" class="nav-link">Rankings</a>
+        <a href="membership.html" class="nav-link">Membership</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark or light theme">
+          <svg id="themeIconSun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+          <svg id="themeIconMoon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <div class="profile-menu-wrap" id="profileMenuWrap">
+          <button class="profile-menu-btn" id="profileMenuBtn" type="button" aria-label="Open profile menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </button>
+          <div class="profile-dropdown" id="profileDropdown" role="menu">
+            <div class="profile-dropdown__head">Athlete &amp; Admin Portal</div>
+            <a href="login.html" class="profile-dropdown__link" role="menuitem">Login <span>→</span></a>
+            <a href="register.html" class="profile-dropdown__link" role="menuitem">Register <span>→</span></a>
+            <a href="admin-dashboard.html" class="profile-dropdown__link" role="menuitem">Admin Dashboard <span>→</span></a>
+            <a href="user-dashboard.html" class="profile-dropdown__link" role="menuitem">User Dashboard <span>→</span></a>
+          </div>
+        </div>
+        <button class="btn btn--lime btn--sm" type="button" data-open-booking data-booking-mode="team">Join Squad</button>
+        <button class="nav-hamburger" id="navHamburger" type="button" aria-label="Open mobile menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <a href="index.html" class="mobile-nav__link">Home <span>→</span></a>
+    <a href="about.html" class="mobile-nav__link">About <span>→</span></a>
+    <a href="sports.html" class="mobile-nav__link">Sports <span>→</span></a>
+    <a href="teams.html" class="mobile-nav__link is-active">Team <span>→</span></a>
+    <a href="tournaments.html" class="mobile-nav__link">Tournaments <span>→</span></a>
+    <a href="rankings.html" class="mobile-nav__link">Rankings <span>→</span></a>
+    <a href="membership.html" class="mobile-nav__link">Membership <span>→</span></a>
+    <a href="contact.html" class="mobile-nav__link">Contact <span>→</span></a>
+    <button class="btn btn--lime" style="margin-top: 16px;" type="button" data-open-booking data-booking-mode="athlete">Register as an Athlete</button>
+  </div>
+
+  <main>
+    <!-- =====================================================================
+         SECTION 01 — TEAM HERO
+         ===================================================================== -->
+    <section class="teams-hero" id="teams-hero">
+      <div class="sports-hero__bg" aria-hidden="true"></div>
+      <div class="container teams-hero__grid">
+        <div class="reveal">
+          <div class="about-hero__crumb">
+            <a href="index.html">Home</a> <span>/</span> <span>Teams &amp; Athletes</span>
+          </div>
+          <h1 class="about-hero__title">
+            THE PEOPLE<br />BEHIND THE <span>PASSION.</span>
+          </h1>
+          <p class="about-hero__lead">
+            Meet the athletes, representative squads, coaches, and sporting talent that make Sportivo an international community of discipline and shared achievement.
+          </p>
+          <div class="about-hero__actions">
+            <a href="#our-teams" class="btn btn--lime">Explore Teams ↓</a>
+            <a href="#featured-athletes" class="btn btn--cyan-outline">Meet Our Athletes</a>
+          </div>
+          <div class="teams-hero__ribbon">
+            <div class="teams-hero__stat"><strong>08</strong><span>Representative Squads</span></div>
+            <div class="teams-hero__stat"><strong>100+</strong><span>Sample Squad Roster*</span></div>
+            <div class="teams-hero__stat"><strong>18+</strong><span>Pro Coaches &amp; Mentors</span></div>
+          </div>
+        </div>
+
+        <div class="teams-hero__collage reveal" data-delay="1">
+          <a href="team-detail.html?team=football" class="teams-hero__tile teams-hero__tile--tall">
+            <img src="assets/sport-football.jpg" alt="Sportivo Football Squad under floodlights" />
+            <span class="teams-hero__tag">Football XI →</span>
+          </a>
+          <a href="team-detail.html?team=basketball" class="teams-hero__tile">
+            <img src="assets/sport-basketball.jpg" alt="Sportivo Basketball Arena action" />
+            <span class="teams-hero__tag">Basketball →</span>
+          </a>
+          <a href="team-detail.html?team=tennis" class="teams-hero__tile">
+            <img src="assets/sport-tennis.jpg" alt="Sportivo Tennis athlete serving" />
+            <span class="teams-hero__tag">Tennis Pro →</span>
+          </a>
+          <a href="team-detail.html?team=athletics" class="teams-hero__tile teams-hero__tile--wide">
+            <img src="assets/prog-elite.jpg" alt="Multi-sport academy sprint and track squad training" />
+            <span class="teams-hero__tag">Track &amp; Field Combine →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 02 — OUR TEAMS (Each card navigates to team-detail.html?team=...)
+         ===================================================================== -->
+    <section class="section section--ocean" id="our-teams">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">02 · Academy Squads</span>
+            <h2 class="section-title">MEET OUR <span class="lime-word">TEAMS.</span></h2>
+          </div>
+          <p class="section-subtitle">Click View Team on any squad to open its dedicated page with full roster members, ratings, story, and cups won.</p>
+        </div>
+
+        <div class="teams-roster-grid">
+          <article class="team-showcase-card reveal">
+            <div class="team-showcase-card__media"><img src="assets/sport-football.jpg" alt="Sportivo Football Team training" /></div>
+            <div class="team-showcase-card__overlay"></div>
+            <div class="team-showcase-card__body">
+              <div class="team-showcase-card__top">
+                <span class="team-showcase-card__cat">Outdoor • Turf Pitch</span>
+                <span class="team-showcase-card__players">24 Players (Sample)</span>
+              </div>
+              <h3>FOOTBALL TEAM</h3>
+              <div class="team-showcase-card__meta">
+                <span class="team-showcase-card__captain">Captain: <strong>Aarav Nair (Sample)</strong></span>
+                <a class="team-showcase-card__btn" href="team-detail.html?team=football">View Team →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-showcase-card reveal" data-delay="1">
+            <div class="team-showcase-card__media"><img src="assets/sport-cricket.jpg" alt="Sportivo Cricket Team in turf nets" /></div>
+            <div class="team-showcase-card__overlay"></div>
+            <div class="team-showcase-card__body">
+              <div class="team-showcase-card__top">
+                <span class="team-showcase-card__cat">Outdoor • Oval &amp; Nets</span>
+                <span class="team-showcase-card__players">22 Players (Sample)</span>
+              </div>
+              <h3>CRICKET TEAM</h3>
+              <div class="team-showcase-card__meta">
+                <span class="team-showcase-card__captain">Captain: <strong>Devansh Kulkarni (Sample)</strong></span>
+                <a class="team-showcase-card__btn" href="team-detail.html?team=cricket">View Team →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-showcase-card reveal">
+            <div class="team-showcase-card__media"><img src="assets/sport-basketball.jpg" alt="Sportivo Basketball Team on hardwood court" /></div>
+            <div class="team-showcase-card__overlay"></div>
+            <div class="team-showcase-card__body">
+              <div class="team-showcase-card__top">
+                <span class="team-showcase-card__cat">Indoor • FIBA Hardwood</span>
+                <span class="team-showcase-card__players">16 Players (Sample)</span>
+              </div>
+              <h3>BASKETBALL TEAM</h3>
+              <div class="team-showcase-card__meta">
+                <span class="team-showcase-card__captain">Captain: <strong>Maya Thompson (Sample)</strong></span>
+                <a class="team-showcase-card__btn" href="team-detail.html?team=basketball">View Team →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-showcase-card reveal" data-delay="1">
+            <div class="team-showcase-card__media"><img src="assets/sport-tennis.jpg" alt="Sportivo Tennis Team on floodlit blue courts" /></div>
+            <div class="team-showcase-card__overlay"></div>
+            <div class="team-showcase-card__body">
+              <div class="team-showcase-card__top">
+                <span class="team-showcase-card__cat">Courts • Pro Plexipave</span>
+                <span class="team-showcase-card__players">14 Players (Sample)</span>
+              </div>
+              <h3>TENNIS TEAM</h3>
+              <div class="team-showcase-card__meta">
+                <span class="team-showcase-card__captain">Captain: <strong>Elena Rostova (Sample)</strong></span>
+                <a class="team-showcase-card__btn" href="team-detail.html?team=tennis">View Team →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-showcase-card reveal">
+            <div class="team-showcase-card__media"><img src="assets/sport-badminton.jpg" alt="Sportivo Badminton Team indoor court" /></div>
+            <div class="team-showcase-card__overlay"></div>
+            <div class="team-showcase-card__body">
+              <div class="team-showcase-card__top">
+                <span class="team-showcase-card__cat">Indoor • BWF Mats</span>
+                <span class="team-showcase-card__players">16 Players (Sample)</span>
+              </div>
+              <h3>BADMINTON TEAM</h3>
+              <div class="team-showcase-card__meta">
+                <span class="team-showcase-card__captain">Captain: <strong>Rohan Menon (Sample)</strong></span>
+                <a class="team-showcase-card__btn" href="team-detail.html?team=badminton">View Team →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-showcase-card reveal" data-delay="1">
+            <div class="team-showcase-card__media"><img src="assets/sport-volleyball.jpg" alt="Sportivo Volleyball Team spiking over net" /></div>
+            <div class="team-showcase-card__overlay"></div>
+            <div class="team-showcase-card__body">
+              <div class="team-showcase-card__top">
+                <span class="team-showcase-card__cat">Arena • Indoor Court</span>
+                <span class="team-showcase-card__players">14 Players (Sample)</span>
+              </div>
+              <h3>VOLLEYBALL TEAM</h3>
+              <div class="team-showcase-card__meta">
+                <span class="team-showcase-card__captain">Captain: <strong>Sofia Almeida (Sample)</strong></span>
+                <a class="team-showcase-card__btn" href="team-detail.html?team=volleyball">View Team →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-showcase-card reveal">
+            <div class="team-showcase-card__media"><img src="assets/sport-hockey.jpg" alt="Sportivo Hockey Team AstroTurf drill" /></div>
+            <div class="team-showcase-card__overlay"></div>
+            <div class="team-showcase-card__body">
+              <div class="team-showcase-card__top">
+                <span class="team-showcase-card__cat">Outdoor • Watered Turf</span>
+                <span class="team-showcase-card__players">18 Players (Sample)</span>
+              </div>
+              <h3>HOCKEY TEAM</h3>
+              <div class="team-showcase-card__meta">
+                <span class="team-showcase-card__captain">Captain: <strong>Kabir Gill (Sample)</strong></span>
+                <a class="team-showcase-card__btn" href="team-detail.html?team=hockey">View Team →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-showcase-card reveal" data-delay="1">
+            <div class="team-showcase-card__media"><img src="assets/sport-athletics.jpg" alt="Sportivo Athletics Team sprint track" /></div>
+            <div class="team-showcase-card__overlay"></div>
+            <div class="team-showcase-card__body">
+              <div class="team-showcase-card__top">
+                <span class="team-showcase-card__cat">Track • 400m Mondo</span>
+                <span class="team-showcase-card__players">20 Players (Sample)</span>
+              </div>
+              <h3>ATHLETICS TEAM</h3>
+              <div class="team-showcase-card__meta">
+                <span class="team-showcase-card__captain">Captain: <strong>Zara Okafor (Sample)</strong></span>
+                <a class="team-showcase-card__btn" href="team-detail.html?team=athletics">View Team →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 03 — FEATURED ATHLETES (Read Profile -> athlete-profile.html?athlete=...)
+         ===================================================================== -->
+    <section class="section section--midnight" id="featured-athletes">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">03 · Portrait Gallery (Sample Profiles)</span>
+            <h2 class="section-title">MEET THE <span class="lime-word">ATHLETES.</span></h2>
+          </div>
+          <p class="section-subtitle">Click Read Profile on any athlete card to view their full biography page, seasonal metrics, and squad pathway.</p>
+        </div>
+
+        <div class="athlete-gallery">
+          <article class="athlete-portrait-card reveal">
+            <div class="athlete-portrait-card__img">
+              <img src="assets/sport-football.jpg" alt="Aarav Nair — Sample Football Athlete" />
+              <span class="athlete-portrait-card__jersey">#10</span>
+              <span class="athlete-portrait-card__sample">Sample Profile</span>
+            </div>
+            <div class="athlete-portrait-card__body">
+              <span class="athlete-portrait-card__sport">Football</span>
+              <h3>AARAV NAIR</h3>
+              <p class="athlete-portrait-card__role">Attacking Midfielder • U19 Captain</p>
+              <p class="athlete-portrait-card__ach">Inter-Academy Cup MVP &amp; Playmaker</p>
+              <a class="athlete-portrait-card__btn" href="athlete-profile.html?athlete=aarav">Read Profile →</a>
+            </div>
+          </article>
+
+          <article class="athlete-portrait-card reveal" data-delay="1">
+            <div class="athlete-portrait-card__img">
+              <img src="assets/sport-basketball.jpg" alt="Maya Thompson — Sample Basketball Athlete" />
+              <span class="athlete-portrait-card__jersey">#23</span>
+              <span class="athlete-portrait-card__sample">Sample Profile</span>
+            </div>
+            <div class="athlete-portrait-card__body">
+              <span class="athlete-portrait-card__sport">Basketball</span>
+              <h3>MAYA THOMPSON</h3>
+              <p class="athlete-portrait-card__role">Point Guard • Varsity First Five</p>
+              <p class="athlete-portrait-card__ach">Regional Assist Leader &amp; Finals Gold</p>
+              <a class="athlete-portrait-card__btn" href="athlete-profile.html?athlete=maya">Read Profile →</a>
+            </div>
+          </article>
+
+          <article class="athlete-portrait-card reveal" data-delay="2">
+            <div class="athlete-portrait-card__img">
+              <img src="assets/sport-tennis.jpg" alt="Elena Rostova — Sample Tennis Athlete" />
+              <span class="athlete-portrait-card__jersey">#07</span>
+              <span class="athlete-portrait-card__sample">Sample Profile</span>
+            </div>
+            <div class="athlete-portrait-card__body">
+              <span class="athlete-portrait-card__sport">Tennis</span>
+              <h3>ELENA ROSTOVA</h3>
+              <p class="athlete-portrait-card__role">Singles &amp; Doubles • Baseline Specialist</p>
+              <p class="athlete-portrait-card__ach">Junior Open Singles Finalist (Sample)</p>
+              <a class="athlete-portrait-card__btn" href="athlete-profile.html?athlete=elena">Read Profile →</a>
+            </div>
+          </article>
+
+          <article class="athlete-portrait-card reveal" data-delay="3">
+            <div class="athlete-portrait-card__img">
+              <img src="assets/sport-cricket.jpg" alt="Devansh Kulkarni — Sample Cricket Athlete" />
+              <span class="athlete-portrait-card__jersey">#18</span>
+              <span class="athlete-portrait-card__sample">Sample Profile</span>
+            </div>
+            <div class="athlete-portrait-card__body">
+              <span class="athlete-portrait-card__sport">Cricket</span>
+              <h3>DEVANSH KULKARNI</h3>
+              <p class="athlete-portrait-card__role">Top-Order Batter &amp; Seam All-Rounder</p>
+              <p class="athlete-portrait-card__ach">T20 Academy Shield Best Batter (Sample)</p>
+              <a class="athlete-portrait-card__btn" href="athlete-profile.html?athlete=devansh">Read Profile →</a>
+            </div>
+          </article>
+
+          <article class="athlete-portrait-card reveal">
+            <div class="athlete-portrait-card__img">
+              <img src="assets/sport-athletics.jpg" alt="Zara Okafor — Sample Athletics Sprinter" />
+              <span class="athlete-portrait-card__jersey">#04</span>
+              <span class="athlete-portrait-card__sample">Sample Profile</span>
+            </div>
+            <div class="athlete-portrait-card__body">
+              <span class="athlete-portrait-card__sport">Athletics</span>
+              <h3>ZARA OKAFOR</h3>
+              <p class="athlete-portrait-card__role">100m / 200m Sprint &amp; 4×100m Relay</p>
+              <p class="athlete-portrait-card__ach">Fastest Academy Split Record (Sample)</p>
+              <a class="athlete-portrait-card__btn" href="athlete-profile.html?athlete=zara">Read Profile →</a>
+            </div>
+          </article>
+
+          <article class="athlete-portrait-card reveal" data-delay="1">
+            <div class="athlete-portrait-card__img">
+              <img src="assets/sport-swimming.jpg" alt="Liam Carter — Sample Swimming Athlete" />
+              <span class="athlete-portrait-card__jersey">#11</span>
+              <span class="athlete-portrait-card__sample">Sample Profile</span>
+            </div>
+            <div class="athlete-portrait-card__body">
+              <span class="athlete-portrait-card__sport">Swimming</span>
+              <h3>LIAM CARTER</h3>
+              <p class="athlete-portrait-card__role">200m Freestyle &amp; Individual Medley</p>
+              <p class="athlete-portrait-card__ach">Aquatic Gala 3× Podium Finisher (Sample)</p>
+              <a class="athlete-portrait-card__btn" href="athlete-profile.html?athlete=liam">Read Profile →</a>
+            </div>
+          </article>
+
+          <article class="athlete-portrait-card reveal" data-delay="2">
+            <div class="athlete-portrait-card__img">
+              <img src="assets/sport-badminton.jpg" alt="Rohan Menon — Sample Badminton Athlete" />
+              <span class="athlete-portrait-card__jersey">#09</span>
+              <span class="athlete-portrait-card__sample">Sample Profile</span>
+            </div>
+            <div class="athlete-portrait-card__body">
+              <span class="athlete-portrait-card__sport">Badminton</span>
+              <h3>ROHAN MENON</h3>
+              <p class="athlete-portrait-card__role">Men's Singles • Net Reflex Specialist</p>
+              <p class="athlete-portrait-card__ach">Zone Invitational Runner-Up (Sample)</p>
+              <a class="athlete-portrait-card__btn" href="athlete-profile.html?athlete=rohan">Read Profile →</a>
+            </div>
+          </article>
+
+          <article class="athlete-portrait-card reveal" data-delay="3">
+            <div class="athlete-portrait-card__img">
+              <img src="assets/sport-hockey.jpg" alt="Kabir Gill — Sample Hockey Athlete" />
+              <span class="athlete-portrait-card__jersey">#21</span>
+              <span class="athlete-portrait-card__sample">Sample Profile</span>
+            </div>
+            <div class="athlete-portrait-card__body">
+              <span class="athlete-portrait-card__sport">Hockey</span>
+              <h3>KABIR GILL</h3>
+              <p class="athlete-portrait-card__role">Center Half &amp; Penalty Corner Flicker</p>
+              <p class="athlete-portrait-card__ach">Turf Premier Fair Play Captain (Sample)</p>
+              <a class="athlete-portrait-card__btn" href="athlete-profile.html?athlete=kabir">Read Profile →</a>
+            </div>
+          </article>
+        </div>
+        <p class="sample-disclaimer">All athlete names, jersey numbers, and titles above are illustrative sample profiles until verified Sportivo athlete records are added.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 04 — ATHLETE PROFILE SPOTLIGHT
+         ===================================================================== -->
+    <section class="section section--ocean" id="athlete-spotlight">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">04 · Athlete Spotlight (Sample Profile)</span>
+            <h2 class="section-title">DEDICATION DEFINES <span class="lime-word">GREATNESS.</span></h2>
+          </div>
+          <p class="section-subtitle">Select an illustrative athlete profile to inspect biography, seasonal highlights, and open their full athlete profile page.</p>
+        </div>
+
+        <div class="spotlight-switcher reveal" id="spotlightSwitcher">
+          <button class="spotlight-tab is-active" type="button" data-athlete-key="aarav">#10 Aarav Nair (Football)</button>
+          <button class="spotlight-tab" type="button" data-athlete-key="maya">#23 Maya Thompson (Basketball)</button>
+          <button class="spotlight-tab" type="button" data-athlete-key="elena">#07 Elena Rostova (Tennis)</button>
+          <button class="spotlight-tab" type="button" data-athlete-key="zara">#04 Zara Okafor (Athletics)</button>
+        </div>
+
+        <div class="spotlight-split reveal" id="spotlightStage">
+          <div class="spotlight-photo">
+            <img id="spotlightImg" src="assets/sport-football.jpg" alt="Spotlight Athlete Aarav Nair" />
+            <span class="spotlight-photo__badge" id="spotlightBadge">SAMPLE PROFILE • #10</span>
+          </div>
+          <div class="spotlight-info">
+            <span class="eyebrow">Academy Featured Athlete</span>
+            <h3 id="spotlightName">AARAV NAIR</h3>
+            <div class="spotlight-info__cat" id="spotlightCat">Football • U19 Elite Squad Captain (Illustrative)</div>
+            <p id="spotlightBio" style="color:var(--text-secondary);">
+              Joining Sportivo at age 11 through the Foundation Multi-Sport pathway, Aarav combines sharp spatial vision, two-footed ball progression, and calm leadership across tournament finals.
+            </p>
+            <ul class="spotlight-highlights" id="spotlightHighlights">
+              <li>Led U19 midfield press across 18 unbeaten home stadium fixtures (Sample)</li>
+              <li>91.4% progressive pass completion in Sportivo Youth Invitational (Sample)</li>
+              <li>Mentors U12 Football Foundation groups every Saturday morning (Sample)</li>
+            </ul>
+            <div class="spotlight-stats">
+              <div class="spotlight-stat-box">
+                <strong id="spotlightMatches">48</strong>
+                <span>Matches Played*</span>
+              </div>
+              <div class="spotlight-stat-box">
+                <strong id="spotlightChamps">04</strong>
+                <span>Championships*</span>
+              </div>
+              <div class="spotlight-stat-box">
+                <strong id="spotlightAwards">09</strong>
+                <span>Awards Won*</span>
+              </div>
+            </div>
+            <div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+              <a href="athlete-profile.html?athlete=aarav" id="spotlightProfileLink" class="btn btn--lime btn--sm">Read Full Profile Page →</a>
+              <span class="sample-disclaimer" style="margin:0;text-align:left;">*Illustrative sample metrics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 05 — COACHES & MENTORS
+         ===================================================================== -->
+    <section class="section section--midnight" id="coaches-mentors">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">05 · Leadership &amp; Faculty</span>
+            <h2 class="section-title">GUIDED BY <span class="lime-word">EXPERIENCE.</span></h2>
+          </div>
+          <p class="section-subtitle">Certified international directors uniting tactical coaching, sports biomechanics, and athlete mentorship across all 12 arenas.</p>
+        </div>
+
+        <div class="coach-diagonal-banner reveal">
+          <div class="coach-diagonal-banner__left">
+            <h3>PRO COACHING STANDARDS.</h3>
+            <p>Every Sportivo team is led by licensed specialists pairing video feedback, workload monitoring, and supportive mentorship.</p>
+          </div>
+          <div class="coach-diagonal-banner__right">
+            <div class="coach-kpi-pill"><strong>18+</strong><span>Licensed Directors</span></div>
+            <div class="coach-kpi-pill"><strong>1:8</strong><span>Coach-to-Athlete Ratio</span></div>
+            <div class="coach-kpi-pill"><strong>Weekly</strong><span>Performance Reviews</span></div>
+          </div>
+        </div>
+
+        <div class="faculty-grid">
+          <article class="faculty-card reveal">
+            <div class="faculty-photo"><img src="assets/mentor-vance.jpg" alt="Coach Julian Vance" /><span class="faculty-photo__badge">UEFA Pro License</span></div>
+            <div class="faculty-card__body">
+              <div><div class="faculty-card__name">JULIAN VANCE</div><div class="faculty-card__role">Football &amp; Tactical Press • 14 Yrs</div></div>
+              <p style="font-size:0.88rem;color:var(--text-secondary);">Directs Sportivo's youth-to-senior football curriculum, possession models, and video match analysis.</p>
+            </div>
+          </article>
+
+          <article class="faculty-card reveal" data-delay="1">
+            <div class="faculty-photo"><img src="assets/mentor-bennett.jpg" alt="Coach Clara Bennett" /><span class="faculty-photo__badge">FINA / Track Spec</span></div>
+            <div class="faculty-card__body">
+              <div><div class="faculty-card__name">CLARA BENNETT</div><div class="faculty-card__role">Aquatics &amp; Sprint Mechanics • 12 Yrs</div></div>
+              <p style="font-size:0.88rem;color:var(--text-secondary);">Specializes in underwater stroke biomechanics, threshold conditioning, and meet-day composure.</p>
+            </div>
+          </article>
+
+          <article class="faculty-card reveal" data-delay="2">
+            <div class="faculty-photo"><img src="assets/mentor-racket.jpg" alt="Coach Arjun Verma" /><span class="faculty-photo__badge">ITF &amp; BWF Lead</span></div>
+            <div class="faculty-card__body">
+              <div><div class="faculty-card__name">ARJUN VERMA</div><div class="faculty-card__role">Tennis, Badminton &amp; Pickleball • 11 Yrs</div></div>
+              <p style="font-size:0.88rem;color:var(--text-secondary);">Builds explosive split-step footwork, serve telemetry consistency, and tactical match IQ.</p>
+            </div>
+          </article>
+
+          <article class="faculty-card reveal" data-delay="3">
+            <div class="faculty-photo"><img src="assets/mentor-brooks.jpg" alt="Coach Marcus Brooks" /><span class="faculty-photo__badge">FIBA / CSCS S&amp;C</span></div>
+            <div class="faculty-card__body">
+              <div><div class="faculty-card__name">MARCUS BROOKS</div><div class="faculty-card__role">Basketball &amp; Strength Lab • 15 Yrs</div></div>
+              <p style="font-size:0.88rem;color:var(--text-secondary);">Integrates hardwood decision-making with force-plate plyometrics and injury-resilient athletic movement.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 06 — THRILLING ANIMATED TEAM ACHIEVEMENTS
+         ===================================================================== -->
+    <section class="section section--ocean" id="team-achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">06 · Floodlit Trophy Stage (Sample Honors)</span>
+            <h2 class="section-title">EVERY VICTORY TELLS A <span class="lime-word">STORY.</span></h2>
+          </div>
+          <p class="section-subtitle">Click any floating cup pedestal below to replay championship highlight moments, final scorelines, and unbeaten stadium runs.</p>
+        </div>
+
+        <div class="trophy-moment-banner reveal" id="trophyMomentBanner">
+          <div class="trophy-moment-banner__meta">
+            <strong id="momentTitle">METRO FOOTBALL CUP — 88TH MINUTE WINNER</strong>
+            <span id="momentDetail">Sportivo U19 Football XI defeated Harbor United 3–1 under stadium floodlights to lift the unbeaten silver trophy (Sample Highlight).</span>
+          </div>
+          <span class="trophy-moment-banner__badge" id="momentBadge">FINAL 3–1 • UNDEFEATED</span>
+        </div>
+
+        <div class="trophy-wall" id="trophyWall">
+          <button type="button" class="trophy-pedestal trophy-pedestal--thrill is-active reveal" data-trophy-key="metro">
+            <div class="trophy-stage-orbit">
+              <svg class="cup-svg" viewBox="0 0 110 128" fill="none" aria-hidden="true">
+                <path d="M30 22H80V48C80 65 69 78 55 81C41 78 30 65 30 48V22Z" fill="#087D9B" stroke="#B8F51B" stroke-width="3"/>
+                <path d="M30 30H16C16 46 21 55 30 58" stroke="#00C9E8" stroke-width="3" stroke-linecap="round"/>
+                <path d="M80 30H94C94 46 89 55 80 58" stroke="#00C9E8" stroke-width="3" stroke-linecap="round"/>
+                <rect x="49" y="81" width="12" height="20" fill="#B8F51B"/>
+                <path d="M34 101H76L82 114H28L34 101Z" fill="#06334A" stroke="#00C9E8" stroke-width="2.5"/>
+                <circle cx="55" cy="46" r="10" fill="#B8F51B"/>
+              </svg>
+            </div>
+            <span class="trophy-pedestal__year">2025 Sample Title</span>
+            <h3>METRO FOOTBALL CUP</h3>
+            <p>U19 Football XI undefeated run across knockout stadium rounds.</p>
+            <span class="trophy-pedestal__score">Final 3–1 • Floodlit Win</span>
+          </button>
+
+          <button type="button" class="trophy-pedestal trophy-pedestal--thrill reveal" data-delay="1" data-trophy-key="hoops">
+            <div class="trophy-stage-orbit">
+              <svg class="cup-svg" viewBox="0 0 110 128" fill="none" aria-hidden="true">
+                <path d="M26 20H84L74 62C71 73 64 80 55 82C46 80 39 73 36 62L26 20Z" fill="#041A2B" stroke="#00C9E8" stroke-width="3"/>
+                <circle cx="55" cy="44" r="14" stroke="#B8F51B" stroke-width="3"/>
+                <rect x="48" y="82" width="14" height="19" fill="#00C9E8"/>
+                <rect x="31" y="101" width="48" height="14" rx="4" fill="#B8F51B"/>
+              </svg>
+            </div>
+            <span class="trophy-pedestal__year">2024 Sample Title</span>
+            <h3>HOOPS INVITATIONAL</h3>
+            <p>Varsity Basketball gold medal with clinic-best defensive rating.</p>
+            <span class="trophy-pedestal__score">OT Thriller 78–74</span>
+          </button>
+
+          <button type="button" class="trophy-pedestal trophy-pedestal--thrill reveal" data-delay="2" data-trophy-key="cricket">
+            <div class="trophy-stage-orbit">
+              <svg class="cup-svg" viewBox="0 0 110 128" fill="none" aria-hidden="true">
+                <polygon points="55,16 82,42 71,82 39,82 28,42" fill="#B8F51B" stroke="#041A2B" stroke-width="2.5"/>
+                <circle cx="55" cy="50" r="11" fill="#041A2B"/>
+                <rect x="49" y="82" width="12" height="18" fill="#00C9E8"/>
+                <path d="M32 100H78L84 114H26L32 100Z" fill="#06334A" stroke="#B8F51B" stroke-width="2.5"/>
+              </svg>
+            </div>
+            <span class="trophy-pedestal__year">2024 Sample Title</span>
+            <h3>CRICKET T20 SHIELD</h3>
+            <p>Senior Academy XI undefeated chase in floodlit twilight final.</p>
+            <span class="trophy-pedestal__score">Chased 184 • Last Over</span>
+          </button>
+
+          <button type="button" class="trophy-pedestal trophy-pedestal--thrill reveal" data-delay="3" data-trophy-key="racket">
+            <div class="trophy-stage-orbit">
+              <svg class="cup-svg" viewBox="0 0 110 128" fill="none" aria-hidden="true">
+                <path d="M35 20H75L69 78H41L35 20Z" fill="#06334A" stroke="#B8F51B" stroke-width="3"/>
+                <path d="M36 32L20 38L26 56L38 52" stroke="#00C9E8" stroke-width="3"/>
+                <path d="M74 32L90 38L84 56L72 52" stroke="#00C9E8" stroke-width="3"/>
+                <rect x="49" y="78" width="12" height="22" fill="#B8F51B"/>
+                <rect x="33" y="100" width="44" height="14" rx="3" fill="#087D9B" stroke="#00C9E8" stroke-width="2"/>
+              </svg>
+            </div>
+            <span class="trophy-pedestal__year">2023 Sample Title</span>
+            <h3>GRAND RACKET SLAM</h3>
+            <p>Combined Tennis &amp; Badminton squad team points championship.</p>
+            <span class="trophy-pedestal__score">Sweep 5–0 Rubbers</span>
+          </button>
+        </div>
+
+        <div class="victory-timeline reveal">
+          <div class="victory-milestone"><strong>2019 · ORIGIN</strong><span>First 3 Academy Squads</span><small>Football, Cricket &amp; Athletics launch squads (Sample)</small></div>
+          <div class="victory-milestone"><strong>2021 · EXPANSION</strong><span>Indoor Hardwood &amp; Rackets</span><small>Basketball, Badminton &amp; Tennis enter league play</small></div>
+          <div class="victory-milestone"><strong>2023 · STADIUM ERA</strong><span>Hockey &amp; Volleyball Added</span><small>All 8 representative academy teams competing</small></div>
+          <div class="victory-milestone"><strong>2025 · 25+ PODIUMS*</strong><span>Multi-Sport Excellence</span><small>*Illustrative seasonal milestone summary</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 07 — TEAM MAJORS & SPECIALIZATION PATHWAYS (NEW SECTION)
+         ===================================================================== -->
+    <section class="section section--midnight" id="team-majors">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">07 · Position Tracks &amp; Academy Majors</span>
+            <h2 class="section-title">CORE SQUAD <span class="lime-word">MAJORS.</span></h2>
+          </div>
+          <p class="section-subtitle">Every Sportivo athlete builds a primary tactical major paired with secondary cross-sport conditioning skills.</p>
+        </div>
+
+        <div class="majors-grid">
+          <article class="major-card reveal">
+            <div>
+              <span class="major-card__num">Major 01 • Field Invasion</span>
+              <h3>PLAYMAKER &amp; FINISHING TRACK</h3>
+              <p>Built for Football &amp; Hockey attacking midfielders mastering third-man runs, scan timing, and composed finishing in tight boxes.</p>
+            </div>
+            <div class="major-card__drills">
+              <span class="major-chip">Scan &amp; Turn</span>
+              <span class="major-chip">GPS Sprint Load</span>
+              <span class="major-chip">Half-Space Pass</span>
+            </div>
+            <a href="team-detail.html?team=football" class="pill-arrow-link">Open Football &amp; Hockey Track <span class="pill-arrow-link__circle">→</span></a>
+          </article>
+
+          <article class="major-card reveal" data-delay="1">
+            <div>
+              <span class="major-card__num">Major 02 • Crease &amp; Pace</span>
+              <h3>STROKE &amp; PACE BOWLING MAJOR</h3>
+              <p>Designed for Cricket batters and seamers using 155 km/h speed labs, PitchVision telemetry, and twilight death-over scenarios.</p>
+            </div>
+            <div class="major-card__drills">
+              <span class="major-chip">Seam Alignment</span>
+              <span class="major-chip">Power Hitting</span>
+              <span class="major-chip">Slip Reflexes</span>
+            </div>
+            <a href="team-detail.html?team=cricket" class="pill-arrow-link">Open Cricket Track <span class="pill-arrow-link__circle">→</span></a>
+          </article>
+
+          <article class="major-card reveal" data-delay="2">
+            <div>
+              <span class="major-card__num">Major 03 • Hardwood &amp; Net</span>
+              <h3>COURT GUARD &amp; VERTICAL MAJOR</h3>
+              <p>Tailored for Basketball guards and Volleyball hitters focusing on force-plate vertical power, switch defense, and court vision.</p>
+            </div>
+            <div class="major-card__drills">
+              <span class="major-chip">Force-Plate Jump</span>
+              <span class="major-chip">Pick &amp; Roll IQ</span>
+              <span class="major-chip">Serve Receive</span>
+            </div>
+            <a href="team-detail.html?team=basketball" class="pill-arrow-link">Open Hoops &amp; Volley Track <span class="pill-arrow-link__circle">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 08 — INTERACTIVE JOIN CHECK ("Want to Join a Team?") (NEW SECTION)
+         ===================================================================== -->
+    <section class="section section--ocean" id="join-matchmaker">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">08 · Interactive Team Finder</span>
+            <h2 class="section-title">WANT TO JOIN <span class="lime-word">A TEAM?</span></h2>
+          </div>
+          <p class="section-subtitle">Answer three quick questions to discover the Sportivo representative squad and weekly trial group built for your goals.</p>
+        </div>
+
+        <div class="join-finder reveal" id="joinFinder">
+          <div>
+            <div class="join-question-group">
+              <span class="join-question-label">1. Would you like to join a competitive Sportivo team?</span>
+              <div class="join-options" data-q="intent">
+                <button type="button" class="join-option-btn is-active" data-val="yes-squad">Yes, Join a Team!</button>
+                <button type="button" class="join-option-btn" data-val="foundation">Try Multi-Sport First</button>
+                <button type="button" class="join-option-btn" data-val="combine">Pro Combine Trial</button>
+              </div>
+            </div>
+
+            <div class="join-question-group">
+              <span class="join-question-label">2. Which arena matches your game best?</span>
+              <div class="join-options" data-q="arena">
+                <button type="button" class="join-option-btn is-active" data-val="football">Football / Field</button>
+                <button type="button" class="join-option-btn" data-val="cricket">Cricket Oval</button>
+                <button type="button" class="join-option-btn" data-val="basketball">Basketball / Hoops</button>
+                <button type="button" class="join-option-btn" data-val="tennis">Racket Courts</button>
+                <button type="button" class="join-option-btn" data-val="athletics">Track &amp; Sprint</button>
+              </div>
+            </div>
+
+            <div class="join-question-group" style="margin-bottom:0;">
+              <span class="join-question-label">3. Your current age / training group:</span>
+              <div class="join-options" data-q="tier">
+                <button type="button" class="join-option-btn" data-val="U12 Foundation">U12 Foundation</button>
+                <button type="button" class="join-option-btn is-active" data-val="U16 / U19 Squad">U16 / U19 Squad</button>
+                <button type="button" class="join-option-btn" data-val="Open / Adult Night League">Adult Night League</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="join-result-card">
+            <span class="eyebrow" style="color:var(--cyan);">Your Recommended Fit</span>
+            <h3 id="joinRecTitle">FOOTBALL TEAM • U16 / U19 SQUAD</h3>
+            <p id="joinRecDesc">Matched to floodlit Arena A hybrid turf sessions (Tue / Thu / Sat) led by Coach Julian Vance with full squad evaluations and GPS tracking.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;">
+              <a href="team-detail.html?team=football" id="joinRecTeamLink" class="btn btn--lime btn--sm">Inspect Recommended Squad →</a>
+              <button type="button" class="btn btn--cyan-outline btn--sm" data-open-booking data-booking-mode="team">Yes, Book My Trial</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SQUAD KIT & LOCKER COLLECTION -->
+    <section class="section section--midnight" id="teams-kit-collection">
+      <div class="container">
+        <div class="gear-hero-card reveal">
+          <img class="gear-hero-card__img" src="assets/gear-athlete-portrait.jpg" alt="Athlete in electric lime Sportivo performance tank top and visor holding carbon racket" loading="lazy" />
+          <div class="gear-hero-card__scrim"></div>
+          <div class="gear-hero-card__body">
+            <span class="eyebrow">08B · Representative Team Gear</span>
+            <h2 class="gear-hero-card__title">PRO SQUAD <span>KIT COLLECTION.</span></h2>
+            <p class="gear-hero-card__desc">
+              Every selected Sportivo team athlete receives breathable Electric Lime &amp; Midnight Blue matchday kits, courtside frame tuning, and priority access to our pro equipment locker.
+            </p>
+            <a href="facilities.html" class="btn btn--lime">Explore Arena Facilities →</a>
+          </div>
+        </div>
+
+        <div class="gear-subgrid">
+          <article class="gear-subcard reveal">
+            <div>
+              <span class="eyebrow">Matchday Supply</span>
+              <h3 class="comfort-perk__title" style="font-size:1.7rem;margin-bottom:8px;">OFFICIAL MATCH BALLS</h3>
+              <p class="comfort-perk__desc" style="margin-bottom:16px;">Competition-grade footballs, cricket leather match balls, and tournament tennis canisters stocked daily.</p>
+              <button type="button" class="btn btn--cyan-outline btn--sm" data-open-booking data-booking-mode="team">Book Team Trial →</button>
+            </div>
+            <div class="gear-subcard__media">
+              <img src="assets/balls-cta-backdrop.jpg" alt="Vibrant electric lime championship match balls" loading="lazy" />
+            </div>
+          </article>
+
+          <article class="gear-subcard reveal" data-delay="1">
+            <div>
+              <span class="eyebrow">Pro Lab Tuning</span>
+              <h3 class="comfort-perk__title" style="font-size:1.7rem;margin-bottom:8px;">CARBON FRAMES &amp; GRIPS</h3>
+              <p class="comfort-perk__desc" style="margin-bottom:16px;">Custom tension calibration, fresh overgrips, and team training bags prepared before away fixtures.</p>
+              <a href="membership.html" class="btn btn--cyan-outline btn--sm">Squad Benefits →</a>
+            </div>
+            <div class="gear-subcard__media">
+              <img src="assets/comfort-kit-showcase.jpg" alt="Matte carbon tennis racket and pro grips" loading="lazy" />
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 09 — TEAM STATISTICS FULL-WIDTH STRIP
+         ===================================================================== -->
+    <section class="team-stats-strip" id="team-statistics">
+      <div class="container">
+        <div class="team-stats-grid reveal">
+          <div class="team-stat-item"><span class="team-stat-item__num">12+</span><span class="team-stat-item__lbl">SPORTS</span></div>
+          <div class="team-stat-item"><span class="team-stat-item__num">08</span><span class="team-stat-item__lbl">TEAM CATEGORIES</span></div>
+          <div class="team-stat-item"><span class="team-stat-item__num">100+</span><span class="team-stat-item__lbl">ATHLETE PROFILES</span></div>
+          <div class="team-stat-item"><span class="team-stat-item__num">25+</span><span class="team-stat-item__lbl">ACHIEVEMENTS</span></div>
+        </div>
+        <p class="sample-disclaimer">Illustrative figures only; replace with verified organization statistics.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 10 — JOIN OUR TEAM CTA (Unique Multi-Sport Stadium Squad Stage)
+         ===================================================================== -->
+    <section class="section cta-section" id="join-team-cta">
+      <div class="container">
+        <div class="community-cta reveal">
+          <div class="community-cta__left">
+            <span class="eyebrow" style="margin-bottom:10px;">10 · Become Part Of The Squad</span>
+            <h2 class="community-cta__title">
+              YOUR TALENT. YOUR TEAM.<br /><span class="lime-word">YOUR JOURNEY.</span>
+            </h2>
+            <p class="community-cta__sub">
+              Have the passion to compete? Step onto the pitch, hardwood, or stadium oval with Sportivo's coaches — join a representative squad or book an individual evaluation.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;">
+              <button type="button" class="btn btn--lime" data-open-booking data-booking-mode="team">Join a Team →</button>
+              <button type="button" class="btn btn--cyan-outline" data-open-booking data-booking-mode="athlete">Register as an Athlete</button>
+            </div>
+          </div>
+
+          <div class="team-cta-stage" aria-hidden="true">
+            <div class="team-cta-tile team-cta-tile--main">
+              <img src="assets/prog-elite.jpg" alt="Sportivo academy athletes training with cyan timing gates" />
+              <span class="team-cta-badge">2026 Squad Trials Open</span>
+            </div>
+            <div class="team-cta-tile">
+              <img src="assets/sport-hockey.jpg" alt="Sportivo Field Hockey AstroTurf squad" />
+              <span class="team-cta-badge">Teamwork</span>
+            </div>
+            <div class="team-cta-tile">
+              <img src="assets/sport-volleyball.jpg" alt="Sportivo Volleyball squad match play" />
+              <span class="team-cta-badge">Match Ready</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" aria-label="SPORTIVO Footer Logo">
+            <span class="brand-logo__mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="34" height="34" fill="none">
+                <path d="M8 5H34L27 17H16L22 21L13 35H4L15 19H8L14 9H6L8 5Z" fill="#B8F51B"/>
+                <path d="M29 19L36 5H32L25 19H29Z" fill="#00C9E8"/>
+              </svg>
+            </span>
+            <span class="brand-logo__text-wrap">
+              <span class="brand-logo__wordmark">
+                <span class="brand-logo__sport">SPORT</span><span class="brand-logo__ivo">IVO</span>
+              </span>
+              <span class="brand-logo__tagline">PLAY • COMPETE • BELONG</span>
+            </span>
+          </a>
+          <p class="footer__about">
+            International multi-sport academy uniting 12 competitive disciplines, Olympic-standard arenas, and sports science under Midnight Blue and Electric Lime.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Explore Pages</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="teams.html">Team</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="facilities.html">Facilities</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Competitions</h4>
+          <ul class="footer__links">
+            <li><a href="tournaments.html">Tournaments</a></li>
+            <li><a href="rankings.html">Rankings</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="events.html">Events &amp; Matchday</a></li>
+            <li><a href="index.html#sport-challenge">Arena Challenge</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Support</h4>
+          <ul class="footer__links">
+            <li><a href="support.html">Support Desk</a></li>
+            <li><a href="faqs.html">FAQs</a></li>
+            <li><a href="academy-faqs.html">Academy FAQs</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Campus Hours &amp; Dispatch</h4>
+          <p style="font-size:0.9rem;color:#96BACD;margin-bottom:8px;">Mon – Sun: 05:30 – 23:00 (Floodlit Arenas)</p>
+          <p style="font-size:0.86rem;color:#88B0C5;">Get trial dates, tournament draws &amp; combine invites:</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="athlete@email.com" required aria-label="Email for newsletter" />
+            <button type="submit" class="btn btn--lime btn--sm">Join</button>
+          </form>
+          <div class="form-toast" id="newsletterToast" style="margin-top:10px;">Subscribed to Sportivo Matchday Dispatch!</div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 SPORTIVO International Multi-Sport Academy. All rights reserved.</span>
+        <span>Midnight Blue • Ocean Blue • Stadium Blue • Electric Lime • Electric Cyan</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOOKING / SQUAD REGISTRATION MODAL -->
+  <div class="modal-backdrop" id="bookingModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="modal">
+      <button class="modal__close" id="closeBookingModal" type="button" aria-label="Close booking form">✕</button>
+      <span class="program-panel__tag" id="bookingModalTag">SQUAD &amp; ATHLETE EVALUATION</span>
+      <h3 class="program-panel__title" id="bookingModalTitle" style="font-size:2rem;">JOIN A SPORTIVO TEAM</h3>
+      <form class="modal__form" id="bookingForm">
+        <div class="form-field"><label for="athleteName">Athlete Full Name</label><input type="text" id="athleteName" required /></div>
+        <div class="form-field"><label for="athleteEmail">Parent / Athlete Email</label><input type="email" id="athleteEmail" required /></div>
+        <div class="form-field"><label for="athleteSport">Primary Team / Sport</label><select id="athleteSport"><option>Football</option><option>Cricket</option><option>Basketball</option><option>Tennis</option><option>Badminton</option><option>Volleyball</option><option>Hockey</option><option>Athletics</option><option>Swimming</option><option>Pickleball</option><option>Skating</option><option>Fitness &amp; Gymnastics</option></select></div>
+        <button class="btn btn--lime" type="submit">Confirm Registration</button>
+        <div class="form-toast" id="bookingToast">Request submitted! Our Team Operations Desk will email your trial schedule shortly.</div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

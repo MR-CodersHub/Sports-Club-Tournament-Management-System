@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academy Programs — SPORTIVO | One Platform. Every Sport.</title>
+  <link rel="icon" type="image/svg+xml" href="assets/sportivo-favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand-logo"><span class="brand-logo__mark" aria-hidden="true"><svg viewBox="0 0 40 40" width="38" height="38" fill="none"><path d="M8 5H34L27 17H16L22 21L13 35H4L15 19H8L14 9H6L8 5Z" fill="#B8F51B"/><path d="M29 19L36 5H32L25 19H29Z" fill="#00C9E8"/></svg></span><span class="brand-logo__text-wrap"><span class="brand-logo__wordmark"><span class="brand-logo__sport">SPORT</span><span class="brand-logo__ivo">IVO</span></span><span class="brand-logo__tagline">PLAY • COMPETE • BELONG</span></span></a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="sports.html" class="nav-link">Sports</a>
+        <a href="teams.html" class="nav-link">Team</a>
+        <a href="tournaments.html" class="nav-link">Tournaments</a>
+        <a href="rankings.html" class="nav-link">Rankings</a>
+        <a href="membership.html" class="nav-link">Membership</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark or light theme">
+          <svg id="themeIconSun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+          <svg id="themeIconMoon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <div class="profile-menu-wrap" id="profileMenuWrap">
+          <button class="profile-menu-btn" id="profileMenuBtn" type="button" aria-label="Open profile menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </button>
+          <div class="profile-dropdown" id="profileDropdown" role="menu">
+            <div class="profile-dropdown__head">Athlete &amp; Admin Portal</div>
+            <a href="login.html" class="profile-dropdown__link" role="menuitem">Login <span>→</span></a>
+            <a href="register.html" class="profile-dropdown__link" role="menuitem">Register <span>→</span></a>
+            <a href="admin-dashboard.html" class="profile-dropdown__link" role="menuitem">Admin Dashboard <span>→</span></a>
+            <a href="user-dashboard.html" class="profile-dropdown__link" role="menuitem">User Dashboard <span>→</span></a>
+          </div>
+        </div>
+        <button class="btn btn--lime btn--sm" type="button" data-open-booking>Book Trial</button>
+        <button class="nav-hamburger" id="navHamburger" type="button" aria-label="Open mobile menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <a href="index.html" class="mobile-nav__link">Home <span>→</span></a>
+    <a href="about.html" class="mobile-nav__link">About <span>→</span></a>
+    <a href="sports.html" class="mobile-nav__link">Sports <span>→</span></a>
+    <a href="teams.html" class="mobile-nav__link">Team <span>→</span></a>
+    <a href="tournaments.html" class="mobile-nav__link">Tournaments <span>→</span></a>
+    <a href="rankings.html" class="mobile-nav__link">Rankings <span>→</span></a>
+    <a href="membership.html" class="mobile-nav__link">Membership <span>→</span></a>
+    <a href="contact.html" class="mobile-nav__link">Contact <span>→</span></a>
+    <button class="btn btn--lime" style="margin-top: 16px;" type="button" data-open-booking>Book Free Assessment</button>
+  </div>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="page-banner__crumb"><a href="index.html">Home</a> <span>/</span> <span>Academy Programs</span></div>
+        <h1 class="page-banner__title">PATHWAYS FROM <span>AGES 6 TO PRO</span></h1>
+        <p class="page-banner__desc">From Foundation 6–10 multi-sport discovery to Elite Academy scholarships and Pro Combine blocks.</p>
+      </div>
+    </section>
+
+    <section class="section section--ocean">
+      <div class="container">
+        <div class="pathway-rail reveal" id="pathwayRail">
+          <button class="pathway-step is-active" type="button" data-program="foundation">
+            <div class="pathway-step__thumb"><img src="assets/prog-foundation.jpg" alt="Ages 6 to 10 Foundation agility drill" /><div class="pathway-step__badge">01</div></div>
+            <div class="pathway-step__content"><div class="pathway-step__age">Ages 6–10</div><h3 class="pathway-step__name">Foundation</h3><p class="pathway-step__summary">Multi-sport coordination, agility ladders &amp; joyful movement mastery.</p></div>
+          </button>
+          <button class="pathway-step" type="button" data-program="development">
+            <div class="pathway-step__thumb"><img src="assets/sport-football.jpg" alt="Development stage youth squad" /><div class="pathway-step__badge">02</div></div>
+            <div class="pathway-step__content"><div class="pathway-step__age">Ages 11–14</div><h3 class="pathway-step__name">Development</h3><p class="pathway-step__summary">Primary + secondary sport pairing, tactical IQ &amp; weekend leagues.</p></div>
+          </button>
+          <button class="pathway-step" type="button" data-program="elite">
+            <div class="pathway-step__thumb"><img src="assets/prog-elite.jpg" alt="Elite Academy teen athletes" /><div class="pathway-step__badge">03</div></div>
+            <div class="pathway-step__content"><div class="pathway-step__age">Ages 15–18</div><h3 class="pathway-step__name">Elite Academy</h3><p class="pathway-step__summary">Video biomechanics, force-plate S&amp;C &amp; university showcases.</p></div>
+          </button>
+          <button class="pathway-step" type="button" data-program="pro">
+            <div class="pathway-step__thumb"><img src="assets/sport-strength.jpg" alt="Pro Combine conditioning" /><div class="pathway-step__badge">04</div></div>
+            <div class="pathway-step__content"><div class="pathway-step__age">18+ &amp; Adults</div><h3 class="pathway-step__name">Pro Combine</h3><p class="pathway-step__summary">Semi-pro &amp; adult high-performance blocks &amp; floodlit night leagues.</p></div>
+          </button>
+        </div>
+
+        <div class="program-panel reveal" id="programPanel">
+          <div class="program-panel__photo"><img id="progPhoto" src="assets/prog-foundation.jpg" alt="Foundation program training" /></div>
+          <div>
+            <span class="program-panel__tag" id="progTag">Stage 01 • Grassroots Multi-Sport</span>
+            <h3 class="program-panel__title" id="progTitle">FOUNDATION EXPLORER</h3>
+            <p class="program-panel__desc" id="progDesc">Designed to build athletic literacy before early specialization. Young athletes rotate across football, swimming, tennis, and track agility to wire elite motor skills.</p>
+            <ul class="program-panel__perks" id="progPerks"><li>3 Rotating Sports Per Term</li><li>Fundamental Speed &amp; Agility</li><li>Fun Small-Sided Festivals</li><li>Quarterly Motor-Skill Report</li></ul>
+          </div>
+          <div class="program-panel__specs">
+            <div class="spec-row"><span class="spec-row__label">Weekly Load</span><span class="spec-row__val" id="progLoad">3 Sessions / Wk</span></div>
+            <div class="spec-row"><span class="spec-row__label">Coach Ratio</span><span class="spec-row__val" id="progRatio">1 : 8 Max</span></div>
+            <div class="spec-row"><span class="spec-row__label">Sports Science</span><span class="spec-row__val" id="progScience">Movement Screening</span></div>
+            <div class="spec-row" style="border-bottom:none;padding-bottom:0;"><span class="spec-row__label">Assessment</span><span class="spec-row__val" id="progEval">Free Trial Included</span></div>
+            <button class="btn btn--lime" style="margin-top:6px;width:100%;" type="button" data-open-booking>Apply For This Stage</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMAGE 3: OVERHEAD BLUE-COURT ATHLETE REACH ("JOIN THE SQUAD") -->
+    <section class="court-reach-banner" id="join-squad">
+      <img class="court-reach-banner__img" src="assets/court-overhead-athlete.jpg" alt="Overhead stadium blue hardcourt athlete leaping toward oversized electric lime ball" loading="lazy" />
+      <div class="court-reach-banner__scrim"></div>
+      <div class="container">
+        <div class="court-reach-banner__inner reveal">
+          <span class="eyebrow">02 · Team &amp; Squad Integration</span>
+          <h2 class="court-reach-banner__title">STEP INTO <span>THE SQUAD.</span></h2>
+          <p class="court-reach-banner__desc">
+            If you are ready to break through training plateaus, elevate match tactical IQ, or earn your spot in our seasonal competitive rosters — join a pathway led by international coaching mentors.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:14px;">
+            <a href="teams.html" class="btn btn--lime">Explore Teams →</a>
+            <button type="button" class="btn btn--cyan-outline" data-open-booking>Book Assessment</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SHARED 4-COLUMN FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" aria-label="SPORTIVO Footer Logo">
+            <span class="brand-logo__mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="34" height="34" fill="none">
+                <path d="M8 5H34L27 17H16L22 21L13 35H4L15 19H8L14 9H6L8 5Z" fill="#B8F51B"/>
+                <path d="M29 19L36 5H32L25 19H29Z" fill="#00C9E8"/>
+              </svg>
+            </span>
+            <span class="brand-logo__text-wrap">
+              <span class="brand-logo__wordmark">
+                <span class="brand-logo__sport">SPORT</span><span class="brand-logo__ivo">IVO</span>
+              </span>
+              <span class="brand-logo__tagline">PLAY • COMPETE • BELONG</span>
+            </span>
+          </a>
+          <p class="footer__about">
+            International multi-sport academy uniting 12 competitive disciplines, Olympic-standard arenas, and sports science under Midnight Blue and Electric Lime.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Explore Pages</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="teams.html">Team</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="facilities.html">Facilities</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Competitions</h4>
+          <ul class="footer__links">
+            <li><a href="tournaments.html">Tournaments</a></li>
+            <li><a href="rankings.html">Rankings</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="events.html">Events &amp; Matchday</a></li>
+            <li><a href="index.html#sport-challenge">Arena Challenge</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Support</h4>
+          <ul class="footer__links">
+            <li><a href="support.html">Support Desk</a></li>
+            <li><a href="faqs.html">FAQs</a></li>
+            <li><a href="academy-faqs.html">Academy FAQs</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Campus Hours &amp; Dispatch</h4>
+          <p style="font-size:0.9rem;color:#96BACD;margin-bottom:8px;">Mon – Sun: 05:30 – 23:00 (Floodlit Arenas)</p>
+          <p style="font-size:0.86rem;color:#88B0C5;">Get trial dates, tournament draws &amp; combine invites:</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="athlete@email.com" required aria-label="Email for newsletter" />
+            <button type="submit" class="btn btn--lime btn--sm">Join</button>
+          </form>
+          <div class="form-toast" id="newsletterToast" style="margin-top:10px;">Subscribed to Sportivo Matchday Dispatch!</div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 SPORTIVO International Multi-Sport Academy. All rights reserved.</span>
+        <span>Midnight Blue • Ocean Blue • Stadium Blue • Electric Lime • Electric Cyan</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="bookingModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="modal">
+      <button class="modal__close" id="closeBookingModal" type="button" aria-label="Close booking form">✕</button>
+      <span class="program-panel__tag">COMPLIMENTARY 60-MIN EVALUATION</span>
+      <h3 class="program-panel__title" id="bookingModalTitle" style="font-size:2rem;">BOOK TRIAL ASSESSMENT</h3>
+      <form class="modal__form" id="bookingForm">
+        <div class="form-field"><label for="athleteName">Athlete Full Name</label><input type="text" id="athleteName" required /></div>
+        <div class="form-field"><label for="athleteEmail">Parent / Athlete Email</label><input type="email" id="athleteEmail" required /></div>
+        <div class="form-field"><label for="athleteStage">Academy Pathway Stage</label><select id="athleteStage"><option>Foundation (Ages 6–10)</option><option>Development (Ages 11–14)</option><option>Elite Academy (Ages 15–18)</option><option>Pro Combine &amp; Adults (18+)</option></select></div>
+        <button class="btn btn--lime" type="submit">Confirm Trial Request</button>
+        <div class="form-toast" id="bookingToast">Trial slot requested! Our Admissions Desk will send your stadium pass shortly.</div>
+      </form>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPORTIVO Membership — Become a Member | Plans, Perks &amp; Community</title>
+  <link rel="icon" type="image/svg+xml" href="assets/sportivo-favicon.svg" />
+  <meta name="description" content="Join the SPORTIVO family: explore membership benefits, tiered plans, quick 3-step onboarding, exclusive athlete features, member testimonials, and FAQs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand-logo" aria-label="SPORTIVO Home">
+        <span class="brand-logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="38" height="38" fill="none">
+            <path d="M8 5H34L27 17H16L22 21L13 35H4L15 19H8L14 9H6L8 5Z" fill="#B8F51B"/>
+            <path d="M29 19L36 5H32L25 19H29Z" fill="#00C9E8"/>
+          </svg>
+        </span>
+        <span class="brand-logo__text-wrap">
+          <span class="brand-logo__wordmark"><span class="brand-logo__sport">SPORT</span><span class="brand-logo__ivo">IVO</span></span>
+          <span class="brand-logo__tagline">PLAY • COMPETE • BELONG</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="sports.html" class="nav-link">Sports</a>
+        <a href="teams.html" class="nav-link">Team</a>
+        <a href="tournaments.html" class="nav-link">Tournaments</a>
+        <a href="rankings.html" class="nav-link">Rankings</a>
+        <a href="membership.html" class="nav-link is-active">Membership</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark or light theme">
+          <svg id="themeIconSun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+          <svg id="themeIconMoon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <div class="profile-menu-wrap" id="profileMenuWrap">
+          <button class="profile-menu-btn" id="profileMenuBtn" type="button" aria-label="Open profile menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </button>
+          <div class="profile-dropdown" id="profileDropdown" role="menu">
+            <div class="profile-dropdown__head">Athlete &amp; Admin Portal</div>
+            <a href="login.html" class="profile-dropdown__link" role="menuitem">Login <span>→</span></a>
+            <a href="register.html" class="profile-dropdown__link" role="menuitem">Register <span>→</span></a>
+            <a href="admin-dashboard.html" class="profile-dropdown__link" role="menuitem">Admin Dashboard <span>→</span></a>
+            <a href="user-dashboard.html" class="profile-dropdown__link" role="menuitem">User Dashboard <span>→</span></a>
+          </div>
+        </div>
+        <button class="btn btn--lime btn--sm" type="button" data-open-booking data-plan-choice="Pro">Join Now →</button>
+        <button class="nav-hamburger" id="navHamburger" type="button" aria-label="Open mobile menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <a href="index.html" class="mobile-nav__link">Home <span>→</span></a>
+    <a href="about.html" class="mobile-nav__link">About <span>→</span></a>
+    <a href="sports.html" class="mobile-nav__link">Sports <span>→</span></a>
+    <a href="teams.html" class="mobile-nav__link">Team <span>→</span></a>
+    <a href="tournaments.html" class="mobile-nav__link">Tournaments <span>→</span></a>
+    <a href="rankings.html" class="mobile-nav__link">Rankings <span>→</span></a>
+    <a href="membership.html" class="mobile-nav__link is-active">Membership <span>→</span></a>
+    <a href="contact.html" class="mobile-nav__link">Contact <span>→</span></a>
+    <button class="btn btn--lime" style="margin-top:16px;" type="button" data-open-booking data-plan-choice="Pro">Join Now</button>
+  </div>
+
+  <main>
+    <!-- =====================================================================
+         SECTION 01 — 100VH OUTER-BG MEMBERSHIP HERO (Full Faces Visible on Right)
+         ===================================================================== -->
+    <section class="mem-hero" id="membership-hero">
+      <div class="mem-hero__bg" aria-hidden="true"></div>
+      <div class="hero__lights" aria-hidden="true">
+        <div class="floodlight floodlight--left"></div>
+        <div class="floodlight floodlight--right"></div>
+      </div>
+
+      <div class="container mem-hero__grid">
+        <div class="mem-hero__inner reveal">
+          <div class="about-hero__crumb">
+            <a href="index.html">Home</a> <span>/</span> <span>Membership</span>
+          </div>
+          <span class="eyebrow">01 · Join The Sportivo Family</span>
+          <h1 class="about-hero__title">
+            BECOME A<br /><span>MEMBER.</span>
+          </h1>
+          <p class="about-hero__lead">
+            Be part of an international multi-sport community. Unlock priority court access, coached development pathways, seasonal tournaments, and performance analytics across 12 disciplines.
+          </p>
+          <div class="about-hero__actions">
+            <a href="#membership-plans" class="btn btn--lime">Join Now →</a>
+            <a href="#membership-benefits" class="btn btn--cyan-outline">Explore Benefits ↓</a>
+          </div>
+          <div class="about-hero__ribbon">
+            <div class="about-ribbon-stat"><strong>03 Tiers</strong><span>Flexible Plans</span></div>
+            <div class="about-ribbon-stat"><strong>12 Sports</strong><span>All-Arena Access</span></div>
+            <div class="about-ribbon-stat"><strong>No Lock-In</strong><span>Upgrade Anytime</span></div>
+          </div>
+        </div>
+
+        <div class="mem-vip-stage reveal" data-delay="1" aria-label="Sportivo VIP Member Digital Pass Preview">
+          <div class="cutaway-aura" aria-hidden="true"></div>
+          <div class="mem-vip-card">
+            <div class="mem-vip-card__top">
+              <span class="live-pill"><span class="live-dot" aria-hidden="true"></span> PRO ALL-ARENA PASS</span>
+              <span style="font-family:var(--font-display);font-weight:800;font-size:0.86rem;letter-spacing:0.1em;color:var(--cyan);">ID · SPT-2026</span>
+            </div>
+            <div class="mem-vip-card__media">
+              <img src="assets/membership-community.jpg" alt="Sportivo squad celebrating championship victory" />
+            </div>
+            <h2 style="font-family:var(--font-display);font-weight:800;font-size:1.75rem;line-height:1;color:#FFFFFF;text-transform:uppercase;margin-bottom:12px;">
+              UNLOCK STADIUM &amp; COACH ACCESS
+            </h2>
+            <div class="mem-vip-card__perks">
+              <div class="mem-vip-chip"><strong>12</strong><span>Arenas</span></div>
+              <div class="mem-vip-chip"><strong>23:00</strong><span>Floodlit</span></div>
+              <div class="mem-vip-chip"><strong>48hr</strong><span>Priority Cup</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 02 — MEMBERSHIP BENEFITS
+         ===================================================================== -->
+    <section class="section section--ocean" id="membership-benefits">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">02 · More Than Just A Membership</span>
+            <h2 class="section-title">MEMBERSHIP <span class="lime-word">BENEFITS.</span></h2>
+          </div>
+          <p class="section-subtitle">A complete sporting advantage built to keep you training smarter, competing earlier, and connected to our community.</p>
+        </div>
+
+        <div class="mem-benefits-layout">
+          <div class="mem-benefits-grid">
+            <article class="mem-benefit-tile reveal">
+              <div class="mem-benefit-tile__top">
+                <div class="mem-benefit-tile__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></div>
+                <span class="mem-benefit-tile__num">01</span>
+              </div>
+              <h3>Exclusive Events Access</h3>
+              <p>Reserve seats and player slots for seasonal stadium cups, exhibition clinics, and invitational combine nights.</p>
+            </article>
+
+            <article class="mem-benefit-tile reveal" data-delay="1">
+              <div class="mem-benefit-tile__top">
+                <div class="mem-benefit-tile__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+                <span class="mem-benefit-tile__num">02</span>
+              </div>
+              <h3>Member Rewards &amp; Perks</h3>
+              <p>Collect seasonal attendance milestones, guest pass credits, and custom Sportivo match-day kit perks.</p>
+            </article>
+
+            <article class="mem-benefit-tile reveal" data-delay="2">
+              <div class="mem-benefit-tile__top">
+                <div class="mem-benefit-tile__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+                <span class="mem-benefit-tile__num">03</span>
+              </div>
+              <h3>Priority Registration</h3>
+              <p>Secure floodlit turf, FIBA court, and Olympic pool slots 48 hours ahead of general public schedules.</p>
+            </article>
+
+            <article class="mem-benefit-tile reveal">
+              <div class="mem-benefit-tile__top">
+                <div class="mem-benefit-tile__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6 3 18 3 22 9 12 21 2 9 6 3"/></svg></div>
+                <span class="mem-benefit-tile__num">04</span>
+              </div>
+              <h3>Special Gear Discounts</h3>
+              <p>Save on Sportivo pro training jerseys, court shoes, racket restringing, and recovery lounge passes.</p>
+            </article>
+
+            <article class="mem-benefit-tile reveal" data-delay="1">
+              <div class="mem-benefit-tile__top">
+                <div class="mem-benefit-tile__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+                <span class="mem-benefit-tile__num">05</span>
+              </div>
+              <h3>Performance Insights</h3>
+              <p>Access video timing breakdowns, sprint benchmarks, and quarterly coach progress cards in your profile.</p>
+            </article>
+
+            <article class="mem-benefit-tile reveal" data-delay="2">
+              <div class="mem-benefit-tile__top">
+                <div class="mem-benefit-tile__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+                <span class="mem-benefit-tile__num">06</span>
+              </div>
+              <h3>Sports Community Access</h3>
+              <p>Connect across weekend round-robins, mixed-sport social ladders, and family stadium festival days.</p>
+            </article>
+          </div>
+
+          <div class="mem-trophy-frame reveal" data-delay="1">
+            <img src="assets/membership-trophy.jpg" alt="Sportivo silver championship cup wrapped in glowing Electric Lime and Cyan stadium rings" />
+            <span class="spotlight-photo__badge">CHAMPION MEMBER PRIVILEGES</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 03 — ENHANCED MEMBERSHIP PLANS
+         ===================================================================== -->
+    <section class="section section--midnight" id="membership-plans">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">03 · Flexible Access Tiers (Sample Rates)</span>
+            <h2 class="section-title">CHOOSE YOUR <span class="lime-word">MEMBERSHIP PLAN.</span></h2>
+          </div>
+          <div style="display:flex;align-items:center;flex-wrap:wrap;gap:10px;">
+            <div class="mem-billing-switch" id="memBillingToggle" role="tablist" aria-label="Billing Period Switcher">
+              <button type="button" class="spotlight-tab is-active" data-billing="yearly">Annual Plan</button>
+              <button type="button" class="spotlight-tab" data-billing="monthly">Monthly Plan</button>
+            </div>
+            <span class="mem-save-badge">Save 40% Yearly</span>
+          </div>
+        </div>
+
+        <div class="membership-grid">
+          <article class="membership-card reveal">
+            <div>
+              <span class="eyebrow">Starter • Stay Connected</span>
+              <h3>BASIC</h3>
+              <p class="mem-plan-sub">Essential fan &amp; academy discovery access.</p>
+              <div class="membership-price" data-plan-price="basic">$0 <small>/ year*</small></div>
+              <div class="mem-plan-divider"></div>
+              <ul class="membership-perks">
+                <li>Public academy schedules &amp; arena news</li>
+                <li>Tournament fixture &amp; ladder alerts</li>
+                <li>Monthly Sportivo Matchday Newsletter</li>
+                <li>Complimentary first trial pass eligibility</li>
+              </ul>
+            </div>
+            <div>
+              <button type="button" class="btn btn--cyan-outline" style="width:100%;" data-open-booking data-plan-choice="Basic">Get Started →</button>
+              <div class="mem-plan-note">Free community account • Instant access</div>
+            </div>
+          </article>
+
+          <article class="membership-card membership-card--popular reveal" data-delay="1">
+            <div>
+              <span class="membership-popular-pill">★ Most Popular • All-Arena Pass</span>
+              <h3>PRO</h3>
+              <p class="mem-plan-sub">Full multi-sport coaching &amp; league readiness.</p>
+              <div class="membership-price" data-plan-price="pro">$29 <small>/ year*</small></div>
+              <div class="mem-plan-divider"></div>
+              <ul class="membership-perks">
+                <li>48-hour priority tournament &amp; camp booking</li>
+                <li>Exclusive multi-sport drill &amp; skill video library</li>
+                <li>Member rewards, gear discounts &amp; guest credits</li>
+                <li>Personalized training dashboard &amp; live alerts</li>
+                <li>Monthly matchday tactical clinic invites</li>
+              </ul>
+            </div>
+            <div>
+              <button type="button" class="btn btn--lime" style="width:100%;" data-open-booking data-plan-choice="Pro">Join Pro Now →</button>
+              <div class="mem-plan-note">Best value for active athletes &amp; families</div>
+            </div>
+          </article>
+
+          <article class="membership-card reveal" data-delay="2">
+            <div>
+              <span class="eyebrow">Elite • Pro Combine Track</span>
+              <h3>ELITE</h3>
+              <p class="mem-plan-sub">High-performance sports science &amp; VIP access.</p>
+              <div class="membership-price" data-plan-price="elite">$49 <small>/ year*</small></div>
+              <div class="mem-plan-divider"></div>
+              <ul class="membership-perks">
+                <li>VIP stadium matchday &amp; gala hospitality</li>
+                <li>Deep biomechanics, force-plate &amp; sprint analytics</li>
+                <li>Quarterly 1-on-1 faculty mentor review</li>
+                <li>Priority recovery lounge &amp; showcase trials</li>
+              </ul>
+            </div>
+            <div>
+              <button type="button" class="btn btn--cyan-outline" style="width:100%;" data-open-booking data-plan-choice="Elite">Join Elite →</button>
+              <div class="mem-plan-note">Built for varsity &amp; regional contenders</div>
+            </div>
+          </article>
+        </div>
+        <p class="sample-disclaimer">*Illustrative sample membership rates shown for preview until verified billing and academy fee schedules are finalized.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 04 — HOW TO BECOME A MEMBER (Full-Screen Sprinter BG + Left Lime/Cyan Rail)
+         ===================================================================== -->
+    <section class="mem-process-bg" id="membership-process">
+      <div class="mem-process-bg__img" aria-hidden="true"></div>
+      <div class="container">
+        <div class="mem-process-left reveal">
+          <span class="eyebrow">04 · Streamlined 3-Step Onboarding</span>
+          <h2 class="section-title" style="color:#FFFFFF;">HOW TO BECOME <span class="lime-word">A MEMBER.</span></h2>
+          <p class="section-subtitle" style="margin-top:8px;color:#D2E8F4;">Move from registration to your first floodlit stadium session in three simple steps.</p>
+
+          <div class="mem-left-rail">
+            <div class="mem-rail-step">
+              <div class="mem-rail-num">01</div>
+              <div>
+                <h4>Create Your Account</h4>
+                <p>Select your primary discipline, age group, and contact details online.</p>
+              </div>
+            </div>
+
+            <div class="mem-rail-step">
+              <div class="mem-rail-num">02</div>
+              <div>
+                <h4>Pick a Plan &amp; Confirm</h4>
+                <p>Choose Basic, Pro, or Elite and reserve your complimentary onboarding trial.</p>
+              </div>
+            </div>
+
+            <div class="mem-rail-step">
+              <div class="mem-rail-num">03</div>
+              <div>
+                <h4>Start Training &amp; Competing</h4>
+                <p>Check in with your Sportivo stadium pass and unlock all member benefits.</p>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top:24px;">
+            <button type="button" class="btn btn--lime" data-open-booking data-plan-choice="Pro">Start Step 01 Now →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 05 — A COMMUNITY OF CHAMPIONS
+         ===================================================================== -->
+    <section class="section section--midnight" id="membership-community">
+      <div class="container mem-comm-split">
+        <div class="reveal">
+          <span class="eyebrow">05 · Shared Sporting Passion</span>
+          <h2 class="section-title">A COMMUNITY OF <span class="lime-word">CHAMPIONS.</span></h2>
+          <p class="section-subtitle" style="margin:12px 0 18px;">
+            Connect with fellow athletes, supportive families, and international coaches who celebrate hard work, fair play, and continuous growth.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px;">
+            <span class="major-chip">Train Together</span>
+            <span class="major-chip">Compete Weekly</span>
+            <span class="major-chip">Belong</span>
+          </div>
+          <button type="button" class="btn btn--lime" data-open-booking data-plan-choice="Pro">Join Our Community →</button>
+        </div>
+
+        <div class="mem-comm-cards reveal" data-delay="1">
+          <div class="mem-comm-photo"><img src="assets/membership-community.jpg" alt="Sportivo athletes and fans celebrating together under stadium floodlights" loading="lazy" /></div>
+          <div class="mem-comm-photo"><img src="assets/sport-football.jpg" alt="Sportivo football team match huddle" loading="lazy" /></div>
+          <div class="mem-comm-photo"><img src="assets/membership-cta-crowd.jpg" alt="Cheering Sportivo supporters at night championship final" loading="lazy" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 06 — EXCLUSIVE MEMBER FEATURES (Mini Dashboard UI Widgets)
+         ===================================================================== -->
+    <section class="section section--ocean" id="member-features">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">06 · Member Digital Portal Preview</span>
+            <h2 class="section-title">EXCLUSIVE MEMBER <span class="lime-word">FEATURES.</span></h2>
+          </div>
+          <p class="section-subtitle">Interactive dashboard widgets built for active academy athletes, families, and supporters.</p>
+        </div>
+
+        <div class="mem-features-grid">
+          <article class="mem-feature-card reveal">
+            <div class="mem-feature-ui">
+              <div class="mem-ui-row"><span class="live-pill"><span class="live-dot" aria-hidden="true"></span> DEMO LIVE</span><span>68' • ARENA A</span></div>
+              <div class="mem-ui-score"><span>ALP</span><span style="color:var(--lime);">2 – 1</span><span>TIT</span></div>
+              <div class="mem-ui-row"><span>Court 3 • Tennis Alert</span><span style="color:var(--cyan);">17:30</span></div>
+            </div>
+            <h3>Live Match Updates</h3>
+            <p style="font-size:0.9rem;color:var(--text-secondary);">Follow demonstration scoreboards, court assignments, and tournament schedules in real time.</p>
+          </article>
+
+          <article class="mem-feature-card reveal" data-delay="1">
+            <div class="mem-feature-ui">
+              <div class="mem-ui-row"><span style="color:var(--cyan);font-weight:700;">SPRINT TELEMETRY</span><span style="color:var(--lime);font-weight:800;">+18.4%</span></div>
+              <svg viewBox="0 0 220 56" width="100%" height="56" fill="none" aria-hidden="true">
+                <polyline points="8,46 52,36 96,39 140,22 184,18 212,8" stroke="#00C9E8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="96" cy="39" r="3.5" fill="#B8F51B"/>
+                <circle cx="140" cy="22" r="3.5" fill="#B8F51B"/>
+                <circle cx="212" cy="8" r="4.5" fill="#B8F51B"/>
+              </svg>
+              <div class="mem-ui-row"><span>Win Rate: 83%</span><span style="color:var(--lime);">Sample Trend</span></div>
+            </div>
+            <h3>In-Depth Analytics</h3>
+            <p style="font-size:0.9rem;color:var(--text-secondary);">Review sprint splits, win percentages, and seasonal workload curves across blocks.</p>
+          </article>
+
+          <article class="mem-feature-card reveal" data-delay="2">
+            <div class="mem-feature-ui">
+              <div class="mem-ui-pass-id">
+                <div style="font-size:0.72rem;color:var(--cyan);letter-spacing:0.1em;">SPORTIVO DIGITAL ID</div>
+                <div style="font-size:1.25rem;color:#FFFFFF;">PRO ATHLETE PASS</div>
+              </div>
+              <div class="mem-ui-row"><span>12 Arenas Unlocked</span><span style="color:var(--lime);">ACTIVE</span></div>
+            </div>
+            <h3>Personalized Dashboard</h3>
+            <p style="font-size:0.9rem;color:var(--text-secondary);">Keep your digital stadium entry pass, coach notes, and weekly training calendar together.</p>
+          </article>
+
+          <article class="mem-feature-card reveal" data-delay="3">
+            <div class="mem-feature-ui">
+              <div class="mem-ui-row"><span style="color:var(--lime);font-weight:700;">DISPATCH #42</span><span style="color:var(--cyan);">WEEKLY</span></div>
+              <div style="font-family:var(--font-display);font-weight:800;font-size:1.05rem;line-height:1.15;">SATURDAY CUP DRAWS &amp; PRO CLINICS</div>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                <span style="padding:2px 8px;border-radius:4px;background:rgba(0,201,232,0.16);font-size:0.72rem;color:var(--cyan);">Fixtures</span>
+                <span style="padding:2px 8px;border-radius:4px;background:rgba(184,245,27,0.16);font-size:0.72rem;color:var(--lime);">Combines</span>
+              </div>
+            </div>
+            <h3>Member Newsletter</h3>
+            <p style="font-size:0.9rem;color:var(--text-secondary);">Receive early invites to open combines, guest clinic workshops, and seasonal cups.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 07 — TESTIMONIALS
+         ===================================================================== -->
+    <section class="section section--midnight" id="member-testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">07 · Member Stories (Sample Reviews)</span>
+            <h2 class="section-title">WHAT OUR <span class="lime-word">MEMBERS SAY.</span></h2>
+          </div>
+          <p class="section-subtitle">Illustrative voices from athletes and multi-sport families across our academy community.</p>
+        </div>
+
+        <div class="mem-testimonials-grid">
+          <article class="mem-quote-card reveal">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span class="fixture-pill-status" style="font-size:0.74rem;">Football &amp; Track</span>
+              <span style="color:var(--lime);font-weight:800;">★★★★★</span>
+            </div>
+            <p style="color:var(--text-secondary);font-size:0.96rem;">“Sportivo membership brings my training and weekend match schedule together under floodlit turf pitches. Truly feels like a pro club.”</p>
+            <div class="mem-quote-author">
+              <img class="mem-quote-avatar" src="assets/mentor-bennett.jpg" alt="Ananya R. (Sample Member)" />
+              <div>
+                <strong style="font-family:var(--font-display);font-size:1.15rem;text-transform:uppercase;">Ananya R. (Sample)</strong>
+                <div style="font-size:0.8rem;color:var(--accent-cyan-text);">Pro Plan Member</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="mem-quote-card reveal" data-delay="1">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span class="fixture-pill-status" style="font-size:0.74rem;">Cricket &amp; Badminton</span>
+              <span style="color:var(--lime);font-weight:800;">★★★★★</span>
+            </div>
+            <p style="color:var(--text-secondary);font-size:0.96rem;">“Amazing multi-sport environment with priority court registration and helpful seasonal performance insights for junior contenders.”</p>
+            <div class="mem-quote-author">
+              <img class="mem-quote-avatar" src="assets/mentor-racket.jpg" alt="Rahul K. (Sample Member)" />
+              <div>
+                <strong style="font-family:var(--font-display);font-size:1.15rem;text-transform:uppercase;">Rahul K. (Sample)</strong>
+                <div style="font-size:0.8rem;color:var(--accent-cyan-text);">Academy Squad Member</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="mem-quote-card reveal" data-delay="2">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span class="fixture-pill-status" style="font-size:0.74rem;">Athletics &amp; Tennis</span>
+              <span style="color:var(--lime);font-weight:800;">★★★★★</span>
+            </div>
+            <p style="color:var(--text-secondary);font-size:0.96rem;">“The coaching faculty and supportive community make every session energizing — easily the best sports academy hub for all ages.”</p>
+            <div class="mem-quote-author">
+              <img class="mem-quote-avatar" src="assets/mentor-vance.jpg" alt="Priya S. (Sample Member)" />
+              <div>
+                <strong style="font-family:var(--font-display);font-size:1.15rem;text-transform:uppercase;">Priya S. (Sample)</strong>
+                <div style="font-size:0.8rem;color:var(--accent-cyan-text);">Elite Combine Member</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 08 — FAQ SECTION
+         ===================================================================== -->
+    <section class="section section--ocean" id="membership-faq">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">08 · Quick Answers</span>
+            <h2 class="section-title">FREQUENTLY <span class="lime-word">ASKED QUESTIONS.</span></h2>
+          </div>
+          <p class="section-subtitle">Everything you need to know about Sportivo membership tiers, upgrades, and trial passes.</p>
+        </div>
+
+        <div class="faq-layout reveal">
+          <div class="faq-list">
+            <div class="faq-item is-open">
+              <button class="faq-trigger" type="button"><span>Is membership free to start?</span><span class="faq-trigger__icon">+</span></button>
+              <div class="faq-panel">Yes — our Basic community membership ($0 sample tier) gives you fixture updates, newsletter access, and complimentary trial eligibility before choosing Pro or Elite training plans.</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-trigger" type="button"><span>What are the core member benefits?</span><span class="faq-trigger__icon">+</span></button>
+              <div class="faq-panel">Members receive priority tournament registration, stadium pitch/court reservations, biomechanics performance insights, member gear discounts, and multi-sport camp invitations.</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-trigger" type="button"><span>How can I upgrade or switch my plan?</span><span class="faq-trigger__icon">+</span></button>
+              <div class="faq-panel">You can upgrade between Basic, Pro, and Elite tiers anytime at the Admissions Desk or through your onboarding coordinator without losing training credits.</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-trigger" type="button"><span>Can I pause or cancel anytime?</span><span class="faq-trigger__icon">+</span></button>
+              <div class="faq-panel">Yes, membership plans carry flexible monthly or annual renewal options with easy pause support during school exam breaks or off-season travel.</div>
+            </div>
+          </div>
+
+          <div class="mem-faq-visual">
+            <img src="assets/membership-faq-q.jpg" alt="Glowing Electric Cyan and Lime neon question mark emblem on Midnight Blue stadium rings" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OVERHEAD BLUE COURT ATHLETE REACH BANNER -->
+    <section class="court-reach-banner" id="mem-court-reach">
+      <img class="court-reach-banner__img" src="assets/court-overhead-athlete.jpg" alt="Athlete leaping on Stadium Blue court reaching toward oversized electric lime ball" loading="lazy" />
+      <div class="court-reach-banner__scrim"></div>
+      <div class="container">
+        <div class="court-reach-banner__inner reveal">
+          <span class="eyebrow">Unlock Full Arena Privileges</span>
+          <h2 class="court-reach-banner__title">STEP INTO <span>THE SQUAD.</span></h2>
+          <p class="court-reach-banner__desc">
+            Upgrade from casual court bookings to coached pathways, weekend matchplay leagues, and Pro equipment locker access — all bundled inside one membership pass.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:14px;">
+            <a href="#membership-plans" class="btn btn--lime">Compare Membership Tiers →</a>
+            <button type="button" class="btn btn--cyan-outline" data-open-booking data-plan-choice="Pro">Book Free Trial</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 09 — FINAL CTA
+         ===================================================================== -->
+    <section class="mem-final-cta" id="membership-cta">
+      <div class="container reveal">
+        <span class="eyebrow" style="justify-content:center;">09 · Start Today</span>
+        <h2>READY TO BE A PART OF <span class="lime-word">SPORTIVO?</span></h2>
+        <p class="page-hero__lead" style="margin:0 auto 28px;text-align:center;">
+          Join today and experience multi-sport coaching, stadium competitions, and a thriving sporting community like never before.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:14px;">
+          <button type="button" class="btn btn--lime" data-open-booking data-plan-choice="Pro">Join Now →</button>
+          <a href="contact.html" class="btn btn--cyan-outline">Learn More / Contact Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SHARED 4-COLUMN FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" aria-label="SPORTIVO Footer Logo">
+            <span class="brand-logo__mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="34" height="34" fill="none">
+                <path d="M8 5H34L27 17H16L22 21L13 35H4L15 19H8L14 9H6L8 5Z" fill="#B8F51B"/>
+                <path d="M29 19L36 5H32L25 19H29Z" fill="#00C9E8"/>
+              </svg>
+            </span>
+            <span class="brand-logo__text-wrap">
+              <span class="brand-logo__wordmark">
+                <span class="brand-logo__sport">SPORT</span><span class="brand-logo__ivo">IVO</span>
+              </span>
+              <span class="brand-logo__tagline">PLAY • COMPETE • BELONG</span>
+            </span>
+          </a>
+          <p class="footer__about">
+            International multi-sport academy uniting 12 competitive disciplines, Olympic-standard arenas, and sports science under Midnight Blue and Electric Lime.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Explore Pages</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="teams.html">Team</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="facilities.html">Facilities</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Competitions</h4>
+          <ul class="footer__links">
+            <li><a href="tournaments.html">Tournaments</a></li>
+            <li><a href="rankings.html">Rankings</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="events.html">Events &amp; Matchday</a></li>
+            <li><a href="index.html#sport-challenge">Arena Challenge</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Support</h4>
+          <ul class="footer__links">
+            <li><a href="support.html">Support Desk</a></li>
+            <li><a href="faqs.html">FAQs</a></li>
+            <li><a href="academy-faqs.html">Academy FAQs</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Campus Hours &amp; Dispatch</h4>
+          <p style="font-size:0.9rem;color:#96BACD;margin-bottom:8px;">Mon – Sun: 05:30 – 23:00 (Floodlit Arenas)</p>
+          <p style="font-size:0.86rem;color:#88B0C5;">Get trial dates, tournament draws &amp; combine invites:</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="athlete@email.com" required aria-label="Email for newsletter" />
+            <button type="submit" class="btn btn--lime btn--sm">Join</button>
+          </form>
+          <div class="form-toast" id="newsletterToast" style="margin-top:10px;">Subscribed to Sportivo Matchday Dispatch!</div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 SPORTIVO International Multi-Sport Academy. All rights reserved.</span>
+        <span>Midnight Blue • Ocean Blue • Stadium Blue • Electric Lime • Electric Cyan</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MEMBERSHIP SIGNUP MODAL -->
+  <div class="modal-backdrop" id="bookingModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="modal">
+      <button class="modal__close" id="closeBookingModal" type="button" aria-label="Close booking form">✕</button>
+      <span class="program-panel__tag" id="bookingModalTag">MEMBERSHIP &amp; TRIAL ONBOARDING</span>
+      <h3 class="program-panel__title" id="bookingModalTitle" style="font-size:2rem;">JOIN SPORTIVO PRO</h3>
+      <form class="modal__form" id="bookingForm">
+        <div class="form-field"><label for="athleteName">Athlete Full Name</label><input type="text" id="athleteName" required /></div>
+        <div class="form-field"><label for="athleteEmail">Email Address</label><input type="email" id="athleteEmail" required /></div>
+        <div class="form-field"><label for="athleteSport">Primary Sport Focus</label><select id="athleteSport"><option>Football</option><option>Cricket</option><option>Basketball</option><option>Tennis</option><option>Swimming</option><option>Athletics</option><option>Badminton</option><option>Fitness &amp; Gymnastics</option></select></div>
+        <button class="btn btn--lime" type="submit">Confirm Membership Request</button>
+        <div class="form-toast" id="bookingToast">Membership onboarding request received! Admissions will email your stadium pass shortly.</div>
+      </form>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

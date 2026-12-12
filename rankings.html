@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPORTIVO Results &amp; Rankings — Federation Leaderboards, Results &amp; Analytics</title>
+  <link rel="icon" type="image/svg+xml" href="assets/sportivo-favicon.svg" />
+  <meta name="description" content="Explore SPORTIVO multi-sport standings, athlete portrait rankings, sport-wise leaderboards, completed match results, performance analytics, records, and Hall of Fame." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand-logo" aria-label="SPORTIVO Home">
+        <span class="brand-logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="38" height="38" fill="none">
+            <path d="M8 5H34L27 17H16L22 21L13 35H4L15 19H8L14 9H6L8 5Z" fill="#B8F51B"/>
+            <path d="M29 19L36 5H32L25 19H29Z" fill="#00C9E8"/>
+          </svg>
+        </span>
+        <span class="brand-logo__text-wrap">
+          <span class="brand-logo__wordmark"><span class="brand-logo__sport">SPORT</span><span class="brand-logo__ivo">IVO</span></span>
+          <span class="brand-logo__tagline">PLAY • COMPETE • BELONG</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="sports.html" class="nav-link">Sports</a>
+        <a href="teams.html" class="nav-link">Team</a>
+        <a href="tournaments.html" class="nav-link">Tournaments</a>
+        <a href="rankings.html" class="nav-link is-active">Rankings</a>
+        <a href="membership.html" class="nav-link">Membership</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark or light theme">
+          <svg id="themeIconSun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+          <svg id="themeIconMoon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <div class="profile-menu-wrap" id="profileMenuWrap">
+          <button class="profile-menu-btn" id="profileMenuBtn" type="button" aria-label="Open profile menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </button>
+          <div class="profile-dropdown" id="profileDropdown" role="menu">
+            <div class="profile-dropdown__head">Athlete &amp; Admin Portal</div>
+            <a href="login.html" class="profile-dropdown__link" role="menuitem">Login <span>→</span></a>
+            <a href="register.html" class="profile-dropdown__link" role="menuitem">Register <span>→</span></a>
+            <a href="admin-dashboard.html" class="profile-dropdown__link" role="menuitem">Admin Dashboard <span>→</span></a>
+            <a href="user-dashboard.html" class="profile-dropdown__link" role="menuitem">User Dashboard <span>→</span></a>
+          </div>
+        </div>
+        <a class="btn btn--lime btn--sm" href="membership.html">Become a Member</a>
+        <button class="nav-hamburger" id="navHamburger" type="button" aria-label="Open mobile menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <a href="index.html" class="mobile-nav__link">Home <span>→</span></a>
+    <a href="about.html" class="mobile-nav__link">About <span>→</span></a>
+    <a href="sports.html" class="mobile-nav__link">Sports <span>→</span></a>
+    <a href="teams.html" class="mobile-nav__link">Team <span>→</span></a>
+    <a href="tournaments.html" class="mobile-nav__link">Tournaments <span>→</span></a>
+    <a href="rankings.html" class="mobile-nav__link is-active">Rankings <span>→</span></a>
+    <a href="membership.html" class="mobile-nav__link">Membership <span>→</span></a>
+    <a href="contact.html" class="mobile-nav__link">Contact <span>→</span></a>
+    <a class="btn btn--lime" style="margin-top:16px;" href="membership.html">Become a Member</a>
+  </div>
+
+  <main>
+    <!-- =====================================================================
+         SECTION 01 — RANKINGS HERO (Action Sport BG + Animated Sport Chart Card)
+         ===================================================================== -->
+    <section class="tour-hero tour-hero--tall" id="rank-hero">
+      <div class="rank-hero__bg" aria-hidden="true"></div>
+      <div class="hero__lights" aria-hidden="true">
+        <div class="floodlight floodlight--left"></div>
+        <div class="floodlight floodlight--center"></div>
+        <div class="floodlight floodlight--right"></div>
+      </div>
+
+      <div class="container tour-hero__grid">
+        <div class="reveal">
+          <div class="about-hero__crumb">
+            <a href="index.html">Home</a> <span>/</span> <span>Results &amp; Rankings</span>
+          </div>
+          <span class="eyebrow">01 · Official Federation Standings &amp; Telemetry</span>
+          <h1 class="about-hero__title">
+            EVERY POINT.<br />EVERY VICTORY.<br /><span>EVERY RANK.</span>
+          </h1>
+          <p class="about-hero__lead">
+            Discover the performances that define champions. Explore club standings, athlete leaderboards, completed match results, analytics, and record-breaking milestones.
+          </p>
+          <div class="about-hero__actions">
+            <a href="#team-rankings" class="btn btn--lime">Explore Rankings ↓</a>
+            <a href="#latest-results" class="btn btn--cyan-outline">View Latest Results</a>
+          </div>
+        </div>
+
+        <aside class="hero-rank-chart reveal" data-delay="1" aria-label="Animated Multi-Sport Rankings Chart">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+            <span class="live-pill"><span class="live-dot" aria-hidden="true"></span> MULTI-SPORT RANKINGS</span>
+            <span style="font-family:var(--font-display);font-weight:800;font-size:0.82rem;color:var(--cyan);letter-spacing:0.08em;text-transform:uppercase;">Sample Index</span>
+          </div>
+          <h2 style="font-family:var(--font-display);font-weight:800;font-size:1.75rem;line-height:0.98;text-transform:uppercase;color:#FFFFFF;margin:10px 0 4px;">
+            2026 DISCIPLINE POWER INDEX
+          </h2>
+          <div class="hero-rank-chart__list">
+            <div class="hero-rank-row">
+              <div class="hero-rank-row__top"><span class="hero-rank-row__sport"><span class="hero-rank-row__pos">#1</span> Football</span><span class="hero-rank-row__score">980 PTS</span></div>
+              <div class="hero-rank-track"><div class="hero-rank-fill" style="width:98%;"></div></div>
+            </div>
+            <div class="hero-rank-row">
+              <div class="hero-rank-row__top"><span class="hero-rank-row__sport"><span class="hero-rank-row__pos">#2</span> Basketball</span><span class="hero-rank-row__score">954 PTS</span></div>
+              <div class="hero-rank-track"><div class="hero-rank-fill" style="width:94%;"></div></div>
+            </div>
+            <div class="hero-rank-row">
+              <div class="hero-rank-row__top"><span class="hero-rank-row__sport"><span class="hero-rank-row__pos">#3</span> Tennis</span><span class="hero-rank-row__score">932 PTS</span></div>
+              <div class="hero-rank-track"><div class="hero-rank-fill" style="width:89%;"></div></div>
+            </div>
+            <div class="hero-rank-row">
+              <div class="hero-rank-row__top"><span class="hero-rank-row__sport"><span class="hero-rank-row__pos">#4</span> Cricket</span><span class="hero-rank-row__score">908 PTS</span></div>
+              <div class="hero-rank-track"><div class="hero-rank-fill" style="width:84%;"></div></div>
+            </div>
+            <div class="hero-rank-row">
+              <div class="hero-rank-row__top"><span class="hero-rank-row__sport"><span class="hero-rank-row__pos">#5</span> Athletics</span><span class="hero-rank-row__score">895 PTS</span></div>
+              <div class="hero-rank-track"><div class="hero-rank-fill" style="width:80%;"></div></div>
+            </div>
+            <div class="hero-rank-row">
+              <div class="hero-rank-row__top"><span class="hero-rank-row__sport"><span class="hero-rank-row__pos">#6</span> Swimming</span><span class="hero-rank-row__score">881 PTS</span></div>
+              <div class="hero-rank-track"><div class="hero-rank-fill" style="width:76%;"></div></div>
+            </div>
+          </div>
+          <a href="#performance-analytics" class="btn btn--lime btn--sm" style="width:100%;">Explore Full Analytics Chart →</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 02 — OVERALL SPORTS STATISTICS
+         ===================================================================== -->
+    <section class="section section--ocean" id="rank-stats">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">02 · Championship Telemetry (Sample Figures)</span>
+            <h2 class="section-title">THE NUMBERS BEHIND <span class="lime-word">THE GAME.</span></h2>
+          </div>
+          <p class="section-subtitle">Aggregate seasonal benchmarks celebrating champions, ranked athletes, broken records, and multi-sport cups.</p>
+        </div>
+
+        <div class="rank-stats-grid">
+          <article class="rank-stat-card reveal">
+            <div class="rank-stat-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+            </div>
+            <div class="rank-stat-card__num" data-counter="24" data-suffix="+">24+</div>
+            <div class="rank-stat-card__lbl">Champions (Sample)</div>
+            <p style="font-size:0.86rem;color:var(--text-secondary);">Division winners crowned across team and solo brackets.</p>
+          </article>
+
+          <article class="rank-stat-card reveal" data-delay="1">
+            <div class="rank-stat-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="rank-stat-card__num" data-counter="120" data-suffix="+">120+</div>
+            <div class="rank-stat-card__lbl">Ranked Athletes (Sample)</div>
+            <p style="font-size:0.86rem;color:var(--text-secondary);">Active competitors logged on seasonal division ladders.</p>
+          </article>
+
+          <article class="rank-stat-card reveal" data-delay="2">
+            <div class="rank-stat-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <div class="rank-stat-card__num" data-counter="36" data-suffix="">36</div>
+            <div class="rank-stat-card__lbl">Club Records (Sample)</div>
+            <p style="font-size:0.86rem;color:var(--text-secondary);">Electronic timing marks, streaks, and scoring milestones.</p>
+          </article>
+
+          <article class="rank-stat-card reveal" data-delay="3">
+            <div class="rank-stat-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <div class="rank-stat-card__num" data-counter="18" data-suffix="">18</div>
+            <div class="rank-stat-card__lbl">Events Completed (Sample)</div>
+            <p style="font-size:0.86rem;color:var(--text-secondary);">Inter-academy shields, galas, and seasonal cups hosted.</p>
+          </article>
+        </div>
+        <p class="sample-disclaimer">Statistics shown above are illustrative sample benchmarks until verified federation records are linked.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 03 — OVERALL TEAM RANKINGS
+         ===================================================================== -->
+    <section class="section section--midnight" id="team-rankings">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">03 · Official Club Table (Sample Standings)</span>
+            <h2 class="section-title">THE TEAMS AT <span class="lime-word">THE TOP.</span></h2>
+          </div>
+          <p class="section-subtitle">Overall academy club standings tracking rank movement, wins/losses, total points, and playoff qualification status.</p>
+        </div>
+
+        <div class="spotlight-switcher reveal" id="teamRankDivisionTabs">
+          <button type="button" class="spotlight-tab is-active" data-div="overall">Overall Club Standings</button>
+          <button type="button" class="spotlight-tab" data-div="junior">U16 Junior Division</button>
+          <button type="button" class="spotlight-tab" data-div="varsity">U19 / Varsity Open</button>
+        </div>
+
+        <div class="ranking-table-wrap reveal">
+          <table class="ranking-table" aria-label="Overall Team Rankings">
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th>Move</th>
+                <th>Team (Sample)</th>
+                <th>Played</th>
+                <th>W - D - L</th>
+                <th>Points</th>
+                <th>Qualification</th>
+              </tr>
+            </thead>
+            <tbody id="overallTeamBody"></tbody>
+          </table>
+        </div>
+        <p class="sample-disclaimer">Team positions, match counts, and points above are illustrative sample rankings only.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 04 — INDIVIDUAL ATHLETE RANKINGS
+         ===================================================================== -->
+    <section class="section section--ocean" id="athlete-rankings">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">04 · Athlete Leaderboard (Sample Rankings)</span>
+            <h2 class="section-title">INDIVIDUALS. EXTRAORDINARY <span class="lime-word">PERFORMANCE.</span></h2>
+          </div>
+          <p class="section-subtitle">Top-ranked performers across Sportivo disciplines based on illustrative seasonal performance index points.</p>
+        </div>
+
+        <div class="athlete-podium-grid">
+          <article class="podium-rank-card podium-rank-card--first reveal">
+            <div class="podium-rank-card__img">
+              <img src="assets/sport-football.jpg" alt="Rank #01 Aarav Nair (Sample)" />
+              <span class="podium-rank-num">#01</span>
+            </div>
+            <div class="podium-rank-card__body">
+              <span class="eyebrow" style="margin-bottom:0;">Football • Midnight XI (Sample)</span>
+              <h3>AARAV NAIR</h3>
+              <p style="font-size:0.88rem;color:var(--text-secondary);">Attacking Midfielder • Cup MVP &amp; Assist Leader Badge</p>
+              <div class="podium-points-row">
+                <a href="athlete-profile.html?athlete=aarav" class="team-showcase-card__btn">Read Profile →</a>
+                <strong>980 PTS*</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="podium-rank-card reveal" data-delay="1">
+            <div class="podium-rank-card__img">
+              <img src="assets/sport-basketball.jpg" alt="Rank #02 Maya Thompson (Sample)" />
+              <span class="podium-rank-num">#02</span>
+            </div>
+            <div class="podium-rank-card__body">
+              <span class="eyebrow" style="margin-bottom:0;">Basketball • Varsity Five (Sample)</span>
+              <h3>MAYA THOMPSON</h3>
+              <p style="font-size:0.88rem;color:var(--text-secondary);">Point Guard • Finals Gold &amp; Playmaker Badge</p>
+              <div class="podium-points-row">
+                <a href="athlete-profile.html?athlete=maya" class="team-showcase-card__btn">Read Profile →</a>
+                <strong>954 PTS*</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="podium-rank-card reveal" data-delay="2">
+            <div class="podium-rank-card__img">
+              <img src="assets/sport-tennis.jpg" alt="Rank #03 Elena Rostova (Sample)" />
+              <span class="podium-rank-num">#03</span>
+            </div>
+            <div class="podium-rank-card__body">
+              <span class="eyebrow" style="margin-bottom:0;">Tennis • Racket Squad (Sample)</span>
+              <h3>ELENA ROSTOVA</h3>
+              <p style="font-size:0.88rem;color:var(--text-secondary);">Singles No. 1 • Unbeaten Ladder Badge</p>
+              <div class="podium-points-row">
+                <a href="athlete-profile.html?athlete=elena" class="team-showcase-card__btn">Read Profile →</a>
+                <strong>932 PTS*</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="compact-athletes-grid reveal">
+          <a href="athlete-profile.html?athlete=devansh" class="compact-athlete-pill">
+            <span class="compact-rank-pts">#04 • 908 PTS*</span>
+            <strong class="compact-athlete-name">DEVANSH KULKARNI</strong>
+            <span class="compact-athlete-meta">Cricket • Senior XI (Sample)</span>
+          </a>
+          <a href="athlete-profile.html?athlete=zara" class="compact-athlete-pill">
+            <span class="compact-rank-pts">#05 • 895 PTS*</span>
+            <strong class="compact-athlete-name">ZARA OKAFOR</strong>
+            <span class="compact-athlete-meta">Athletics • Sprint Squad</span>
+          </a>
+          <a href="athlete-profile.html?athlete=liam" class="compact-athlete-pill">
+            <span class="compact-rank-pts">#06 • 881 PTS*</span>
+            <strong class="compact-athlete-name">LIAM CARTER</strong>
+            <span class="compact-athlete-meta">Swimming • Gala Team</span>
+          </a>
+          <a href="athlete-profile.html?athlete=rohan" class="compact-athlete-pill">
+            <span class="compact-rank-pts">#07 • 864 PTS*</span>
+            <strong class="compact-athlete-name">ROHAN MENON</strong>
+            <span class="compact-athlete-meta">Badminton • Shuttle Lead</span>
+          </a>
+          <a href="athlete-profile.html?athlete=kabir" class="compact-athlete-pill">
+            <span class="compact-rank-pts">#08 • 849 PTS*</span>
+            <strong class="compact-athlete-name">KABIR GILL</strong>
+            <span class="compact-athlete-meta">Hockey • Turf First XI</span>
+          </a>
+        </div>
+        <p class="sample-disclaimer">*Athlete rankings, badges, and points are illustrative sample figures.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 05 — SPORT-WISE RANKINGS
+         ===================================================================== -->
+    <section class="section section--midnight" id="sport-rankings">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">05 · Discipline Leaderboards (Sample Data)</span>
+            <h2 class="section-title">EVERY SPORT HAS ITS <span class="lime-word">CHAMPIONS.</span></h2>
+          </div>
+          <p class="section-subtitle">Select any discipline tile below to load sport-specific columns — goals, runs, assists, wickets, or lap benchmarks.</p>
+        </div>
+
+        <div class="sport-tiles-selector reveal" id="sportRankSelector">
+          <button type="button" class="sport-select-tile is-active" data-sport-rank="football"><img src="assets/sport-football.jpg" alt="" /><span>Football</span></button>
+          <button type="button" class="sport-select-tile" data-sport-rank="cricket"><img src="assets/sport-cricket.jpg" alt="" /><span>Cricket</span></button>
+          <button type="button" class="sport-select-tile" data-sport-rank="basketball"><img src="assets/sport-basketball.jpg" alt="" /><span>Basketball</span></button>
+          <button type="button" class="sport-select-tile" data-sport-rank="badminton"><img src="assets/sport-badminton.jpg" alt="" /><span>Badminton</span></button>
+          <button type="button" class="sport-select-tile" data-sport-rank="tennis"><img src="assets/sport-tennis.jpg" alt="" /><span>Tennis</span></button>
+          <button type="button" class="sport-select-tile" data-sport-rank="athletics"><img src="assets/sport-athletics.jpg" alt="" /><span>Athletics</span></button>
+          <button type="button" class="sport-select-tile" data-sport-rank="volleyball"><img src="assets/sport-volleyball.jpg" alt="" /><span>Volleyball</span></button>
+        </div>
+
+        <div class="ranking-table-wrap reveal">
+          <table class="ranking-table" aria-label="Sport-Wise Rankings Table">
+            <thead id="sportRankHead"></thead>
+            <tbody id="sportRankBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 06 — LATEST MATCH RESULTS (Animated Telemetry Grid Behind Scoreboards)
+         ===================================================================== -->
+    <section class="section section--ocean results-section-stage" id="latest-results">
+      <div class="telemetry-bg-grid" aria-hidden="true"></div>
+      <div class="container" style="position:relative;z-index:2;">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">06 · Completed Scoreboards (Sample Match Data)</span>
+            <h2 class="section-title">THE RESULTS <span class="lime-word">ARE IN.</span></h2>
+          </div>
+          <p class="section-subtitle">Filter recently completed sample fixtures across arenas and inspect match summaries.</p>
+        </div>
+
+        <div class="filter-bar reveal" id="resultsFilterTabs">
+          <button type="button" class="filter-pill is-active" data-res-filter="all">All Sports</button>
+          <button type="button" class="filter-pill" data-res-filter="football">Football</button>
+          <button type="button" class="filter-pill" data-res-filter="cricket">Cricket</button>
+          <button type="button" class="filter-pill" data-res-filter="basketball">Basketball</button>
+          <button type="button" class="filter-pill" data-res-filter="tennis">Tennis</button>
+        </div>
+
+        <div class="results-cards-grid" id="resultsCardsGrid">
+          <article class="result-board-card reveal" data-res-sport="football">
+            <div class="live-score-card__top">
+              <span class="live-pill live-pill--cyan">FOOTBALL • COMPLETED (SAMPLE)</span>
+              <span style="font-size:0.84rem;color:#C5DFEC;">Metro Cup Final • Sample Date</span>
+            </div>
+            <div class="live-score-matchup">
+              <div><span class="result-abbr">ALP</span><div class="live-team-name">TEAM ALPHA</div></div>
+              <div class="live-score-digits">3 – 1</div>
+              <div style="text-align:right;"><span class="result-abbr">TIT</span><div class="live-team-name">TEAM TITANS</div></div>
+            </div>
+            <div class="live-score-card__foot">
+              <span>Sample match result • Arena A Turf</span>
+              <button type="button" class="team-showcase-card__btn" data-rank-match="res1">View details →</button>
+            </div>
+          </article>
+
+          <article class="result-board-card reveal" data-delay="1" data-res-sport="cricket">
+            <div class="live-score-card__top">
+              <span class="live-pill live-pill--cyan">CRICKET • COMPLETED (SAMPLE)</span>
+              <span style="font-size:0.84rem;color:#C5DFEC;">T20 Shield • Sample Date</span>
+            </div>
+            <div class="live-score-matchup">
+              <div><span class="result-abbr">EAG</span><div class="live-team-name">TEAM EAGLES</div></div>
+              <div class="live-score-digits" style="font-size:1.5rem;">184/4 – 179/7</div>
+              <div style="text-align:right;"><span class="result-abbr">STR</span><div class="live-team-name">STRIKERS</div></div>
+            </div>
+            <div class="live-score-card__foot">
+              <span>Sample match result • Turf Match Oval</span>
+              <button type="button" class="team-showcase-card__btn" data-rank-match="res2">View details →</button>
+            </div>
+          </article>
+
+          <article class="result-board-card reveal" data-res-sport="basketball">
+            <div class="live-score-card__top">
+              <span class="live-pill live-pill--cyan">BASKETBALL • COMPLETED (SAMPLE)</span>
+              <span style="font-size:0.84rem;color:#C5DFEC;">Hardwood Cup • Sample Date</span>
+            </div>
+            <div class="live-score-matchup">
+              <div><span class="result-abbr">BLU</span><div class="live-team-name">TEAM BLUE</div></div>
+              <div class="live-score-digits">78 – 74</div>
+              <div style="text-align:right;"><span class="result-abbr">WHT</span><div class="live-team-name">TEAM WHITE</div></div>
+            </div>
+            <div class="live-score-card__foot">
+              <span>Sample OT result • Arena C Court</span>
+              <button type="button" class="team-showcase-card__btn" data-rank-match="res3">View details →</button>
+            </div>
+          </article>
+
+          <article class="result-board-card reveal" data-delay="1" data-res-sport="tennis">
+            <div class="live-score-card__top">
+              <span class="live-pill live-pill--cyan">TENNIS • COMPLETED (SAMPLE)</span>
+              <span style="font-size:0.84rem;color:#C5DFEC;">Center Court Open • Sample</span>
+            </div>
+            <div class="live-score-matchup">
+              <div><span class="result-abbr">ROS</span><div class="live-team-name">E. ROSTOVA</div></div>
+              <div class="live-score-digits" style="font-size:1.5rem;">6-3, 6-4</div>
+              <div style="text-align:right;"><span class="result-abbr">SIL</span><div class="live-team-name">M. SILVA</div></div>
+            </div>
+            <div class="live-score-card__foot">
+              <span>Sample singles result • Plexipave 1</span>
+              <button type="button" class="team-showcase-card__btn" data-rank-match="res4">View details →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 07 — PERFORMANCE ANALYTICS (Animated SVG Chart + Telemetry Grid)
+         ===================================================================== -->
+    <section class="section section--midnight analytics-section-stage" id="performance-analytics">
+      <div class="telemetry-bg-grid" aria-hidden="true"></div>
+      <div class="container" style="position:relative;z-index:2;">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">07 · Data-Driven Telemetry (Demonstration Charts)</span>
+            <h2 class="section-title">BEYOND THE <span class="lime-word">SCOREBOARD.</span></h2>
+          </div>
+          <p class="section-subtitle">Interactive club progression graphs, win percentages, and comparative match efficiency curves.</p>
+        </div>
+
+        <div class="spotlight-switcher reveal" id="analyticsSportTabs">
+          <button type="button" class="spotlight-tab is-active" data-ana="football">Football Analytics</button>
+          <button type="button" class="spotlight-tab" data-ana="cricket">Cricket Analytics</button>
+          <button type="button" class="spotlight-tab" data-ana="basketball">Basketball Analytics</button>
+          <button type="button" class="spotlight-tab" data-ana="athletics">Athletics Split Analytics</button>
+        </div>
+
+        <div class="analytics-dashboard reveal">
+          <div class="analytics-chart-panel">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;flex-wrap:wrap;gap:8px;">
+              <strong id="anaChartTitle" style="font-family:var(--font-display);font-size:1.45rem;text-transform:uppercase;">6-MONTH POINTS PROGRESSION (DEMO)</strong>
+              <span class="fixture-pill-status" style="font-size:0.74rem;">Demonstration Telemetry</span>
+            </div>
+            <svg id="anaLineSvg" class="analytics-svg" viewBox="0 0 640 260" role="img" aria-label="Seasonal points progression line chart"></svg>
+            <div style="margin-top:20px;">
+              <div style="font-family:var(--font-display);font-weight:800;font-size:1rem;letter-spacing:0.08em;color:var(--cyan);text-transform:uppercase;margin-bottom:10px;">Top Club Win Percentage Comparison (Sample)</div>
+              <div id="anaBarsWrap" style="display:grid;gap:10px;"></div>
+            </div>
+          </div>
+
+          <div class="analytics-side-kpis">
+            <div class="analytics-kpi-box">
+              <span style="font-family:var(--font-display);font-weight:800;font-size:0.82rem;color:var(--cyan);letter-spacing:0.08em;text-transform:uppercase;">Division Leader Win Rate (Demo)</span>
+              <strong id="anaKpiWin">83.3%</strong>
+              <p id="anaKpiWinDesc" style="font-size:0.86rem;color:#C5DFEC;margin-top:4px;">10 wins across 12 scheduled fixtures.</p>
+            </div>
+            <div class="analytics-kpi-box">
+              <span style="font-family:var(--font-display);font-weight:800;font-size:0.82rem;color:var(--cyan);letter-spacing:0.08em;text-transform:uppercase;">Scoring Efficiency Index</span>
+              <strong id="anaKpiScore">2.65 / Match</strong>
+              <p id="anaKpiScoreDesc" style="font-size:0.86rem;color:#C5DFEC;margin-top:4px;">Goals converted per 90 minutes in home floodlit rounds.</p>
+            </div>
+            <div class="analytics-kpi-box">
+              <span style="font-family:var(--font-display);font-weight:800;font-size:0.82rem;color:var(--cyan);letter-spacing:0.08em;text-transform:uppercase;">6-Month Trend Delta</span>
+              <strong id="anaKpiTrend">+18.4%</strong>
+              <p id="anaKpiTrendDesc" style="font-size:0.86rem;color:#C5DFEC;margin-top:4px;">Consistent climb across sprints and high-press recoveries.</p>
+            </div>
+          </div>
+        </div>
+        <p class="sample-disclaimer">Analytics curves, percentages, and progression metrics above are demonstration visuals until live federation feeds are integrated.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 08 — RECORDS & ACHIEVEMENTS (Varied Color Ratio & Icon Cards)
+         ===================================================================== -->
+    <section class="section section--ocean" id="rank-records">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">08 · Academy Milestone Ledger (Sample Honors)</span>
+            <h2 class="section-title">RECORDS ARE MADE TO <span class="lime-word">BE BROKEN.</span></h2>
+          </div>
+          <p class="section-subtitle">Landmark performance records and seasonal honors celebrated across Sportivo championships.</p>
+        </div>
+
+        <div class="records-grid">
+          <article class="record-card record-card--stadium reveal">
+            <div class="record-card__head">
+              <span class="eyebrow" style="margin-bottom:0;">Highest-Scoring Game (Sample)</span>
+              <span class="record-card__badge-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+            </div>
+            <div class="record-card__val">104 PTS</div>
+            <h3>VARSITY HOOPS SINGLE GAME</h3>
+            <p style="font-size:0.9rem;">Sportivo Varsity Five recorded triple-digit scoring in a fast-break conference fixture (Sample).</p>
+          </article>
+
+          <article class="record-card record-card--lime reveal" data-delay="1">
+            <div class="record-card__head">
+              <span class="eyebrow" style="margin-bottom:0;">Longest Win Streak (Sample)</span>
+              <span class="record-card__badge-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+            </div>
+            <div class="record-card__val">18 MATCHES</div>
+            <h3>UNBEATEN HOME STADIUM RUN</h3>
+            <p style="font-size:0.9rem;">Football U19 XI sustained an 18-game unbeaten home run across cup &amp; league matches.</p>
+          </article>
+
+          <article class="record-card reveal" data-delay="2">
+            <div class="record-card__head">
+              <span class="eyebrow" style="margin-bottom:0;">Fastest Sprint Time (Sample)</span>
+              <span class="record-card__badge-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+            <div class="record-card__val">10.74s</div>
+            <h3>100M MONDO SPRINT RECORD</h3>
+            <p style="font-size:0.9rem;color:var(--text-secondary);">Recorded on Sportivo's electronic laser timing track by Athletics lead Zara Okafor (Sample).</p>
+          </article>
+
+          <article class="record-card reveal">
+            <div class="record-card__head">
+              <span class="eyebrow" style="margin-bottom:0;">Most Titles Won (Sample)</span>
+              <span class="record-card__badge-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></span>
+            </div>
+            <div class="record-card__val">06 CUPS</div>
+            <h3>RACKET &amp; AQUATICS PODIUMS</h3>
+            <p style="font-size:0.9rem;color:var(--text-secondary);">Elena Rostova &amp; Swim Gala relay squads lead seasonal individual silverware.</p>
+          </article>
+
+          <article class="record-card record-card--stadium reveal" data-delay="1">
+            <div class="record-card__head">
+              <span class="eyebrow" style="margin-bottom:0;">Season MVP Honor (Sample)</span>
+              <span class="record-card__badge-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+            </div>
+            <div class="record-card__val">980 PTS</div>
+            <h3>OUTSTANDING ATHLETE</h3>
+            <p style="font-size:0.9rem;">Aarav Nair topped the illustrative multi-metric academy leaderboard across 48 fixtures.</p>
+          </article>
+
+          <article class="record-card record-card--lime reveal" data-delay="2">
+            <div class="record-card__head">
+              <span class="eyebrow" style="margin-bottom:0;">Club Honor (Sample)</span>
+              <span class="record-card__badge-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+            </div>
+            <div class="record-card__val">TEAM OF YEAR</div>
+            <h3>SPORTIVO MIDNIGHT XI</h3>
+            <p style="font-size:0.9rem;">Recognized for +24 goal difference and mentorship across junior academy tiers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 09 — CHAMPIONS HALL OF FAME
+         ===================================================================== -->
+    <section class="section section--midnight" id="hall-of-fame">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">09 · Legacy &amp; Championship Honors (Sample Honorees)</span>
+            <h2 class="section-title">THE NAMES THAT DEFINE <span class="lime-word">GREATNESS.</span></h2>
+          </div>
+          <p class="section-subtitle">Celebrating exemplary athletes and championship squads across recent Sportivo seasons.</p>
+        </div>
+
+        <div class="hof-grid">
+          <article class="hof-card reveal">
+            <img src="assets/sport-football.jpg" alt="Hall of Fame Sportivo Midnight XI" loading="lazy" />
+            <div class="hof-card__body">
+              <span class="hof-card__year">2025 Sample Champion</span>
+              <h3>MIDNIGHT XI FOOTBALL</h3>
+              <p style="font-size:0.86rem;color:#D2E8F4;">Metro Youth Cup Undefeated Champions (3–1 Final)</p>
+            </div>
+          </article>
+
+          <article class="hof-card reveal" data-delay="1">
+            <img src="assets/sport-basketball.jpg" alt="Hall of Fame Maya Thompson" loading="lazy" />
+            <div class="hof-card__body">
+              <span class="hof-card__year">2024 Sample Champion</span>
+              <h3>MAYA THOMPSON</h3>
+              <p style="font-size:0.86rem;color:#D2E8F4;">Hardwood Classic Finals MVP &amp; Assist Leader</p>
+            </div>
+          </article>
+
+          <article class="hof-card reveal" data-delay="2">
+            <img src="assets/sport-tennis.jpg" alt="Hall of Fame Elena Rostova" loading="lazy" />
+            <div class="hof-card__body">
+              <span class="hof-card__year">2024 Sample Champion</span>
+              <h3>ELENA ROSTOVA</h3>
+              <p style="font-size:0.86rem;color:#D2E8F4;">Grand Racket Slam Undefeated Singles Title</p>
+            </div>
+          </article>
+
+          <article class="hof-card reveal" data-delay="3">
+            <img src="assets/sport-swimming.jpg" alt="Hall of Fame Liam Carter" loading="lazy" />
+            <div class="hof-card__body">
+              <span class="hof-card__year">2024 Sample Champion</span>
+              <h3>LIAM CARTER</h3>
+              <p style="font-size:0.86rem;color:#D2E8F4;">Aquatic Sprint Gala 3× Podium Record Holder</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FREE PERSONAL PERFORMANCE EVALUATION + LIME STANDARDS STRIP -->
+    <section class="free-training-banner" id="rank-free-eval">
+      <img class="free-training-banner__img" src="assets/sport-tennis.jpg" alt="Athlete striking glowing electric lime tennis ball under stadium floodlights" loading="lazy" />
+      <div class="free-training-banner__scrim"></div>
+      <div class="container">
+        <div class="free-training-banner__content reveal">
+          <span class="eyebrow">09B · Official Rating Trial</span>
+          <h2 class="free-training-banner__title">FREE PERSONAL <span>EVALUATION.</span></h2>
+          <p class="free-training-banner__desc">
+            Ready to post an official academy benchmark or climb next season's leaderboard? Schedule a complimentary 60-minute biomechanics and matchplay assessment with our coaches.
+          </p>
+          <a href="facilities.html#ballpit-trial" class="btn btn--lime">Book Rating Assessment →</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="lime-brand-strip" aria-label="Verified Ranking Standards">
+      <div class="container">
+        <div class="lime-brand-strip__grid">
+          <div class="lime-brand-chip"><span>ITF PRO COURTS</span></div>
+          <div class="lime-brand-chip"><span>BIOMECH SYNC</span></div>
+          <div class="lime-brand-chip"><span>OFFICIAL SEEDING</span></div>
+          <div class="lime-brand-chip"><span>FIFA HYBRID TURF</span></div>
+          <div class="lime-brand-chip"><span>CUP SERIES</span></div>
+          <div class="lime-brand-chip"><span>OPEN TIL 23:00</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =====================================================================
+         SECTION 10 — FINAL CTA
+         ===================================================================== -->
+    <section class="tour-final-cta" id="rank-cta">
+      <div class="container reveal">
+        <span class="eyebrow" style="justify-content:center;">10 · Rise Through The Ranks</span>
+        <h2>YOUR NEXT VICTORY <span class="lime-word">STARTS HERE.</span></h2>
+        <p class="page-hero__lead" style="margin:0 auto 28px;text-align:center;">
+          Train harder. Compete stronger. Rise through the rankings and create your own sporting legacy.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:14px;">
+          <a href="programs.html" class="btn btn--lime">Explore Sports Programs →</a>
+          <a href="membership.html" class="btn btn--cyan-outline">Become a Member</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SHARED 4-COLUMN FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" aria-label="SPORTIVO Footer Logo">
+            <span class="brand-logo__mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="34" height="34" fill="none">
+                <path d="M8 5H34L27 17H16L22 21L13 35H4L15 19H8L14 9H6L8 5Z" fill="#B8F51B"/>
+                <path d="M29 19L36 5H32L25 19H29Z" fill="#00C9E8"/>
+              </svg>
+            </span>
+            <span class="brand-logo__text-wrap">
+              <span class="brand-logo__wordmark">
+                <span class="brand-logo__sport">SPORT</span><span class="brand-logo__ivo">IVO</span>
+              </span>
+              <span class="brand-logo__tagline">PLAY • COMPETE • BELONG</span>
+            </span>
+          </a>
+          <p class="footer__about">
+            International multi-sport academy uniting 12 competitive disciplines, Olympic-standard arenas, and sports science under Midnight Blue and Electric Lime.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Explore Pages</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="teams.html">Team</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="facilities.html">Facilities</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Competitions</h4>
+          <ul class="footer__links">
+            <li><a href="tournaments.html">Tournaments</a></li>
+            <li><a href="rankings.html">Rankings</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="events.html">Events &amp; Matchday</a></li>
+            <li><a href="index.html#sport-challenge">Arena Challenge</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Support</h4>
+          <ul class="footer__links">
+            <li><a href="support.html">Support Desk</a></li>
+            <li><a href="faqs.html">FAQs</a></li>
+            <li><a href="academy-faqs.html">Academy FAQs</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Campus Hours &amp; Dispatch</h4>
+          <p style="font-size:0.9rem;color:#96BACD;margin-bottom:8px;">Mon – Sun: 05:30 – 23:00 (Floodlit Arenas)</p>
+          <p style="font-size:0.86rem;color:#88B0C5;">Get trial dates, tournament draws &amp; combine invites:</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="athlete@email.com" required aria-label="Email for newsletter" />
+            <button type="submit" class="btn btn--lime btn--sm">Join</button>
+          </form>
+          <div class="form-toast" id="newsletterToast" style="margin-top:10px;">Subscribed to Sportivo Matchday Dispatch!</div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 SPORTIVO International Multi-Sport Academy. All rights reserved.</span>
+        <span>Midnight Blue • Ocean Blue • Stadium Blue • Electric Lime • Electric Cyan</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MATCH RESULT SUMMARY MODAL -->
+  <div class="modal-backdrop" id="rankMatchModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="rmTitle">
+    <div class="modal">
+      <button class="modal__close" id="closeRankMatchModal" type="button" aria-label="Close match summary">✕</button>
+      <span class="program-panel__tag" id="rmTag">SAMPLE COMPLETED RESULT</span>
+      <h3 class="program-panel__title" id="rmTitle" style="font-size:2rem;">TEAM ALPHA 3 – 1 TEAM TITANS</h3>
+      <p id="rmMeta" style="color:var(--accent-cyan-text);font-weight:700;margin-bottom:10px;"></p>
+      <p id="rmDesc" style="margin-bottom:16px;"></p>
+      <ul class="spotlight-highlights" id="rmBullets" style="margin-bottom:20px;"></ul>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;">
+        <a class="btn btn--lime" href="tournaments.html#tournament-brackets">Inspect Brackets →</a>
+        <a class="btn btn--cyan-outline" href="teams.html">Explore Squads</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

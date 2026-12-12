@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About SPORTIVO — Our Story, Philosophy, Mentors &amp; Impact</title>
+  <link rel="icon" type="image/svg+xml" href="assets/sportivo-favicon.svg" />
+  <meta name="description" content="SPORTIVO is an international multi-sport academy uniting 12 sports, 85+ licensed coaches, and sports science under Midnight Blue and Electric Lime." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- =======================================================================
+       NAVBAR
+       ======================================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand-logo" aria-label="SPORTIVO Home">
+        <span class="brand-logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="38" height="38" fill="none">
+            <path d="M8 5H34L27 17H16L22 21L13 35H4L15 19H8L14 9H6L8 5Z" fill="#B8F51B"/>
+            <path d="M29 19L36 5H32L25 19H29Z" fill="#00C9E8"/>
+          </svg>
+        </span>
+        <span class="brand-logo__text-wrap">
+          <span class="brand-logo__wordmark">
+            <span class="brand-logo__sport">SPORT</span><span class="brand-logo__ivo">IVO</span>
+          </span>
+          <span class="brand-logo__tagline">PLAY • COMPETE • BELONG</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link is-active">About</a>
+        <a href="sports.html" class="nav-link">Sports</a>
+        <a href="teams.html" class="nav-link">Team</a>
+        <a href="tournaments.html" class="nav-link">Tournaments</a>
+        <a href="rankings.html" class="nav-link">Rankings</a>
+        <a href="membership.html" class="nav-link">Membership</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark or light theme">
+          <svg id="themeIconSun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+          <svg id="themeIconMoon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <div class="profile-menu-wrap" id="profileMenuWrap">
+          <button class="profile-menu-btn" id="profileMenuBtn" type="button" aria-label="Open profile menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </button>
+          <div class="profile-dropdown" id="profileDropdown" role="menu">
+            <div class="profile-dropdown__head">Athlete &amp; Admin Portal</div>
+            <a href="login.html" class="profile-dropdown__link" role="menuitem">Login <span>→</span></a>
+            <a href="register.html" class="profile-dropdown__link" role="menuitem">Register <span>→</span></a>
+            <a href="admin-dashboard.html" class="profile-dropdown__link" role="menuitem">Admin Dashboard <span>→</span></a>
+            <a href="user-dashboard.html" class="profile-dropdown__link" role="menuitem">User Dashboard <span>→</span></a>
+          </div>
+        </div>
+        <button class="btn btn--lime btn--sm" type="button" data-open-booking>Book Trial</button>
+        <button class="nav-hamburger" id="navHamburger" type="button" aria-label="Open mobile menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <a href="index.html" class="mobile-nav__link">Home <span>→</span></a>
+    <a href="about.html" class="mobile-nav__link is-active">About <span>→</span></a>
+    <a href="sports.html" class="mobile-nav__link">Sports <span>→</span></a>
+    <a href="teams.html" class="mobile-nav__link">Team <span>→</span></a>
+    <a href="tournaments.html" class="mobile-nav__link">Tournaments <span>→</span></a>
+    <a href="rankings.html" class="mobile-nav__link">Rankings <span>→</span></a>
+    <a href="membership.html" class="mobile-nav__link">Membership <span>→</span></a>
+    <a href="contact.html" class="mobile-nav__link">Contact <span>→</span></a>
+    <button class="btn btn--lime" style="margin-top: 16px;" type="button" data-open-booking>Book Free Assessment</button>
+  </div>
+
+  <main>
+    <!-- =====================================================================
+         ABOUT HERO — Elongated Height + Interactive 3-Card Click-to-Cycle Deck
+         ===================================================================== -->
+    <section class="about-hero">
+      <div class="container about-hero__grid">
+        <div>
+          <div class="about-hero__crumb">
+            <a href="index.html">Home</a> <span>/</span> <span>About Sportivo</span>
+          </div>
+          <h1 class="about-hero__title">
+            WE BUILD <span>ATHLETES</span> FOR LIFE.
+          </h1>
+          <p class="about-hero__lead">
+            Born in 2018 to shatter single-sport silos, SPORTIVO brings together 12 Olympic &amp; pro disciplines, 85+ internationally licensed coaches, and stadium-grade sports science in one electric community.
+          </p>
+          <div class="about-hero__actions">
+            <a href="#our-story" class="btn btn--lime">Explore Our Story ↓</a>
+            <a href="#leadership" class="btn btn--cyan-outline">Meet The Mentors</a>
+          </div>
+          <div class="about-hero__ribbon">
+            <div class="about-ribbon-stat"><strong>18.5K+</strong><span>Athletes Trained</span></div>
+            <div class="about-ribbon-stat"><strong>85+</strong><span>Licensed Coaches</span></div>
+            <div class="about-ribbon-stat"><strong>94%</strong><span>Varsity &amp; Pro Rate</span></div>
+          </div>
+        </div>
+
+        <div class="about-hero__showcase" id="aboutHeroDeck" aria-label="Interactive academy photo deck">
+          <div class="about-hero__backdrop-wing" aria-hidden="true"></div>
+          <div class="about-hero__live-chip"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:6px;" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>CLICK ANY PHOTO TO CYCLE</div>
+
+          <button class="deck-card" type="button" data-pos="0" aria-label="Focus Tactical Stadium Lab photo">
+            <img src="assets/prog-elite.jpg" alt="Sportivo academy athletes training with cyan timing gates and tactical coach" />
+            <span class="deck-card__cap">01 • TACTICAL &amp; MOTION LAB</span>
+          </button>
+
+          <button class="deck-card" type="button" data-pos="1" aria-label="Focus Floodlit Racket Arena photo">
+            <img src="assets/sport-tennis.jpg" alt="Floodlit tennis forehand session at Sportivo" />
+            <span class="deck-card__cap">02 • FLOODLIT RACKET ARENA</span>
+          </button>
+
+          <button class="deck-card" type="button" data-pos="2" aria-label="Focus Olympic Aquatics Center photo">
+            <img src="assets/sport-swimming.jpg" alt="Competitive swimmer in Sportivo Olympic 50m pool" />
+            <span class="deck-card__cap">03 • OLYMPIC 50M AQUATICS</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 01 · OUR STORY (Ocean Blue Band)
+         ===================================================================== -->
+    <section class="section section--ocean" id="our-story">
+      <div class="container">
+        <div class="about-story-split reveal">
+          <div>
+            <span class="eyebrow">01 · ABOUT SPORTIVO / OUR STORY</span>
+            <h2 class="section-title" style="margin-bottom: 16px;">
+              MORE THAN A GAME.<br /><span class="lime-word">A MOVEMENT.</span>
+            </h2>
+            <p class="about-manifesto">
+              Sportivo is a multi-sport academy bringing athletes, coaches and sporting communities together. We create opportunities to discover sports, develop skills, build confidence and achieve sporting goals.
+            </p>
+            <p class="about-manifesto" style="margin-bottom: 26px;">
+              Rather than trapping young contenders in single-sport silos, every athlete at Sportivo trains across complementary arenas — blending field agility, ball mastery, aquatic endurance, and Olympic-standard coaching.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;">
+              <a href="programs.html" class="btn btn--lime">Discover Our Academy →</a>
+              <button type="button" class="btn btn--cyan-outline" data-open-booking>Book Free Assessment</button>
+            </div>
+          </div>
+
+          <div class="about-diamond-wrap">
+            <div class="about-diamond-glow" aria-hidden="true"></div>
+            <div class="about-diamond-frame">
+              <img src="assets/prog-foundation.jpg" alt="Young athletes and coach running agility drills at Sportivo" class="parallax-img" />
+            </div>
+            <div class="about-pill-badge about-pill-badge--1"><span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span> PLAY</div>
+            <div class="about-pill-badge about-pill-badge--2"><span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><line x1="12" y1="3" x2="12" y2="6"/></svg></span> TRAIN</div>
+            <div class="about-pill-badge about-pill-badge--3"><span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></span> COMPETE</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 02 · BUILT FOR EVERY ATHLETE (Separate Midnight Blue Band)
+         ===================================================================== -->
+    <section class="section section--midnight" id="built-for-every-athlete">
+      <div class="container">
+        <div class="about-collage-split reveal">
+          <div class="about-overlap-grid">
+            <div class="about-overlap-backdrop" aria-hidden="true"></div>
+            <div class="about-overlap-card about-overlap-card--1">
+              <img src="assets/sport-football.jpg" alt="Football athletes training under stadium lights" loading="lazy" />
+              <span class="about-overlap-label">FOOTBALL</span>
+            </div>
+            <div class="about-overlap-card about-overlap-card--2">
+              <img src="assets/sport-basketball.jpg" alt="Basketball player on maple hardwood court" loading="lazy" />
+              <span class="about-overlap-label">BASKETBALL</span>
+            </div>
+            <div class="about-overlap-card about-overlap-card--3">
+              <img src="assets/sport-swimming.jpg" alt="Competitive swimmer in Olympic 50m pool" loading="lazy" />
+              <span class="about-overlap-label">AQUATICS</span>
+            </div>
+          </div>
+
+          <div>
+            <span class="eyebrow">02 · Built For Every Athlete</span>
+            <h2 class="section-title" style="margin-bottom:14px;">
+              ONE ACADEMY. <span class="lime-word">EVERY SPORT.</span>
+            </h2>
+            <p class="about-manifesto">
+              From a six-year-old stepping onto floodlit turf for the first time to an elite 18-year-old preparing for national combines, our multi-sport ecosystem builds resilient, confident, and versatile athletes.
+            </p>
+            <div class="about-stats-trio">
+              <div class="about-stat-block">
+                <div class="about-stat-block__val">12+ <span>Sports</span></div>
+                <div class="about-stat-block__label">Unified Under One Roof</div>
+              </div>
+              <div class="about-stat-block">
+                <div class="about-stat-block__val">All <span>Skill Levels</span></div>
+                <div class="about-stat-block__label">Foundation to Pro Combine</div>
+              </div>
+              <div class="about-stat-block">
+                <div class="about-stat-block__val">One <span>Community</span></div>
+                <div class="about-stat-block__label">Athletes, Coaches &amp; Families</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 03 · OUR PHILOSOPHY — Reference Notched Trio + Directional Motion
+         ===================================================================== -->
+    <section class="section section--ocean" id="our-philosophy">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">03 · Our Philosophy</span>
+            <h2 class="section-title">DISCOVER. <span class="lime-word">DEVELOP.</span> ACHIEVE.</h2>
+          </div>
+          <p class="section-subtitle">
+            Three directional stages power every Sportivo athlete — click any card to focus its progression milestone.
+          </p>
+        </div>
+
+        <div class="philosophy-grid reveal" id="philosophyGrid">
+          <article class="philosophy-card philosophy-card--ocean is-spotlight" data-phil-dir="left" data-phil-idx="0" tabindex="0">
+            <div class="philosophy-card__top">
+              <span class="philosophy-card__num">01</span>
+              <div class="philosophy-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+              </div>
+            </div>
+            <h3 class="philosophy-card__title">DISCOVER</h3>
+            <p class="philosophy-card__lead">Find the sport that inspires you.</p>
+            <p class="philosophy-card__desc">Explore 12 disciplines side-by-side without pressure. Athletes experience field, racket, aquatic, and combat arenas to uncover natural strengths.</p>
+            <div class="philosophy-notch-wrap">
+              <a href="sports.html" class="philosophy-notch-btn">Explore More →</a>
+            </div>
+          </article>
+
+          <article class="philosophy-card philosophy-card--lime" data-phil-dir="up" data-phil-idx="1" tabindex="0">
+            <div class="philosophy-card__top">
+              <span class="philosophy-card__num">02</span>
+              <div class="philosophy-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg>
+              </div>
+            </div>
+            <h3 class="philosophy-card__title">DEVELOP</h3>
+            <p class="philosophy-card__lead">Build skills through practice &amp; coaching.</p>
+            <p class="philosophy-card__desc">Train with UEFA, FIBA, ITF, and World Aquatics certified mentors using video biomechanics, sprint gates, and structured cross-training.</p>
+            <div class="philosophy-notch-wrap">
+              <a href="programs.html" class="philosophy-notch-btn">Explore More →</a>
+            </div>
+          </article>
+
+          <article class="philosophy-card philosophy-card--midnight" data-phil-dir="right" data-phil-idx="2" tabindex="0">
+            <div class="philosophy-card__top">
+              <span class="philosophy-card__num">03</span>
+              <div class="philosophy-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+              </div>
+            </div>
+            <h3 class="philosophy-card__title">ACHIEVE</h3>
+            <p class="philosophy-card__lead">Compete, improve &amp; celebrate progress.</p>
+            <p class="philosophy-card__desc">Step into 32 annual floodlit tournaments, scouting showcases, and personal-best combines alongside a supportive stadium community.</p>
+            <div class="philosophy-notch-wrap">
+              <a href="events.html" class="philosophy-notch-btn">Explore More →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 04 · MILESTONES OF GROWTH (2018 -> 2021 -> 2023 -> 2026 Animated)
+         ===================================================================== -->
+    <section class="section section--midnight" id="timeline">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">04 · Our Journey</span>
+            <h2 class="section-title">MILESTONES OF <span class="lime-word">GROWTH</span></h2>
+          </div>
+          <p class="section-subtitle">Smoothly evolving from 2018 to 2021 and beyond — click any milestone year to trigger its stage transition.</p>
+        </div>
+
+        <div class="timeline-wrapper reveal">
+          <div class="timeline-track-rail" aria-hidden="true">
+            <div class="timeline-track-progress" id="timelineProgress" style="width: 25%;"></div>
+            <div class="timeline-track-pulse"></div>
+          </div>
+
+          <div class="timeline-grid" id="timelineGrid">
+            <button class="timeline-node is-active" type="button" data-milestone="0">
+              <span class="timeline-node__year">2018</span>
+              <h3 class="timeline-node__title">Flagship Launch</h3>
+              <p class="timeline-node__desc">Opened with 4 floodlit pitches, 18 coaches, and our inaugural Ages 6–10 Foundation cohort.</p>
+            </button>
+            <button class="timeline-node" type="button" data-milestone="1">
+              <span class="timeline-node__year">2021</span>
+              <h3 class="timeline-node__title">Aquatics &amp; Dome</h3>
+              <p class="timeline-node__desc">Expanded with the 50m 10-lane Olympic pool, FIBA maple dome, and 10 indoor BWF courts.</p>
+            </button>
+            <button class="timeline-node" type="button" data-milestone="2">
+              <span class="timeline-node__year">2023</span>
+              <h3 class="timeline-node__title">Sportivo OS Lab</h3>
+              <p class="timeline-node__desc">Launched 240fps AI biomechanics, dual force plates, and contrast hydrotherapy for every member.</p>
+            </button>
+            <button class="timeline-node" type="button" data-milestone="3">
+              <span class="timeline-node__year">2026</span>
+              <h3 class="timeline-node__title">Global Hub</h3>
+              <p class="timeline-node__desc">Surpassed 18,500+ athletes trained across 12 sports with 32 annual regional &amp; pro cups.</p>
+            </button>
+          </div>
+
+          <div class="timeline-spotlight" id="timelineSpotlight">
+            <div>
+              <div class="timeline-spotlight__year" id="msYear">2018 — FOUNDATION ERA</div>
+              <p style="color:#CFE6F2;margin-top:4px;max-width:62ch;" id="msDesc">Sportivo opened its first floodlit multi-sport complex with 4 hybrid pitches and 450 founding youth athletes exploring multi-sport literacy.</p>
+            </div>
+            <div class="timeline-spotlight__metric" id="msMetric">450+ FOUNDING ATHLETES</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 05 · INTERNATIONAL MENTORS WITH PORTRAIT PHOTOS (Ocean Blue)
+         ===================================================================== -->
+    <section class="section section--ocean" id="leadership">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">05 · Leadership &amp; Faculty</span>
+            <h2 class="section-title">INTERNATIONAL <span class="lime-word">MENTORS</span></h2>
+          </div>
+          <p class="section-subtitle">Guided by former national athletes, tactical directors, and sports scientists who champion safe, long-term progression.</p>
+        </div>
+
+        <div class="faculty-grid reveal">
+          <article class="faculty-card">
+            <div class="faculty-photo">
+              <img src="assets/mentor-vance.jpg" alt="Coach Daniel Vance leading a tactical session on Sportivo digital board" loading="lazy" />
+              <span class="faculty-photo__badge">UEFA Pro License</span>
+            </div>
+            <div class="faculty-card__body">
+              <h3 class="faculty-card__name">Daniel Vance</h3>
+              <div class="faculty-card__role">Director of Football</div>
+              <p class="faculty-card__bio">16 years coaching European academy squads; specializes in U12–U18 possession IQ and matchday speed transitions.</p>
+            </div>
+          </article>
+
+          <article class="faculty-card">
+            <div class="faculty-photo">
+              <img src="assets/mentor-bennett.jpg" alt="Coach Claire Bennett mentoring young athletes on the stadium pitch" loading="lazy" />
+              <span class="faculty-photo__badge">World Aquatics L4</span>
+            </div>
+            <div class="faculty-card__body">
+              <h3 class="faculty-card__name">Claire Bennett</h3>
+              <div class="faculty-card__role">Head of Aquatics &amp; Youth</div>
+              <p class="faculty-card__bio">Former Commonwealth finalist leading underwater stroke biomechanics and Foundation youth motor-skill pathways.</p>
+            </div>
+          </article>
+
+          <article class="faculty-card">
+            <div class="faculty-photo">
+              <img src="assets/mentor-racket.jpg" alt="Coach Wei Lin demonstrating explosive badminton footwork" loading="lazy" />
+              <span class="faculty-photo__badge">ITF &amp; BWF Certified</span>
+            </div>
+            <div class="faculty-card__body">
+              <h3 class="faculty-card__name">Wei Lin</h3>
+              <div class="faculty-card__role">Racket Sports Chair</div>
+              <p class="faculty-card__bio">Mentored 14 NCAA Division I badminton &amp; tennis commits through serve-radar kinetics and rapid shadow footwork.</p>
+            </div>
+          </article>
+
+          <article class="faculty-card">
+            <div class="faculty-photo">
+              <img src="assets/mentor-brooks.jpg" alt="Coach Nate Brooks demonstrating athletic rotational mechanics" loading="lazy" />
+              <span class="faculty-photo__badge">MSc • CSCS Director</span>
+            </div>
+            <div class="faculty-card__body">
+              <h3 class="faculty-card__name">Nate Brooks</h3>
+              <div class="faculty-card__role">Sports Science Lead</div>
+              <p class="faculty-card__bio">Oversees Sportivo OS force-plate jump testing, youth growth-spurt load management, and recovery hydro-protocols.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 06 · THE SPACE TO GO BEYOND (Enhanced Stadium Environment)
+         ===================================================================== -->
+    <section class="about-environment" id="our-environment">
+      <div class="about-environment__bg" aria-hidden="true"></div>
+      <div class="about-environment__scrim" aria-hidden="true"></div>
+      <div class="container about-environment__inner">
+        <div class="reveal" style="text-align:center;max-width:820px;margin:0 auto 24px;">
+          <span class="eyebrow" style="justify-content:center;">06 · Our Environment</span>
+          <h2 class="about-environment__title">THE SPACE TO <span class="lime-word">GO BEYOND.</span></h2>
+          <p class="about-environment__sub">
+            <strong>ONE ACADEMY. ENDLESS POSSIBILITIES.</strong> Purpose-built floodlit turfs, Olympic lanes, and recovery labs designed to make every session feel like matchday.
+          </p>
+        </div>
+
+        <div class="env-badges-row reveal">
+          <span class="env-stat-pill"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:6px;" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>1,500 LUX LED FLOODLIGHTS</span>
+          <span class="env-stat-pill"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:6px;" aria-hidden="true"><path d="M2 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M2 17c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg>27°C OLYMPIC 50M POOL</span>
+          <span class="env-stat-pill"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:6px;" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>240FPS MOTION LAB</span>
+        </div>
+
+        <div class="env-cards reveal">
+          <div class="env-card">
+            <div class="env-card__tag">01 // INFRASTRUCTURE</div>
+            <h3 class="env-card__title">Modern Training Spaces</h3>
+            <p class="env-card__desc">FIFA Quality Pro turf, 50m 10-lane Olympic pool, FIBA maple dome, 400m Mondo track, and force-plate performance labs floodlit until 23:00.</p>
+          </div>
+          <div class="env-card">
+            <div class="env-card__tag">02 // MENTORSHIP</div>
+            <h3 class="env-card__title">Experienced Coaching</h3>
+            <p class="env-card__desc">85+ internationally licensed coaches and former national athletes committed to low coach-to-athlete ratios and positive mentorship.</p>
+          </div>
+          <div class="env-card">
+            <div class="env-card__tag">03 // ECOSYSTEM</div>
+            <h3 class="env-card__title">Multi-Sport Opportunities</h3>
+            <p class="env-card__desc">Seamless pathways across 12 sports — from Foundation 6–10 exploration to regional leagues, varsity scholarships, and pro combines.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 07 · SCIENCE-LED ADVANTAGE / PERFORMANCE OS (Midnight Blue)
+         ===================================================================== -->
+    <section class="section section--midnight" id="why-sportivo">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">07 · Training Methodology</span>
+            <h2 class="section-title">SCIENCE-LED <span class="lime-word">ADVANTAGE</span></h2>
+          </div>
+          <p class="section-subtitle">Select any of our five core pillars to inspect how Sportivo OS elevates athletic durability and speed.</p>
+        </div>
+
+        <div class="why-layout">
+          <div class="perf-os-card reveal">
+            <div class="perf-os__header"><span class="perf-os__code" id="perfCode">PILLAR 01 // CROSS-TRAINING</span><span class="perf-os__live">SPORTIVO OS</span></div>
+            <h3 class="perf-os__headline" id="perfTitle">MULTI-SPORT TRANSFER MATRIX</h3>
+            <p class="perf-os__copy" id="perfCopy">Training complementary movement patterns reduces overuse injuries by 41% while accelerating spatial reaction speed across team and racket arenas.</p>
+            <div class="telemetry-bars">
+              <div><div class="telemetry-bar__head"><span>Explosive Acceleration</span><strong id="bar1Val">94%</strong></div><div class="telemetry-bar__track"><div class="telemetry-bar__fill" id="bar1Fill" style="width:94%;"></div></div></div>
+              <div><div class="telemetry-bar__head"><span>Injury Resilience</span><strong id="bar2Val">91%</strong></div><div class="telemetry-bar__track"><div class="telemetry-bar__fill" id="bar2Fill" style="width:91%;"></div></div></div>
+              <div><div class="telemetry-bar__head"><span>Tactical Decision Speed</span><strong id="bar3Val">88%</strong></div><div class="telemetry-bar__track"><div class="telemetry-bar__fill" id="bar3Fill" style="width:88%;"></div></div></div>
+              <div><div class="telemetry-bar__head"><span>Recovery Readiness</span><strong id="bar4Val">92%</strong></div><div class="telemetry-bar__track"><div class="telemetry-bar__fill" id="bar4Fill" style="width:92%;"></div></div></div>
+            </div>
+          </div>
+
+          <div class="why-strips reveal">
+            <button class="why-strip is-active" type="button" data-pillar="0"><span class="why-strip__num">01</span><div><h3 class="why-strip__title">Cross-Sport Motor Transfer</h3><p class="why-strip__text">Combine primary discipline mastery with complementary agility and aquatic blocks.</p></div><span class="why-strip__arrow">→</span></button>
+            <button class="why-strip" type="button" data-pillar="1"><span class="why-strip__num">02</span><div><h3 class="why-strip__title">AI Motion &amp; Force-Plate Lab</h3><p class="why-strip__text">240fps biomechanical capture paired with dual force-plate jump profiling.</p></div><span class="why-strip__arrow">→</span></button>
+            <button class="why-strip" type="button" data-pillar="2"><span class="why-strip__num">03</span><div><h3 class="why-strip__title">International Licensed Faculty</h3><p class="why-strip__text">Learn from UEFA, FIBA, BWF, and ITF certified tacticians.</p></div><span class="why-strip__arrow">→</span></button>
+            <button class="why-strip" type="button" data-pillar="3"><span class="why-strip__num">04</span><div><h3 class="why-strip__title">Hydrotherapy &amp; Sports Nutrition</h3><p class="why-strip__text">Contrast plunge pools, compression lounge, and matchday fueling plans.</p></div><span class="why-strip__arrow">→</span></button>
+            <button class="why-strip" type="button" data-pillar="4"><span class="why-strip__num">05</span><div><h3 class="why-strip__title">Global Scouting &amp; Showcase Cups</h3><p class="why-strip__text">Direct pathway into regional leagues, university scholarships, and pro trials.</p></div><span class="why-strip__arrow">→</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 08 · INCLUSIVE. SAFE. ACCOUNTABLE — Reference Bento Layout
+         ===================================================================== -->
+    <section class="section section--ocean" id="community-impact">
+      <div class="container">
+        <div class="bento-impact reveal">
+          <!-- Left Photo & Electric Lime Stat Bento (Reference Bottom-Left) -->
+          <div class="bento-photos">
+            <div class="bento-photo-top">
+              <img src="assets/prog-elite.jpg" alt="Sportivo coaches and youth athletes collaborating on tactical board" loading="lazy" />
+            </div>
+            <div class="bento-lime-stat">
+              <div class="bento-lime-stat__icon">✓</div>
+              <div class="bento-lime-stat__val">$420K+</div>
+              <div class="bento-lime-stat__label">Annual Youth Scholarships Awarded</div>
+            </div>
+            <div class="bento-photo-side">
+              <img src="assets/prog-foundation.jpg" alt="Supportive Sportivo coach guiding Ages 6 to 10 foundation athletes" loading="lazy" />
+            </div>
+          </div>
+
+          <!-- Right Editorial Content + Rating & Accreditations Bento (Reference Bottom-Right) -->
+          <div>
+            <span class="eyebrow">08 · Community &amp; Safeguarding</span>
+            <h2 class="section-title" style="margin-bottom:14px;">INCLUSIVE. SAFE. <span class="lime-word">ACCOUNTABLE.</span></h2>
+            <p class="about-manifesto" style="margin-bottom:0;">
+              Belonging is built on trust. Every Sportivo coach completes international safeguarding verification, concussion &amp; first-aid certification, and age-appropriate load monitoring — while our Scholarship Fund opens doors for talented youth from every neighborhood.
+            </p>
+
+            <div class="bento-cta-row">
+              <button type="button" class="btn btn--lime" style="border-radius:999px;" data-open-booking>Apply For Aid &amp; Trial →</button>
+              <div class="bento-director-sig">
+                <img src="assets/mentor-brooks.jpg" alt="Nate Brooks" />
+                <div>
+                  <strong>Nate Brooks</strong>
+                  <span>Head of Safeguarding &amp; Science</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bento-bottom-row">
+              <div class="bento-rating-card">
+                <div style="color:var(--lime);letter-spacing:0.12em;">★★★★★</div>
+                <div class="bento-rating-card__score">4.9<span>/5.0</span></div>
+                <div style="font-size:0.84rem;color:var(--text-muted);">Parent &amp; Athlete Trust Score (1,400+ Families)</div>
+              </div>
+
+              <div class="bento-skills-card">
+                <div style="font-family:var(--font-display);font-weight:800;font-size:1.15rem;text-transform:uppercase;color:var(--text-primary);">Verified Accreditations</div>
+                <div class="bento-tags">
+                  <span class="bento-tag">UEFA Charter</span>
+                  <span class="bento-tag">ITF Gold</span>
+                  <span class="bento-tag">SafeSport</span>
+                  <span class="bento-tag">FIBA Youth</span>
+                  <span class="bento-tag">100% Vetted</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADDED FROM FACILITIES SHOWCASE: FULL COMFORT FOR MEMBERS + PERSONAL TRAINING BANNER -->
+    <section class="section section--midnight" id="about-member-comfort">
+      <div class="container">
+        <div class="section-header reveal" style="justify-content:center;text-align:center;">
+          <div>
+            <span class="eyebrow" style="justify-content:center;">09A · Complete Athlete Comfort</span>
+            <h2 class="section-title">FULL COMFORT FOR <span class="lime-word">MEMBERS.</span></h2>
+          </div>
+        </div>
+
+        <div class="comfort-hub">
+          <div class="comfort-col comfort-col--left">
+            <article class="comfort-perk reveal">
+              <div class="comfort-perk__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><line x1="12" y1="5" x2="12" y2="19"/></svg>
+              </div>
+              <div>
+                <h3 class="comfort-perk__title">Pro Show Courts</h3>
+                <p class="comfort-perk__desc">18 floodlit ITF acrylic, clay, and indoor domes available from 06:00 until 23:00 nightly.</p>
+              </div>
+            </article>
+            <article class="comfort-perk reveal" data-delay="1">
+              <div class="comfort-perk__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>
+              </div>
+              <div>
+                <h3 class="comfort-perk__title">Hybrid Training Grounds</h3>
+                <p class="comfort-perk__desc">Shock-absorbent turf lanes and speed-ladder corridors engineered for joint longevity.</p>
+              </div>
+            </article>
+            <article class="comfort-perk reveal" data-delay="2">
+              <div class="comfort-perk__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4h12v5a6 6 0 0 1-12 0V4z"/><path d="M12 15v5M8 20h8"/></svg>
+              </div>
+              <div>
+                <h3 class="comfort-perk__title">Club Matchplay Ladders</h3>
+                <p class="comfort-perk__desc">Weekly verified ranking scrimmages and seasonal open cups across every age group.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="comfort-center-stage reveal" data-delay="1">
+            <img src="assets/comfort-kit-showcase.jpg" alt="Sportivo carbon racket, electric lime balls and grip accessories in studio" loading="lazy" />
+            <span class="comfort-center-stage__badge">PRO ARENA EQUIPMENT HUB</span>
+          </div>
+
+          <div class="comfort-col comfort-col--right">
+            <article class="comfort-perk reveal">
+              <div class="comfort-perk__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 10h6M9 14h4"/></svg>
+              </div>
+              <div>
+                <h3 class="comfort-perk__title">Private Locker Suites</h3>
+                <p class="comfort-perk__desc">Smart RFID day lockers, recovery steam rooms, and dedicated hydration stations.</p>
+              </div>
+            </article>
+            <article class="comfort-perk reveal" data-delay="1">
+              <div class="comfort-perk__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg>
+              </div>
+              <div>
+                <h3 class="comfort-perk__title">Certified Coaches</h3>
+                <p class="comfort-perk__desc">ITF, UEFA, and Olympic-certified specialists delivering live video stroke diagnostics.</p>
+              </div>
+            </article>
+            <article class="comfort-perk reveal" data-delay="2">
+              <div class="comfort-perk__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/></svg>
+              </div>
+              <div>
+                <h3 class="comfort-perk__title">On-Site Gear &amp; String Lab</h3>
+                <p class="comfort-perk__desc">Same-day tension diagnostics, custom overgrips, and demo frames stocked courtside.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="free-training-banner" id="about-free-training">
+      <img class="free-training-banner__img" src="assets/sport-tennis.jpg" alt="Athlete striking glowing electric lime tennis ball under stadium floodlights" loading="lazy" />
+      <div class="free-training-banner__scrim"></div>
+      <div class="container">
+        <div class="free-training-banner__content reveal">
+          <span class="eyebrow">09B · 1-On-1 Evaluation</span>
+          <h2 class="free-training-banner__title">FREE PERSONAL <span>TRAINING.</span></h2>
+          <p class="free-training-banner__desc">
+            Step onto our championship courts for a complimentary 60-minute coach evaluation. Test your footwork speed, racket kinetics, and receive a custom Sportivo pathway blueprint.
+          </p>
+          <button type="button" class="btn btn--lime" data-open-booking>Book Free Session →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 09 · ADMISSIONS & PARENT FAQ (Midnight Blue Band)
+         ===================================================================== -->
+    <section class="section section--midnight" id="faq">
+      <div class="container">
+        <div class="faq-layout reveal">
+          <div>
+            <span class="eyebrow">09 · Admissions &amp; FAQ</span>
+            <h2 class="section-title" style="margin-bottom:16px;">COMMON <span class="lime-word">QUESTIONS</span></h2>
+            <p class="about-manifesto">
+              Everything families and adult competitors ask before stepping onto our turf for their complimentary trial session.
+            </p>
+            <button type="button" class="btn btn--lime" data-open-booking>Book Free 60-Min Trial →</button>
+          </div>
+
+          <div class="faq-list" id="faqList">
+            <div class="faq-item is-open">
+              <button class="faq-trigger" type="button" aria-expanded="true">
+                <span>Can my child try multiple sports before choosing one?</span>
+                <span class="faq-trigger__icon">+</span>
+              </button>
+              <div class="faq-panel">
+                Yes! Our Ages 6–10 Foundation program is built specifically around rotating 3 sports per term (e.g., Football, Swimming, and Tennis/Athletics) so young athletes build coordination and discover what they love naturally.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false">
+                <span>What happens during the complimentary 60-minute trial?</span>
+                <span class="faq-trigger__icon">+</span>
+              </button>
+              <div class="faq-panel">
+                Athletes complete a welcoming warm-up, baseline speed &amp; agility screening, and a sport-specific skills session with a licensed coach — followed by a placement recommendation for parents or adult players.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false">
+                <span>What are the coach-to-athlete ratios and safety protocols?</span>
+                <span class="faq-trigger__icon">+</span>
+              </button>
+              <div class="faq-panel">
+                We cap Foundation squads at 1:8, Development at 1:7, and Elite pods at 1:5. Every arena has certified first-aid staff, AED units, and sports physiotherapists on campus during all operating hours (05:30–23:00).
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false">
+                <span>Do you offer evening floodlit sessions for working adults?</span>
+                <span class="faq-trigger__icon">+</span>
+              </button>
+              <div class="faq-panel">
+                Yes — our Pro &amp; Adult Combine runs 18:30–23:00 under 1,500-lux stadium floodlights, including night leagues, boxing conditioning, Olympic pool lap blocks, and recovery lounge access.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       FOOTER (Identical 4-Column Structure to Home)
+       ======================================================================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" aria-label="SPORTIVO Footer Logo">
+            <span class="brand-logo__mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="34" height="34" fill="none">
+                <path d="M8 5H34L27 17H16L22 21L13 35H4L15 19H8L14 9H6L8 5Z" fill="#B8F51B"/>
+                <path d="M29 19L36 5H32L25 19H29Z" fill="#00C9E8"/>
+              </svg>
+            </span>
+            <span class="brand-logo__text-wrap">
+              <span class="brand-logo__wordmark">
+                <span class="brand-logo__sport">SPORT</span><span class="brand-logo__ivo">IVO</span>
+              </span>
+              <span class="brand-logo__tagline">PLAY • COMPETE • BELONG</span>
+            </span>
+          </a>
+          <p class="footer__about">
+            International multi-sport academy uniting 12 competitive disciplines, Olympic-standard arenas, and sports science under Midnight Blue and Electric Lime.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Explore Pages</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="teams.html">Team</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="facilities.html">Facilities</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Competitions</h4>
+          <ul class="footer__links">
+            <li><a href="tournaments.html">Tournaments</a></li>
+            <li><a href="rankings.html">Rankings</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="events.html">Events &amp; Matchday</a></li>
+            <li><a href="index.html#sport-challenge">Arena Challenge</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Support</h4>
+          <ul class="footer__links">
+            <li><a href="support.html">Support Desk</a></li>
+            <li><a href="faqs.html">FAQs</a></li>
+            <li><a href="academy-faqs.html">Academy FAQs</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Campus Hours &amp; Dispatch</h4>
+          <p style="font-size:0.9rem;color:#96BACD;margin-bottom:8px;">Mon – Sun: 05:30 – 23:00 (Floodlit Arenas)</p>
+          <p style="font-size:0.86rem;color:#88B0C5;">Get trial dates, tournament draws &amp; combine invites:</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="athlete@email.com" required aria-label="Email for newsletter" />
+            <button type="submit" class="btn btn--lime btn--sm">Join</button>
+          </form>
+          <div class="form-toast" id="newsletterToast" style="margin-top:10px;">Subscribed to Sportivo Matchday Dispatch!</div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 SPORTIVO International Multi-Sport Academy. All rights reserved.</span>
+        <span>Midnight Blue • Ocean Blue • Stadium Blue • Electric Lime • Electric Cyan</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOOKING MODAL -->
+  <div class="modal-backdrop" id="bookingModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="modal">
+      <button class="modal__close" id="closeBookingModal" type="button" aria-label="Close booking form">✕</button>
+      <span class="program-panel__tag">COMPLIMENTARY 60-MIN EVALUATION</span>
+      <h3 class="program-panel__title" id="bookingModalTitle" style="font-size:2rem;">BOOK TRIAL ASSESSMENT</h3>
+      <form class="modal__form" id="bookingForm">
+        <div class="form-field"><label for="athleteName">Athlete Full Name</label><input type="text" id="athleteName" required /></div>
+        <div class="form-field"><label for="athleteEmail">Parent / Athlete Email</label><input type="email" id="athleteEmail" required /></div>
+        <div class="form-field"><label for="athleteSport">Primary Sport Interest</label><select id="athleteSport"><option>Football</option><option>Cricket</option><option>Tennis</option><option>Basketball</option><option>Swimming</option><option>Athletics</option></select></div>
+        <button class="btn btn--lime" type="submit">Confirm Trial Request</button>
+        <div class="form-toast" id="bookingToast">Trial slot requested! Our Admissions Desk will send your stadium pass shortly.</div>
+      </form>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
