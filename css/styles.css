@@ -79,6 +79,8 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--nav-height) + 12px);
   font-size: 16px;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
@@ -87,7 +89,8 @@ body {
   line-height: 1.6;
   color: var(--text-primary);
   background-color: var(--bg-primary);
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
   -webkit-font-smoothing: antialiased;
   transition: background-color 0.35s ease, color 0.35s ease;
 }
@@ -107,7 +110,7 @@ ul { list-style: none; }
 .section {
   position: relative;
   padding: 88px 0;
-  overflow: hidden;
+  overflow-x: clip;
 }
 
 .section--midnight { background-color: var(--bg-primary); }
@@ -4376,17 +4379,26 @@ html[data-theme="light"] .story-card__badge { color: var(--stadium); }
   align-items: center;
   background: radial-gradient(ellipse 90% 80% at 75% 40%, #084E6B 0%, #06334A 42%, #041A2B 88%);
   color: #FFFFFF;
-  overflow: hidden;
+  overflow-x: clip;
   border-bottom: 1px solid rgba(0, 201, 232, 0.35);
+}
+
+.teams-hero--detail {
+  min-height: 76vh;
 }
 
 .teams-hero__grid {
   position: relative;
   z-index: 2;
   display: grid;
-  grid-template-columns: 1.02fr 0.98fr;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
   gap: 44px;
   align-items: center;
+}
+
+.teams-hero__grid > * {
+  min-width: 0;
+  max-width: 100%;
 }
 
 .teams-hero__collage {
@@ -4785,7 +4797,7 @@ html[data-theme="light"] .athlete-portrait-card__ach {
 
 .spotlight-split {
   display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   gap: 36px;
   align-items: center;
   padding: 32px;
@@ -4793,10 +4805,17 @@ html[data-theme="light"] .athlete-portrait-card__ach {
   background: var(--bg-card);
   border: 1px solid var(--border-strong);
   box-shadow: var(--shadow-card);
+  max-width: 100%;
+}
+
+.spotlight-split > * {
+  min-width: 0;
+  max-width: 100%;
 }
 
 .spotlight-photo {
   position: relative;
+  width: 100%;
   border-radius: var(--radius-md);
   overflow: hidden;
   aspect-ratio: 4 / 5;
@@ -4814,6 +4833,7 @@ html[data-theme="light"] .athlete-portrait-card__ach {
   position: absolute;
   left: 14px;
   bottom: 14px;
+  max-width: calc(100% - 28px);
   padding: 6px 12px;
   border-radius: var(--radius-sm);
   background: rgba(4, 26, 43, 0.92);
@@ -4824,6 +4844,8 @@ html[data-theme="light"] .athlete-portrait-card__ach {
   font-size: 0.88rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+  white-space: normal;
+  line-height: 1.25;
 }
 
 .spotlight-info h3 {
@@ -6350,9 +6372,14 @@ html[data-theme="light"] .roster-member-card__num {
 /* 07. Interactive Tournament Brackets & Standings */
 .bracket-layout {
   display: grid;
-  grid-template-columns: 1.35fr 0.65fr;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
   gap: 24px;
   align-items: start;
+}
+
+.bracket-layout > * {
+  min-width: 0;
+  max-width: 100%;
 }
 
 .bracket-board {
@@ -6361,6 +6388,8 @@ html[data-theme="light"] .roster-member-card__num {
   background: linear-gradient(160deg, #06334A 0%, #041A2B 100%);
   border: 1px solid rgba(0, 201, 232, 0.35);
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  max-width: 100%;
 }
 
 .bracket-tree {
@@ -9346,9 +9375,15 @@ html[data-theme="light"] .arena-spot-chip span { color: #3A5D72; }
 
 .quiz-arena-layout {
   display: grid;
-  grid-template-columns: 0.95fr 1.05fr;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
   gap: 28px;
   align-items: stretch;
+  max-width: 100%;
+}
+
+.quiz-arena-layout > * {
+  min-width: 0;
+  max-width: 100%;
 }
 
 .quiz-console {
@@ -9361,6 +9396,8 @@ html[data-theme="light"] .arena-spot-chip span { color: #3A5D72; }
   flex-direction: column;
   justify-content: space-between;
   gap: 18px;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .quiz-score-bar {
@@ -9490,6 +9527,9 @@ html[data-theme="light"] .quiz-feedback {
 
 .quiz-stage {
   position: relative;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
   border-radius: var(--radius-lg);
   overflow: hidden;
   background: radial-gradient(circle at 50% 30%, #084E6B 0%, #041A2B 86%);
@@ -9506,20 +9546,27 @@ html[data-theme="light"] .quiz-feedback {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
   z-index: 3;
 }
 
 .quiz-stage__svg-wrap {
   position: relative;
+  width: 100%;
+  min-width: 0;
   flex: 1;
   display: grid;
   place-items: center;
   margin: 8px 0;
+  overflow: hidden;
 }
 
 .quiz-stage__svg {
   width: 100%;
+  height: auto;
   max-height: 255px;
+  display: block;
   overflow: visible;
 }
 
@@ -9674,6 +9721,72 @@ html[data-theme="light"] .quiz-feedback {
   22% { opacity: 1; transform: translate(-50%, -50%) scale(1.08); }
   78% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
   100% { opacity: 0; transform: translate(-50%, -62%) scale(0.95); }
+}
+
+@media (max-width: 900px) {
+  .quiz-arena-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .quiz-stage {
+    min-height: 300px;
+  }
+  .teams-hero--detail {
+    min-height: auto;
+    padding: calc(var(--nav-height) + 34px) 0 44px;
+  }
+}
+
+@media (max-width: 640px) {
+  .quiz-sport-tabs {
+    gap: 8px;
+  }
+  .quiz-tab-btn {
+    padding: 8px 14px;
+    font-size: 0.84rem;
+  }
+  .quiz-console {
+    padding: 18px 16px;
+  }
+  .quiz-options-grid {
+    grid-template-columns: 1fr;
+  }
+  .quiz-feedback {
+    flex-wrap: wrap;
+  }
+  .quiz-stage {
+    padding: 16px;
+    min-height: 265px;
+  }
+  .quiz-stage__svg {
+    max-height: 210px;
+  }
+  .quiz-goal-banner {
+    font-size: 1.15rem;
+    padding: 8px 18px;
+  }
+  .about-hero__crumb {
+    flex-wrap: wrap;
+  }
+  .about-hero__title {
+    font-size: clamp(2.15rem, 9.2vw, 3.2rem);
+    overflow-wrap: break-word;
+  }
+  .spotlight-split {
+    padding: 20px 16px;
+    gap: 22px;
+  }
+  .detail-sidebar-card {
+    padding: 20px 16px;
+  }
+  .detail-sidebar-card .btn {
+    white-space: normal;
+    text-align: center;
+    height: auto;
+  }
+  .bracket-board {
+    padding: 14px;
+  }
 }
 
 /* ==========================================================================

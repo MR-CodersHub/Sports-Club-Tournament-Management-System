@@ -100,9 +100,18 @@ document.addEventListener('DOMContentLoaded', () => {
           }
         });
       },
-      { threshold: 0.1 }
+      { threshold: 0.02 }
     );
-    revealEls.forEach((el) => revealObserver.observe(el));
+    const vh = window.innerHeight || 900;
+    revealEls.forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < vh && rect.bottom > 0) {
+        el.classList.add('is-visible');
+        el.querySelectorAll('.count-up').forEach(animateCounter);
+      } else {
+        revealObserver.observe(el);
+      }
+    });
   } else {
     revealEls.forEach((el) => el.classList.add('is-visible'));
     countEls.forEach((el) => (el.textContent = el.dataset.target || el.textContent));
@@ -2355,6 +2364,10 @@ document.addEventListener('DOMContentLoaded', () => {
       if (tdImg) {
         tdImg.src = ev.img;
         tdImg.alt = ev.title;
+      }
+      const tdHeroBg = document.getElementById('tdHeroBg');
+      if (tdHeroBg) {
+        tdHeroBg.style.backgroundImage = `url('${ev.img}')`;
       }
       const bulletsEl = document.getElementById('tdEventBullets');
       if (bulletsEl) {
