@@ -3314,4 +3314,592 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
   });
+
+  /* ------------------------------------------------------------------------
+     24. LIVE SPORTS ARENA — "THE GAME NEVER STOPS." (SIMULATED DEMO STAGE)
+     ------------------------------------------------------------------------ */
+  const liveArena = document.getElementById('live-arena');
+  if (liveArena) {
+    const arenaData = {
+      football: {
+        bg: 'assets/sport-football.jpg',
+        venue: 'Arena A FIFA Hybrid Turf • Inter-Academy Cup (Sample)',
+        period: '2ND HALF • FLOODLIT STADIUM (DEMO)',
+        teamA: 'SPORTIVO UNITED',
+        crestA: 'SPU',
+        scoreA: 3,
+        teamB: 'METRO TITANS',
+        crestB: 'MTT',
+        scoreB: 2,
+        step: 1,
+        pad2: true,
+        clockSeconds: 74 * 60 + 12,
+        clockDir: 1,
+        clockPrefix: '',
+        stats: [
+          { lbl: 'Possession Share', num: 62, suffix: '%', pct: 62 },
+          { lbl: 'Shots On Target', num: 11, suffix: '', pct: 74 },
+          { lbl: 'High-Speed Sprints', num: 108, suffix: ' km', pct: 82 }
+        ],
+        timeline: [
+          { time: '18\'', title: 'Through-Ball Assist', meta: 'Sportivo Midfield Press (Demo)' },
+          { time: '41\'', title: 'Top-Corner Strike', meta: 'Sportivo United 2 – 1 (Demo)' },
+          { time: '63\'', title: 'Keeper Reflex Save', meta: 'Clean Diving Stop (Demo)' },
+          { time: '74\'', title: 'Header Goal Winner', meta: 'Sportivo United 3 – 2 (Demo)' }
+        ]
+      },
+      basketball: {
+        bg: 'assets/sport-basketball.jpg',
+        venue: 'Arena C FIBA Hardwood • Varsity Conference (Sample)',
+        period: '4TH QUARTER • CLUTCH TIME (DEMO)',
+        teamA: 'VARSITY FIVE',
+        crestA: 'VAR',
+        scoreA: 84,
+        teamB: 'HARBOR BLAZERS',
+        crestB: 'HBL',
+        scoreB: 79,
+        step: 3,
+        pad2: false,
+        clockSeconds: 3 * 60 + 45,
+        clockDir: -1,
+        clockPrefix: 'Q4 • ',
+        stats: [
+          { lbl: 'Field Goal Efficiency', num: 54, suffix: '%', pct: 54 },
+          { lbl: 'Team Rebounds', num: 39, suffix: '', pct: 78 },
+          { lbl: 'Fast-Break Points', num: 24, suffix: ' PTS', pct: 68 }
+        ],
+        timeline: [
+          { time: 'Q1 • 07:14', title: 'Corner Three Swish', meta: 'Varsity Five Opening Run (Demo)' },
+          { time: 'Q2 • 04:02', title: 'Chase-Down Block', meta: 'Paint Transition Stop (Demo)' },
+          { time: 'Q3 • 01:48', title: 'Alley-Oop Dunk', meta: 'Arena Momentum Swing (Demo)' },
+          { time: 'Q4 • 03:45', title: 'Step-Back Clutch 3', meta: 'Lead Extended To 5 (Demo)' }
+        ]
+      },
+      cricket: {
+        bg: 'assets/sport-cricket.jpg',
+        venue: 'Main Stadium Turf Oval • T20 Premier Cup (Sample)',
+        period: '2ND INNINGS • DEATH OVERS (DEMO)',
+        teamA: 'EAGLES CRICKET XI',
+        crestA: 'EAG',
+        scoreA: 184,
+        teamB: 'STRIKERS XI',
+        crestB: 'STR',
+        scoreB: 172,
+        step: 6,
+        pad2: false,
+        clockSeconds: 18 * 60 + 40,
+        clockDir: 1,
+        clockPrefix: 'OV 18.4 • ',
+        stats: [
+          { lbl: 'Current Run Rate', num: 9, suffix: '.85 RR', pct: 84 },
+          { lbl: 'Total Boundaries', num: 22, suffix: '', pct: 76 },
+          { lbl: 'Yorker Accuracy', num: 88, suffix: '%', pct: 88 }
+        ],
+        timeline: [
+          { time: 'OV 04.2', title: 'Powerplay 58 Runs', meta: 'Unbeaten Opening Stand (Demo)' },
+          { time: 'OV 11.5', title: 'In-Swinging Bowled', meta: 'Middle-Over Breakthrough (Demo)' },
+          { time: 'OV 16.1', title: '92m Stadium Maximum', meta: 'Cleared Long-On Boundary (Demo)' },
+          { time: 'OV 18.4', title: '12 Needed Off 8 Balls', meta: 'Death Overs Climax (Demo)' }
+        ]
+      },
+      athletics: {
+        bg: 'assets/sport-athletics.jpg',
+        venue: '400m Mondo Track • Night Sprint Combine (Sample)',
+        period: 'MEN 4X100M RELAY • FINAL HEAT (DEMO)',
+        teamA: 'TRACK CLUB A',
+        crestA: 'TCA',
+        scoreA: 39,
+        teamB: 'VELOCITY LANE 4',
+        crestB: 'VL4',
+        scoreB: 38,
+        step: 1,
+        pad2: true,
+        clockSeconds: 39,
+        clockDir: 1,
+        clockPrefix: 'HEAT 02 • ',
+        stats: [
+          { lbl: 'Peak Top Velocity', num: 36, suffix: '.4 km/h', pct: 91 },
+          { lbl: 'Block Reaction', num: 132, suffix: ' ms', pct: 86 },
+          { lbl: 'Baton Exchange', num: 97, suffix: '%', pct: 97 }
+        ],
+        timeline: [
+          { time: 'LEG 01', title: '0.132s Block Launch', meta: 'Clean Curve Acceleration (Demo)' },
+          { time: 'LEG 02', title: 'Backstraight Surge', meta: '36.4 km/h Peak Velocity (Demo)' },
+          { time: 'LEG 03', title: 'Flawless Blind Handoff', meta: 'Lane 4 Anchor Lead (Demo)' },
+          { time: 'FINISH', title: 'Laser Gate Photo-Finish', meta: 'Sub-40s Relay Target (Demo)' }
+        ]
+      },
+      volleyball: {
+        bg: 'assets/sport-volleyball.jpg',
+        venue: 'Arena D Indoor Court • Championship Set (Sample)',
+        period: 'SET 04 • MATCH POINT DRIVE (DEMO)',
+        teamA: 'NET SPIKERS',
+        crestA: 'NSP',
+        scoreA: 22,
+        teamB: 'METRO CREST',
+        crestB: 'MTC',
+        scoreB: 20,
+        step: 1,
+        pad2: true,
+        clockSeconds: 58 * 60 + 18,
+        clockDir: 1,
+        clockPrefix: 'SET 4 • ',
+        stats: [
+          { lbl: 'Attack Efficiency', num: 61, suffix: '%', pct: 61 },
+          { lbl: 'Net Kill Blocks', num: 11, suffix: '', pct: 73 },
+          { lbl: 'Jump Service Aces', num: 7, suffix: '', pct: 65 }
+        ],
+        timeline: [
+          { time: 'SET 1', title: '25 – 22 Opening Set', meta: 'Double-Block Momentum (Demo)' },
+          { time: 'SET 2', title: 'Back-Row Pipe Kill', meta: 'Tie At One Set Apiece (Demo)' },
+          { time: 'SET 3', title: 'Triple Ace Streak', meta: '112 km/h Topspin Serve (Demo)' },
+          { time: 'SET 4', title: '22 – 20 Late Break', meta: 'Two Points From Match (Demo)' }
+        ]
+      }
+    };
+
+    const arenaBgPhoto = document.getElementById('arenaBgPhoto');
+    const arenaConsole = document.getElementById('arenaConsole');
+    const arenaVenueLabel = document.getElementById('arenaVenueLabel');
+    const arenaPeriodLabel = document.getElementById('arenaPeriodLabel');
+    const arenaClockEl = document.getElementById('arenaClock');
+    const arenaTeamA = document.getElementById('arenaTeamA');
+    const arenaTeamB = document.getElementById('arenaTeamB');
+    const arenaCrestA = document.getElementById('arenaCrestA');
+    const arenaCrestB = document.getElementById('arenaCrestB');
+    const arenaScoreA = document.getElementById('arenaScoreA');
+    const arenaScoreB = document.getElementById('arenaScoreB');
+    const arenaTimelineTrack = document.getElementById('arenaTimelineTrack');
+    const arenaPulseBtn = document.getElementById('arenaPulseBtn');
+    const arenaTabs = document.querySelectorAll('#arenaSportTabs [data-arena-sport]');
+
+    let activeArenaSport = 'football';
+    let currentClockSec = arenaData.football.clockSeconds;
+    let currentScoreA = arenaData.football.scoreA;
+    let currentScoreB = arenaData.football.scoreB;
+
+    const formatClock = (sec, prefix) => {
+      const safe = Math.max(0, sec);
+      const mins = Math.floor(safe / 60);
+      const rem = safe % 60;
+      return `${prefix}${String(mins).padStart(2, '0')}:${String(rem).padStart(2, '0')}`;
+    };
+
+    const animateArenaNumber = (el, targetVal, suffix = '', pad2 = false) => {
+      if (!el) return;
+      const startTime = performance.now();
+      const duration = 520;
+      const tick = (now) => {
+        const p = Math.min((now - startTime) / duration, 1);
+        const eased = 1 - Math.pow(1 - p, 3);
+        const cur = Math.round(eased * targetVal);
+        el.textContent = (pad2 ? String(cur).padStart(2, '0') : String(cur)) + suffix;
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    };
+
+    const renderArenaSport = (sportKey) => {
+      const d = arenaData[sportKey] || arenaData.football;
+      activeArenaSport = sportKey;
+      currentClockSec = d.clockSeconds;
+      currentScoreA = d.scoreA;
+      currentScoreB = d.scoreB;
+      liveArena.setAttribute('data-arena-theme', sportKey);
+
+      if (arenaBgPhoto) {
+        arenaBgPhoto.classList.add('is-fading');
+        window.setTimeout(() => {
+          arenaBgPhoto.src = d.bg;
+          arenaBgPhoto.classList.remove('is-fading');
+        }, 160);
+      }
+
+      if (arenaConsole) {
+        arenaConsole.classList.remove('is-switching');
+        void arenaConsole.offsetWidth;
+        arenaConsole.classList.add('is-switching');
+      }
+
+      if (arenaVenueLabel) arenaVenueLabel.textContent = d.venue;
+      if (arenaPeriodLabel) arenaPeriodLabel.textContent = d.period;
+      if (arenaTeamA) arenaTeamA.textContent = d.teamA;
+      if (arenaTeamB) arenaTeamB.textContent = d.teamB;
+      if (arenaCrestA) arenaCrestA.textContent = d.crestA;
+      if (arenaCrestB) arenaCrestB.textContent = d.crestB;
+      if (arenaClockEl) arenaClockEl.textContent = formatClock(currentClockSec, d.clockPrefix);
+
+      animateArenaNumber(arenaScoreA, currentScoreA, '', d.pad2);
+      animateArenaNumber(arenaScoreB, currentScoreB, '', d.pad2);
+
+      d.stats.forEach((st, idx) => {
+        const lblEl = document.getElementById(`arenaStat${idx + 1}Lbl`);
+        const valEl = document.getElementById(`arenaStat${idx + 1}Val`);
+        const fillEl = document.getElementById(`arenaStat${idx + 1}Fill`);
+        if (lblEl) lblEl.textContent = st.lbl;
+        if (fillEl) {
+          fillEl.style.width = '0%';
+          requestAnimationFrame(() => {
+            fillEl.style.width = `${st.pct}%`;
+          });
+        }
+        animateArenaNumber(valEl, st.num, st.suffix, false);
+      });
+
+      if (arenaTimelineTrack) {
+        arenaTimelineTrack.innerHTML = d.timeline.map((ev) => `
+          <article class="arena-event-node">
+            <span class="arena-event-node__time">${ev.time}</span>
+            <h4 class="arena-event-node__title">${ev.title}</h4>
+            <p class="arena-event-node__meta">${ev.meta}</p>
+          </article>
+        `).join('');
+      }
+    };
+
+    arenaTabs.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        arenaTabs.forEach((t) => {
+          t.classList.remove('is-active');
+          t.setAttribute('aria-selected', 'false');
+        });
+        btn.classList.add('is-active');
+        btn.setAttribute('aria-selected', 'true');
+        const key = btn.getAttribute('data-arena-sport') || 'football';
+        renderArenaSport(key);
+      });
+    });
+
+    arenaPulseBtn?.addEventListener('click', () => {
+      const d = arenaData[activeArenaSport] || arenaData.football;
+      currentScoreA += d.step;
+      if (arenaScoreA) {
+        arenaScoreA.textContent = d.pad2 ? String(currentScoreA).padStart(2, '0') : String(currentScoreA);
+        arenaScoreA.classList.remove('is-bump');
+        void arenaScoreA.offsetWidth;
+        arenaScoreA.classList.add('is-bump');
+        window.setTimeout(() => arenaScoreA.classList.remove('is-bump'), 350);
+      }
+    });
+
+    window.setInterval(() => {
+      const d = arenaData[activeArenaSport] || arenaData.football;
+      currentClockSec = Math.max(0, currentClockSec + d.clockDir);
+      if (arenaClockEl) arenaClockEl.textContent = formatClock(currentClockSec, d.clockPrefix);
+    }, 1000);
+
+    if ('IntersectionObserver' in window) {
+      const arenaLightObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            liveArena.classList.add('is-lit');
+            renderArenaSport(activeArenaSport);
+            arenaLightObserver.unobserve(liveArena);
+          }
+        });
+      }, { threshold: 0.12 });
+      arenaLightObserver.observe(liveArena);
+    } else {
+      liveArena.classList.add('is-lit');
+      renderArenaSport(activeArenaSport);
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     25. ABOUT PAGE — THE EVOLUTION OF AN ATHLETE (SCROLL & CLICK STAGE)
+     ------------------------------------------------------------------------ */
+  const evoSection = document.getElementById('athlete-evolution');
+  if (evoSection) {
+    const evoStages = [
+      {
+        num: '01',
+        badge: 'STAGE 01 • DISCOVER',
+        title: 'Discover Sporting Potential',
+        desc: 'A beginner explores 12 disciplines in a welcoming environment to uncover natural passion.',
+        img: 'assets/prog-foundation.jpg',
+        alt: 'Beginner athlete discovering multi-sport potential at Sportivo',
+        pct: '12.5%'
+      },
+      {
+        num: '02',
+        badge: 'STAGE 02 • TRAIN',
+        title: 'Structured Coaching & Discipline',
+        desc: 'Focused technical coaching, sprint gates, and purposeful practice transform potential into skill.',
+        img: 'assets/prog-elite.jpg',
+        alt: 'Athlete training with timing gates and coach telemetry',
+        pct: '37.5%'
+      },
+      {
+        num: '03',
+        badge: 'STAGE 03 • COMPETE',
+        title: 'Enter Tournaments & Face Challenges',
+        desc: 'Matchday competition under stadium floodlights teaches composure, resilience, and team belief.',
+        img: 'assets/sport-football.jpg',
+        alt: 'Athlete competing under floodlit stadium match pressure',
+        pct: '62.5%'
+      },
+      {
+        num: '04',
+        badge: 'STAGE 04 • ACHIEVE',
+        title: 'Celebrate Sporting Milestones',
+        desc: 'Personal bests, tournament medals, and lifelong confidence built alongside a proud community.',
+        img: 'assets/membership-trophy.jpg',
+        alt: 'Championship achievement celebrated at Sportivo arena',
+        pct: '87.5%'
+      }
+    ];
+
+    const evoPhotoFrame = document.getElementById('evoPhotoFrame');
+    const evoMainImg = document.getElementById('evoMainImg');
+    const evoBigNum = document.getElementById('evoBigNum');
+    const evoStageBadge = document.getElementById('evoStageBadge');
+    const evoStageTitle = document.getElementById('evoStageTitle');
+    const evoStageCaption = document.getElementById('evoStageCaption');
+    const evoProgressFill = document.getElementById('evoProgressFill');
+    const evoRunnerPin = document.getElementById('evoRunnerPin');
+    const evoPrevBtn = document.getElementById('evoPrevBtn');
+    const evoNextBtn = document.getElementById('evoNextBtn');
+    const evoStepTriggers = evoSection.querySelectorAll('[data-evo-step]');
+
+    let currentEvoIdx = 0;
+    let manualLockUntil = 0;
+
+    const setEvoStage = (idx) => {
+      const targetIdx = (idx + evoStages.length) % evoStages.length;
+      if (targetIdx === currentEvoIdx && evoBigNum?.textContent === evoStages[targetIdx].num) return;
+      currentEvoIdx = targetIdx;
+      const st = evoStages[targetIdx];
+
+      if (evoPhotoFrame) {
+        evoPhotoFrame.classList.add('is-switching');
+        window.setTimeout(() => {
+          if (evoMainImg) {
+            evoMainImg.src = st.img;
+            evoMainImg.alt = st.alt;
+          }
+          if (evoBigNum) evoBigNum.textContent = st.num;
+          if (evoStageBadge) evoStageBadge.textContent = st.badge;
+          if (evoStageTitle) evoStageTitle.textContent = st.title;
+          if (evoStageCaption) evoStageCaption.textContent = st.desc;
+          evoPhotoFrame.classList.remove('is-switching');
+        }, 160);
+      }
+
+      if (evoProgressFill) evoProgressFill.style.width = st.pct;
+      if (evoRunnerPin) evoRunnerPin.style.left = st.pct;
+
+      evoStepTriggers.forEach((btn) => {
+        const isCurrent = Number(btn.getAttribute('data-evo-step')) === targetIdx;
+        btn.classList.toggle('is-active', isCurrent);
+      });
+    };
+
+    evoStepTriggers.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        manualLockUntil = Date.now() + 2400;
+        setEvoStage(Number(btn.getAttribute('data-evo-step') || 0));
+      });
+    });
+
+    evoPrevBtn?.addEventListener('click', () => {
+      manualLockUntil = Date.now() + 2400;
+      setEvoStage(currentEvoIdx - 1);
+    });
+
+    evoNextBtn?.addEventListener('click', () => {
+      manualLockUntil = Date.now() + 2400;
+      setEvoStage(currentEvoIdx + 1);
+    });
+
+    // Scroll-triggered stage progression as user scrolls across #athlete-evolution
+    window.addEventListener('scroll', () => {
+      if (Date.now() < manualLockUntil) return;
+      const rect = evoSection.getBoundingClientRect();
+      const vh = window.innerHeight || 900;
+      if (rect.bottom < 0 || rect.top > vh) return;
+      const ratio = Math.min(0.99, Math.max(0, (vh * 0.65 - rect.top) / (rect.height + vh * 0.15)));
+      const scrollIdx = Math.min(3, Math.floor(ratio * 4));
+      if (scrollIdx !== currentEvoIdx) {
+        setEvoStage(scrollIdx);
+      }
+    }, { passive: true });
+  }
+
+  /* ------------------------------------------------------------------------
+     26. PROGRAMS PAGE — CHOOSE YOUR ARENA (INTERACTIVE SPORTS UNIVERSE)
+     ------------------------------------------------------------------------ */
+  const uniSection = document.getElementById('choose-arena');
+  if (uniSection) {
+    const uniCatalog = {
+      football: {
+        img: 'assets/sport-football.jpg',
+        alt: 'Football athletes training under stadium floodlights',
+        tag: 'ARENA 01 • HYBRID TURF STADIUM',
+        level: 'Foundation to Elite U19',
+        program: 'UEFA Tactical & Speed Lab',
+        skill: 'First Touch, Pressing & Sprints',
+        href: 'sport-detail.html?sport=football'
+      },
+      basketball: {
+        img: 'assets/sport-basketball.jpg',
+        alt: 'Basketball player driving inside FIBA hardwood court',
+        tag: 'ARENA 02 • FIBA MAPLE HARDWOOD',
+        level: 'Ages 8–21 & Varsity Squads',
+        program: 'Shot-Arc & Vertical Combine',
+        skill: 'Court Vision, Spacing & Defense',
+        href: 'sport-detail.html?sport=basketball'
+      },
+      cricket: {
+        img: 'assets/sport-cricket.jpg',
+        alt: 'Cricketer executing lofted shot on floodlit turf pitch',
+        tag: 'ARENA 03 • TURF OVAL & PACE NETS',
+        level: 'Junior Colts to Senior XI',
+        program: 'Biomechanical Batting & Spin',
+        skill: 'Timing, Yorkers & Agility',
+        href: 'sport-detail.html?sport=cricket'
+      },
+      athletics: {
+        img: 'assets/sport-athletics.jpg',
+        alt: 'Track sprinter surging across 400m Mondo oval',
+        tag: 'ARENA 04 • 400M MONDO SPRINT OVAL',
+        level: 'Youth Track to National Heat',
+        program: 'Laser Timing & Stride Mechanics',
+        skill: 'Block Start, Top Speed & Relays',
+        href: 'sport-detail.html?sport=athletics'
+      }
+    };
+
+    const uniBackdrop = document.getElementById('uniBackdrop');
+    const uniVisualFrame = document.getElementById('uniVisualFrame');
+    const uniMainImg = document.getElementById('uniMainImg');
+    const uniVisualTag = document.getElementById('uniVisualTag');
+    const uniInfoPanel = document.getElementById('uniInfoPanel');
+    const uniLevel = document.getElementById('uniLevel');
+    const uniProgram = document.getElementById('uniProgram');
+    const uniSkill = document.getElementById('uniSkill');
+    const uniLink = document.getElementById('uniLink');
+    const uniBtns = uniSection.querySelectorAll('.universe-sport-btn[data-universe]');
+
+    let activeUniKey = 'football';
+    if (uniBackdrop) {
+      uniBackdrop.style.backgroundImage = `url('${uniCatalog.football.img}')`;
+    }
+
+    const selectUniverseSport = (key) => {
+      if (!uniCatalog[key] || key === activeUniKey) return;
+      activeUniKey = key;
+      const d = uniCatalog[key];
+      uniSection.setAttribute('data-universe-sport', key);
+
+      uniBtns.forEach((b) => {
+        b.classList.toggle('is-active', b.getAttribute('data-universe') === key);
+      });
+
+      if (uniBackdrop) {
+        uniBackdrop.style.backgroundImage = `url('${d.img}')`;
+      }
+
+      uniVisualFrame?.classList.add('is-morphing');
+      uniInfoPanel?.classList.add('is-morphing');
+
+      window.setTimeout(() => {
+        if (uniMainImg) {
+          uniMainImg.src = d.img;
+          uniMainImg.alt = d.alt;
+        }
+        if (uniVisualTag) uniVisualTag.textContent = d.tag;
+        if (uniLevel) uniLevel.textContent = d.level;
+        if (uniProgram) uniProgram.textContent = d.program;
+        if (uniSkill) uniSkill.textContent = d.skill;
+        if (uniLink) uniLink.href = d.href;
+
+        uniVisualFrame?.classList.remove('is-morphing');
+        uniInfoPanel?.classList.remove('is-morphing');
+      }, 160);
+    };
+
+    uniBtns.forEach((btn) => {
+      const key = btn.getAttribute('data-universe');
+      if (!key) return;
+      btn.addEventListener('mouseenter', () => selectUniverseSport(key));
+      btn.addEventListener('focus', () => selectUniverseSport(key));
+      btn.addEventListener('click', () => selectUniverseSport(key));
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     27. UNIVERSAL FRAMER-MOTION STYLE SECTION CHOREOGRAPHY & SCROLL RAIL
+     ------------------------------------------------------------------------ */
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const scrollRail = document.createElement('div');
+  scrollRail.className = 'scroll-motion-rail';
+  scrollRail.setAttribute('aria-hidden', 'true');
+  const scrollRailBar = document.createElement('div');
+  scrollRailBar.className = 'scroll-motion-rail__bar';
+  scrollRail.appendChild(scrollRailBar);
+  document.body.prepend(scrollRail);
+
+  const updateScrollProgressBar = () => {
+    const doc = document.documentElement;
+    const maxScroll = Math.max(1, doc.scrollHeight - window.innerHeight);
+    const pct = Math.min(100, Math.max(0, (window.scrollY / maxScroll) * 100));
+    scrollRailBar.style.width = `${pct.toFixed(1)}%`;
+  };
+  window.addEventListener('scroll', updateScrollProgressBar, { passive: true });
+  updateScrollProgressBar();
+
+  const staggerContainersSelector = [
+    '.sports-grid',
+    '.facilities-mosaic',
+    '.squads-row',
+    '.athletes-strip',
+    '.pathway-rail',
+    '.teams-roster-grid',
+    '.athlete-gallery',
+    '.coaches-grid',
+    '.tour-upcoming-grid',
+    '.tour-categories-grid',
+    '.records-grid',
+    '.hof-grid',
+    '.mem-benefits-grid',
+    '.departments-grid',
+    '.legal-grid',
+    '.dash-kpis',
+    '.philosophy-grid',
+    '.timeline-grid'
+  ].join(', ');
+
+  const allSections = document.querySelectorAll('main > section, .admin-content > section');
+  if (allSections.length && !prefersReducedMotion) {
+    const vhNow = window.innerHeight || 900;
+    const sectionObserver = 'IntersectionObserver' in window
+      ? new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.remove('motion-pending');
+            entry.target.classList.add('motion-in');
+            sectionObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.04, rootMargin: '0px 0px -24px 0px' })
+      : null;
+
+    allSections.forEach((sec, secIdx) => {
+      sec.classList.add('motion-section');
+      sec.querySelectorAll(staggerContainersSelector).forEach((grid) => {
+        Array.from(grid.children).forEach((child, idx) => {
+          child.classList.add('motion-stagger');
+          child.style.setProperty('--stagger-i', String(Math.min(idx, 7)));
+        });
+      });
+
+      const rect = sec.getBoundingClientRect();
+      if (secIdx === 0 || rect.top < vhNow * 0.92 || !sectionObserver) {
+        sec.classList.add('motion-in');
+      } else {
+        sec.classList.add('motion-pending');
+        sectionObserver.observe(sec);
+      }
+    });
+  }
 });

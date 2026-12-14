@@ -166,6 +166,127 @@
     </section>
 
     <!-- =====================================================================
+         SECTION 01B · THE EVOLUTION OF AN ATHLETE ("MORE THAN ATHLETES.")
+         ===================================================================== -->
+    <section class="evolution-section" id="athlete-evolution">
+      <div class="container">
+        <div class="evolution-header reveal">
+          <div>
+            <span class="eyebrow">More Than Athletes. We Build Legacies.</span>
+            <h2 class="section-title">
+              EVERY CHAMPION HAS A BEGINNING.<br />
+              WE HELP SHAPE <span class="lime-word">WHAT COMES NEXT.</span>
+            </h2>
+          </div>
+          <p class="section-subtitle">
+            At Sportivo, we believe greatness isn&rsquo;t born overnight. Through structured training, team development and competitive opportunities, we help athletes discover their potential and build their sporting future.
+          </p>
+        </div>
+
+        <!-- Continuous Animated Scroll-Triggered Track + Live Visual Transformation -->
+        <div class="evolution-stage reveal" id="evoStageWrap">
+          <div class="evolution-visual-split">
+            <!-- Full-Color Athlete Transformation Visual Frame -->
+            <div class="evolution-photo-frame" id="evoPhotoFrame">
+              <img id="evoMainImg" src="assets/prog-foundation.jpg" alt="Beginner athlete discovering multi-sport potential at Sportivo" />
+              <div class="evolution-photo-frame__scrim" aria-hidden="true"></div>
+              <div class="evolution-photo-frame__num" id="evoBigNum">01</div>
+              <div class="evolution-photo-frame__meta">
+                <div>
+                  <span class="evolution-stage-badge" id="evoStageBadge">STAGE 01 • DISCOVER</span>
+                  <h3 class="evolution-stage-title" id="evoStageTitle">Discover Sporting Potential</h3>
+                  <p class="evolution-stage-desc" id="evoStageCaption">A beginner explores 12 disciplines in a welcoming environment to uncover natural passion.</p>
+                </div>
+                <div class="evolution-nav-btns">
+                  <button type="button" class="circle-btn" id="evoPrevBtn" aria-label="Previous evolution stage">←</button>
+                  <button type="button" class="circle-btn" id="evoNextBtn" aria-label="Next evolution stage">→</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Vertical / Step Breakdown Summary -->
+            <div class="evolution-summary-col">
+              <div class="evolution-journey-pill">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                <span>The Evolution of an Athlete • Scroll or Select Stage</span>
+              </div>
+
+              <div class="evolution-step-list" id="evoStepList">
+                <button type="button" class="evolution-step-card is-active" data-evo-step="0">
+                  <div class="evolution-step-card__thumb">
+                    <img src="assets/prog-foundation.jpg" alt="Stage 01 Discover" loading="lazy" />
+                  </div>
+                  <div class="evolution-step-card__body">
+                    <div class="evolution-step-card__head">
+                      <span class="evolution-step-num">01</span>
+                      <h4>DISCOVER</h4>
+                    </div>
+                    <p>A beginner discovers their sporting potential across welcoming arenas.</p>
+                  </div>
+                </button>
+
+                <button type="button" class="evolution-step-card" data-evo-step="1">
+                  <div class="evolution-step-card__thumb">
+                    <img src="assets/prog-elite.jpg" alt="Stage 02 Train" loading="lazy" />
+                  </div>
+                  <div class="evolution-step-card__body">
+                    <div class="evolution-step-card__head">
+                      <span class="evolution-step-num">02</span>
+                      <h4>TRAIN</h4>
+                    </div>
+                    <p>Structured training, coaching and discipline sharpen technique and power.</p>
+                  </div>
+                </button>
+
+                <button type="button" class="evolution-step-card" data-evo-step="2">
+                  <div class="evolution-step-card__thumb">
+                    <img src="assets/sport-football.jpg" alt="Stage 03 Compete" loading="lazy" />
+                  </div>
+                  <div class="evolution-step-card__body">
+                    <div class="evolution-step-card__head">
+                      <span class="evolution-step-num">03</span>
+                      <h4>COMPETE</h4>
+                    </div>
+                    <p>The athlete steps into floodlit tournaments and tests composure under pressure.</p>
+                  </div>
+                </button>
+
+                <button type="button" class="evolution-step-card" data-evo-step="3">
+                  <div class="evolution-step-card__thumb">
+                    <img src="assets/membership-trophy.jpg" alt="Stage 04 Achieve" loading="lazy" />
+                  </div>
+                  <div class="evolution-step-card__body">
+                    <div class="evolution-step-card__head">
+                      <span class="evolution-step-num">04</span>
+                      <h4>ACHIEVE</h4>
+                    </div>
+                    <p>The athlete celebrates hard-earned milestones, podiums, and lasting confidence.</p>
+                  </div>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Continuous Animated Track Connecting All 4 Stages (01 -> 02 -> 03 -> 04) -->
+          <div class="evolution-track-bar" aria-label="Athlete transformation progress track">
+            <div class="evolution-rail">
+              <div class="evolution-rail__fill" id="evoProgressFill" style="width:12.5%;"></div>
+              <div class="evolution-runner-pin" id="evoRunnerPin" style="left:12.5%;" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="5" r="2"/><path d="M9 11l3-2 3 3 3-1"/><path d="M12 12l-3 5-4 2"/><path d="M13 13l3 4 2 3"/></svg>
+              </div>
+            </div>
+            <div class="evolution-track-stops">
+              <button type="button" class="evo-stop-btn is-active" data-evo-step="0"><span>01</span> Discover</button>
+              <button type="button" class="evo-stop-btn" data-evo-step="1"><span>02</span> Train</button>
+              <button type="button" class="evo-stop-btn" data-evo-step="2"><span>03</span> Compete</button>
+              <button type="button" class="evo-stop-btn" data-evo-step="3"><span>04</span> Achieve</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
          SECTION 02 · BUILT FOR EVERY ATHLETE (Separate Midnight Blue Band)
          ===================================================================== -->
     <section class="section section--midnight" id="built-for-every-athlete">
